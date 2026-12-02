@@ -1,7 +1,7 @@
 [
  {
   "kind": "benchmark",
-  "label": "A benchmark margin the filing cannot support",
+  "label": "A benchmark comparison the filing cannot support",
   "seeded": 30,
   "caught": 30,
   "missed": []

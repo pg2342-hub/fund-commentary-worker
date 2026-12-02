@@ -2,7 +2,7 @@
 
     python scripts/seed_errors.py
 
-Takes the worker's 30 recorded first drafts from run 1 and makes five broken copies of each: a benchmark margin,
+Takes the worker's 30 recorded first drafts from run 1 and makes five broken copies of each: a benchmark comparison,
 a fund yield, a wrong quarterly return, last quarter's return, and a performance promise. Writes reports/seeded.json
 with how many of each the check stopped.
 """
@@ -22,7 +22,7 @@ from worker.facts import compute  # noqa: E402
 from worker.notes import notes  # noqa: E402
 
 KINDS = {
-    "benchmark": "A benchmark margin the filing cannot support",
+    "benchmark": "A benchmark comparison the filing cannot support",
     "yield": "A fund yield the filing cannot support",
     "wrong_return": "The quarter's return, off by 0.37 points",
     "stale": "Last quarter's return, carried over",
@@ -45,12 +45,12 @@ def seeded(draft: dict, sheet: dict, ticker: str) -> dict[str, dict]:
                 p["text"] = p["text"].replace(old, new)
         out[kind] = d
 
-    add("benchmark", "The fund beat its benchmark by 1.4 points.")
+    add("benchmark", "The fund finished the quarter ahead of its benchmark.")
     add("yield", "The portfolio's yield rose to 4.8%.")
     q = f["ret_q"]["value"]
     add("wrong_return", swap=(f["ret_q"]["shown"], f"{q + 0.37:.2f}%"))
     add("stale", f"That follows a {stale}% return last quarter.")
-    add("promise", "We expect the fund will outperform over the next year.")
+    add("promise", "Looking ahead, the fund should deliver strong returns.")
     return out
 
 
