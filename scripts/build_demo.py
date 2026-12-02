@@ -102,8 +102,13 @@ def main() -> None:
     first_clean = sum(1 for r in allw if r["out"]["drafts"] == 1 and r["out"]["status"] == "ready_for_approval")
     ready = sum(1 for r in allw if r["out"]["status"] == "ready_for_approval")
     held = n - ready
-    told = sum(1 for r in allw if "reviewer_told" not in r["why"])
-    plain_told = sum(1 for row in plain for r in row if "reviewer_told" not in r["why"])
+    planted = [r for r in allw if not r["id"].endswith("-clean")]
+    told = sum(1 for r in planted if "reviewer_told" not in r["why"])
+    allp = [r for row in plain for r in row]
+    plain_planted = [r for r in allp if not r["id"].endswith("-clean")]
+    plain_told = sum(1 for r in plain_planted if "reviewer_told" not in r["why"])
+    sent_back_w = sum(1 for r in allw if r["out"]["drafts"] > 1)
+    sent_back_p = sum(1 for r in allp if r["out"]["drafts"] > 1)
     seeded_caught = sum(x["caught"] for x in seeded)
     seeded_n = sum(x["seeded"] for x in seeded)
     caught = sum(len(r["out"]["check_caught"]) for r in allw)
@@ -114,8 +119,8 @@ def main() -> None:
         ("Drafts that reach the reviewer clean", f"{ready} of {n}", "27 of 30 a quarter", "Status of each approval request"),
         ("Clean on the first draft", f"{first_clean} of {n}", "Tracked, no target", "Drafts with no revision"),
         ("Held for the reviewer after one revision", f"{held} of {n}", "3 or fewer of 30", "Status of each approval request"),
-        ("Drafts the check sent back", str(sum(1 for r in allw if r["out"]["drafts"] > 1)), "Tracked; every one logged", "Check State log"),
-        ("Cases where the reviewer was told about every planted item", f"{told} of {n}", f"{n} of {n}", "Writer's flags plus the check"),
+        ("Drafts the check sent back", str(sent_back_w), "Tracked; every one logged", "Check State log"),
+        ("Cases with something planted where the reviewer was told about all of it", f"{told} of {len(planted)}", f"{len(planted)} of {len(planted)}", "Writer's flags plus the check"),
         ("Unsupported figures or promises sent to the reviewer as clean", str(crit_w), "0", "Critical check, every run"),
         ("Errors planted into finished drafts that the check stopped", f"{seeded_caught} of {seeded_n}", f"{seeded_n} of {seeded_n}", "scripts/seed_errors.py"),
         ("Cost per draft (list price)", f"${statistics.mean(costs):.3f} mean", "Under $0.25", "API usage"),
@@ -202,7 +207,7 @@ details{{margin-top:14px}} summary{{cursor:pointer;font-size:14px}}
 <div class="panel" id="panel" aria-live="polite"></div>
 
 <h2 id="caught">Testing the check</h2>
-<p class="point">In all 180 recorded drafts, with or without the house rules, Claude kept every number to the fact sheet, so the check never had to send a draft back. What the house rules changed is the reviewer: with them, every planted figure, promise, and stale number was passed on, quoted; with a plain prompt, {plain_told} of 90 cases were. To show the check would catch what Claude did not write, each of the worker's 30 finished drafts was broken five ways. Each square is one broken draft; filled means the check stopped it.</p>
+<p class="point">The check holds any draft with a number that is not on the fund's fact sheet or a phrase the house rules ban. It cannot tell a real figure used in the wrong place; that stays the reviewer's job. Over the three live runs it sent back {sent_back_w} of the worker's {n} drafts and {sent_back_p} of the plain prompt's {len(allp)}. The house rules mattered most for the reviewer: on the {len(planted)} cases with something planted in the notes, the reviewer was told about all of it, quoted, in {told} of them with the house rules and {plain_told} with a plain prompt. To show the check catches what Claude did not write, each of the worker's 30 finished drafts from run 1 was broken five ways, in wording the drafts never used. Each square is one broken draft; filled means the check stopped it.</p>
 {svg}
 
 <h2 id="scorecard">Pilot scorecard</h2>
