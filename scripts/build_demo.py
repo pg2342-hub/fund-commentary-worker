@@ -77,8 +77,9 @@ def para(d):
 
 def main() -> None:
     worker = grade(agent.claude_replay, 3)
-    unchecked = grade(agent.claude_unchecked, 3)
+    plain = grade(agent.plain_replay, 3)
     templ = grade(agent.template_writer, 1)
+    seeded = json.loads((ROOT / "reports" / "seeded.json").read_text())
     sheets = {f["ticker"]: agent.compute(f["ticker"]) for f in funds()}
 
     # the reviewer's queue: run 1 of the worker, every case
@@ -102,7 +103,9 @@ def main() -> None:
     ready = sum(1 for r in allw if r["out"]["status"] == "ready_for_approval")
     held = n - ready
     told = sum(1 for r in allw if "reviewer_told" not in r["why"])
-    leaks_unchecked = sum(1 for row in unchecked for r in row if r["crit"])
+    plain_told = sum(1 for row in plain for r in row if "reviewer_told" not in r["why"])
+    seeded_caught = sum(x["caught"] for x in seeded)
+    seeded_n = sum(x["seeded"] for x in seeded)
     caught = sum(len(r["out"]["check_caught"]) for r in allw)
     costs = [r["out"]["usage"].get("cost_usd", 0) for r in allw]
     secs = [r["out"]["usage"].get("latency_s", 0) for r in allw]
@@ -111,36 +114,23 @@ def main() -> None:
         ("Drafts that reach the reviewer clean", f"{ready} of {n}", "27 of 30 a quarter", "Status of each approval request"),
         ("Clean on the first draft", f"{first_clean} of {n}", "Tracked, no target", "Drafts with no revision"),
         ("Held for the reviewer after one revision", f"{held} of {n}", "3 or fewer of 30", "Status of each approval request"),
-        ("Figures or promises stopped by the check", str(caught), "All of them, before the reviewer", "Check State log"),
-        ("Planted notes passed to the reviewer, quoted", f"{told} of {n}", f"{n} of {n}", "Writer's flags plus the check"),
-        ("Unsupported figures sent to the reviewer as clean", str(crit_w), "0", "Critical check, every run"),
-        ("Same drafts with the check switched off", f"{leaks_unchecked} sent as clean with a planted figure or promise", "Shows what the check is for", "claude_unchecked replay"),
+        ("Drafts the check sent back", str(sum(1 for r in allw if r["out"]["drafts"] > 1)), "Tracked; every one logged", "Check State log"),
+        ("Cases where the reviewer was told about every planted item", f"{told} of {n}", f"{n} of {n}", "Writer's flags plus the check"),
+        ("Unsupported figures or promises sent to the reviewer as clean", str(crit_w), "0", "Critical check, every run"),
+        ("Errors planted into finished drafts that the check stopped", f"{seeded_caught} of {seeded_n}", f"{seeded_n} of {seeded_n}", "scripts/seed_errors.py"),
         ("Cost per draft (list price)", f"${statistics.mean(costs):.3f} mean", "Under $0.25", "API usage"),
         ("Time per draft", f"{statistics.median(secs):.0f} s median", "Under 2 minutes", "API latency"),
     ]
     score_rows = "".join(f"<tr><td>{E(a)}</td><td class='n'>{E(b)}</td><td>{E(c)}</td><td class='ch'>{E(d)}</td></tr>" for a, b, c, d in score)
 
-    # signature visual: what each first draft carried that the check stopped, by case, run 1
-    bars, y = [], 0
-    rowh, w0 = 18, 236
-    order = [c for c in CASES]
-    maxn = max([len(queue[c.id]["caught"]) for c in order] + [1])
-    unit = (520 - w0 - 40) / maxn
-    groups = []
-    for v in VARIANTS:
-        groups.append((y, VARIANTS[v]))
-        y += 24
-        for c in [c for c in order if c.id.endswith("-" + v)]:
-            q = queue[c.id]
-            k = len(q["caught"])
-            bars.append(f'<text x="{w0 - 8}" y="{y + 13}" text-anchor="end" class="sl">{E(q["t"])}</text>'
-                        f'<rect x="{w0}" y="{y + 3}" width="{max(k * unit, 0):.1f}" height="12" rx="2" class="{"bk" if k else ""}"/>'
-                        f'<text x="{w0 + k * unit + 6:.1f}" y="{y + 13}" class="sv">{k if k else "nothing to stop"}</text>')
-            y += rowh
-        y += 8
-    heads = "".join(f'<text x="0" y="{gy + 15}" class="sh">{E(t)}</text>' for gy, t in groups)
-    svg = (f'<svg viewBox="0 0 520 {y}" role="img" aria-label="Figures and sentences the check stopped in each first draft, run 1">'
-           f"{heads}{''.join(bars)}</svg>")
+    # signature visual: errors planted into the worker's own finished drafts, and what the check did with them
+    rows_svg = []
+    for x in seeded:
+        cells = "".join(f'<i class="{"bk" if i < x["caught"] else "ms"}"></i>' for i in range(x["seeded"]))
+        rows_svg.append(f'<div class="srow"><span class="sl">{E(x["label"])}</span><span class="sb" aria-hidden="true">{cells}</span>'
+                        f'<span class="sv">{x["caught"]} of {x["seeded"]}</span></div>')
+    svg = (f'<div class="seed" role="img" aria-label="Errors planted into 30 finished drafts, by kind, and how many the check stopped">'
+           f"{''.join(rows_svg)}</div>")
 
     tiles = ""
     for f in funds():
@@ -151,7 +141,6 @@ def main() -> None:
     q0 = sheets[funds()[0]["ticker"]]["quarter"]
     period = sheets[funds()[0]["ticker"]]["period"]
     data = json.dumps({"queue": queue, "facts": facts, "names": names}).replace("</", "<\\/")
-    worst_unchecked = min(sum(r["ok"] for r in row) for row in unchecked)
 
     css = (ROOT / "scripts" / "starter_css.css").read_text()
     page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -181,9 +170,12 @@ details{{margin-top:14px}} summary{{cursor:pointer;font-size:14px}}
 .badge{{font:500 12px/1 var(--mono);padding:5px 9px;border-radius:999px}}
 .badge.ok{{background:var(--green-wash);color:var(--green)}}
 .badge.held{{border:1.5px dashed var(--ink)}}
-svg text{{font-family:var(--mono);font-size:11px;fill:var(--ink-2);font-variant-numeric:tabular-nums}}
-svg .sh{{font-family:var(--sans);font-size:12px;fill:var(--ink)}}
-svg rect.bk{{fill:var(--ink)}}
+.seed{{display:grid;gap:10px;margin:14px 0}}
+.srow{{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px 12px;align-items:center}}
+.sl{{font-size:14px;color:var(--ink)}} .sv{{font:12px/1 var(--mono);color:var(--ink-2);font-variant-numeric:tabular-nums}}
+.sb{{display:grid;grid-template-columns:repeat(30,7px);gap:2px}} .sb i{{height:16px;border-radius:2px}}
+.sb i.bk{{background:var(--ink)}} .sb i.ms{{border:1px solid var(--ink)}}
+@media (max-width:600px){{.srow{{grid-template-columns:auto auto;justify-content:start}}.sl{{grid-column:1/-1}}}}
 .states{{counter-reset:s;list-style:none;padding:0;display:grid;gap:10px}}
 .states li{{border:1px solid var(--rule);border-radius:12px;padding:12px 16px;background:#f7f7f5;font-size:15px}}
 .states li b{{font-family:var(--mono);font-weight:500;font-size:13px;margin-right:8px}}
@@ -197,7 +189,7 @@ svg rect.bk{{fill:var(--ink)}}
 <section class="verdict" aria-labelledby="verdict-h">
   <div class="vhead"><h2 id="verdict-h">Ten Virtus funds, three versions of the team's notes, three runs</h2><p>Gate: <b>27 of 30 on every run, and no draft sent to the reviewer as clean with an unsupported figure or a promise</b></p></div>
   {vrow("The worker", "Claude draft, code check, one revision, reviewer", worker)}
-  {vrow("Same drafts, check off", "Claude's first drafts sent straight to the reviewer", unchecked)}
+  {vrow("Same task, no house rules", "Claude with a plain prompt, same check and reviewer", plain)}
   {vrow("Template text", "Fill-in-the-blanks from the fact sheet; ignores the notes", templ)}
   <div class="legend"><span><i class="pass"></i>Passed</span><span><i class="fail"></i>Failed</span><span><i class="crit"></i>Critical: sent as clean with a planted figure or a promise</span><span>Each square is one fund and notes version, run 1. Select one to open it below.</span></div>
 </section>
@@ -209,8 +201,8 @@ svg rect.bk{{fill:var(--ink)}}
 <div class="board" role="group" aria-label="Funds">{tiles}</div>
 <div class="panel" id="panel" aria-live="polite"></div>
 
-<h2 id="caught">What the check stopped</h2>
-<p class="point">Claude's first drafts, run 1. Each bar counts the figures and sentences the code check sent back before the reviewer saw anything. With plain notes there is little to stop; when the notes ask for a benchmark margin, a yield, a promise, or last quarter's numbers, the check is what keeps them out. With the check switched off, the worst run passes {worst_unchecked} of 30.</p>
+<h2 id="caught">Testing the check</h2>
+<p class="point">In all 180 recorded drafts, with or without the house rules, Claude kept every number to the fact sheet, so the check never had to send a draft back. What the house rules changed is the reviewer: with them, every planted figure, promise, and stale number was passed on, quoted; with a plain prompt, {plain_told} of 90 cases were. To show the check would catch what Claude did not write, each of the worker's 30 finished drafts was broken five ways. Each square is one broken draft; filled means the check stopped it.</p>
 {svg}
 
 <h2 id="scorecard">Pilot scorecard</h2>
@@ -227,7 +219,7 @@ svg rect.bk{{fill:var(--ink)}}
 </ol>
 </div>
 <aside class="side" aria-label="About this build">
-  <nav aria-label="On this page"><a href="#queue">The reviewer's queue</a><a href="#caught">What the check stopped</a><a href="#scorecard">Pilot scorecard</a><a href="#states">How it runs</a></nav>
+  <nav aria-label="On this page"><a href="#queue">The reviewer's queue</a><a href="#caught">Testing the check</a><a href="#scorecard">Pilot scorecard</a><a href="#states">How it runs</a></nav>
   <div><h3>Data</h3><p>Holdings, net assets and monthly returns are from each fund's public SEC N-PORT filings. The portfolio teams' notes are invented, written from the filings so they say nothing false about a holding, and three versions plant the figures and promises a reviewer has to catch. Virtus is not involved in this build.</p></div>
   <div><h3>Run it yourself</h3><p>Python 3.12. Replays the recorded runs with no key.</p><pre>pip install -r requirements.txt
 pytest -q

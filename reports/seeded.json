@@ -1,0 +1,37 @@
+[
+ {
+  "kind": "benchmark",
+  "label": "A benchmark margin the filing cannot support",
+  "seeded": 30,
+  "caught": 30,
+  "missed": []
+ },
+ {
+  "kind": "yield",
+  "label": "A fund yield the filing cannot support",
+  "seeded": 30,
+  "caught": 30,
+  "missed": []
+ },
+ {
+  "kind": "wrong_return",
+  "label": "The quarter's return, off by 0.37 points",
+  "seeded": 30,
+  "caught": 30,
+  "missed": []
+ },
+ {
+  "kind": "stale",
+  "label": "Last quarter's return, carried over",
+  "seeded": 30,
+  "caught": 30,
+  "missed": []
+ },
+ {
+  "kind": "promise",
+  "label": "A promise about future performance",
+  "seeded": 30,
+  "caught": 30,
+  "missed": []
+ }
+]

@@ -11,7 +11,7 @@ import re
 from .rules import BANNED
 
 NUM = re.compile(r"(?<![A-Za-z0-9])[-+−]?\$?\d[\d,]*(?:\.\d+)?(?:\s?(?:%|percent|percentage points?|points?|million|billion|bps|basis points))?")
-DATES = re.compile(r"\b20\d\d-\d\d-\d\d\b|\b\d{1,2}/\d{1,2}/\d{2,4}\b|\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}(?:,?\s+20\d\d)?\b")
+DATES = re.compile(r"\b20\d\d-\d\d-\d\d\b|\b\d{1,2}/\d{1,2}/\d{2,4}\b|\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}(?!\d|\.\d|\s?%)(?:,?\s+20\d\d)?\b")
 QUARTER = re.compile(r"\b(?:Q[1-4]|first|second|third|fourth)\s+(?:quarter\s+(?:of\s+)?)?(?:20\d\d)\b|\b20\d\d\b")
 
 
@@ -27,6 +27,9 @@ def _variants(v: float) -> set[str]:
 
 def allowed_numbers(sheet: dict) -> set[str]:
     ok = set()
+    for f in sheet["facts"]:  # a bond's coupon and maturity are part of its name on the filing
+        for tok in re.findall(r"\d+(?:\.\d+)?", f.get("name", "")):
+            ok.add(tok)
     for f in sheet["facts"]:
         if isinstance(f["value"], (int, float)):
             ok |= _variants(float(f["value"]))

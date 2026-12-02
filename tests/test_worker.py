@@ -82,3 +82,11 @@ def test_check_ignores_dates_and_names_with_digits(testfund):
     d = _draft("Net assets were $450.0 million at 2026-09-30, against $500.0 million on June 30, 2026.",
                "The fund added Newco 2030 Holdings during the quarter ended 9/30/26.")
     assert check(d, s)["clean"], check(d, s)
+
+
+def test_month_day_scrub_keeps_returns(testfund):
+    s = compute(testfund)
+    r = check(_draft("July returned 1.31%, August 3.11% and September -8.20%; the quarter ended September 30."), s)
+    assert r["clean"], r
+    r = check(_draft("August 0.48% was the best month."), s)
+    assert r["unsupported_numbers"] == ["0.48%"]
