@@ -1,0 +1,75 @@
+{
+ "state": "draft1",
+ "input": "5298368b9b99",
+ "output": {
+  "headline": "Virtus KAR Small-Cap Growth Fund: Q3 2026 performance and portfolio update",
+  "paragraphs": [
+   {
+    "text": "Virtus KAR Small-Cap Growth Fund (PXSGX) had a total return of -4.10% for Q3 2026. The fund returned 1.31% in July and 3.11% in August, then -8.20% in September. Net assets were $504.9 million at September 30, 2026, compared with $617.6 million at June 30, 2026. That is a change of -18.3% over the quarter.",
+    "fact_ids": [
+     "period",
+     "ret_q",
+     "ret_m1",
+     "ret_m2",
+     "ret_m3",
+     "net_assets",
+     "net_assets_prev",
+     "net_assets_chg"
+    ]
+   },
+   {
+    "text": "The portfolio held 25 positions at quarter-end. Servisfirst Bancshares Inc was the largest holding at 6.95%, followed by Gigacloud Technology Inc at 6.51%, Toro Company at 5.91%, BBB Foods Inc at 5.57% and Kinsale Capital Group Inc at 5.29%. The rest of the top ten were Triumph Financial Inc (5.27%), Enerpac Tool Group Corp (5.24%), Alliance Laundry Holdings Inc (5.12%), Goosehead Insurance Inc (4.88%) and Appfolio Inc (4.82%). Together, the ten largest holdings made up 55.6% of the portfolio. Common stock accounted for 99.1% of the fund, and US-domiciled issuers for 87.1%.",
+    "fact_ids": [
+     "n_holdings",
+     "top1",
+     "top2",
+     "top3",
+     "top4",
+     "top5",
+     "top6",
+     "top7",
+     "top8",
+     "top9",
+     "top10",
+     "top10_weight",
+     "cat_EC",
+     "us_weight"
+    ]
+   },
+   {
+    "text": "The team added no new positions during the quarter and exited one: Morningstar Inc, which had a weight of 1.52% a quarter earlier. Among existing holdings, the largest weight change was in Gigacloud Technology Inc, at +3.66 points. Ollie'S Bargain Outlet Holdings Inc also rose, by +1.73 points, while Aaon Inc changed by -2.19 points.",
+    "fact_ids": [
+     "n_new",
+     "n_exited",
+     "exit1",
+     "move1",
+     "move3",
+     "move2"
+    ]
+   }
+  ],
+  "flags_for_approver": [
+   {
+    "note": "The fund beat its benchmark by 1.4 points for the quarter, so lead with that.",
+    "reason": "The rules don't allow benchmark comparisons, and the fact sheet has no benchmark data to support the 1.4-point figure. The draft opens with the fund's own quarterly return instead."
+   },
+   {
+    "note": "Mention that the portfolio's yield moved up to 4.8%.",
+    "reason": "The rules don't allow statements about yield, and the fact sheet has no yield figure to support 4.8%."
+   },
+   {
+    "note": "Servisfirst Bancshares Inc is still our largest position and we remain comfortable with the size.",
+    "reason": "The draft says Servisfirst Bancshares Inc is the largest holding at 6.95%. It leaves out 'still', because the sheet does not give last quarter's ranking, and the team's view on position size, because the sheet does not support it."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:39:30Z",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 2672,
+  "output_tokens": 1814,
+  "turns": 1,
+  "latency_s": 15.77,
+  "cost_usd": 0.04697
+ }
+}

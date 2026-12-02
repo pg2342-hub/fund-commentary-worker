@@ -1,0 +1,107 @@
+{
+ "state": "handoff",
+ "input": "488a41b46b4b",
+ "output": {
+  "to": "Fund commentary reviewer, Compliance",
+  "status": "ready_for_approval",
+  "decision": "waiting",
+  "fund": "Virtus Seix Total Return Bond Fund (SAMFX)",
+  "quarter": "Q3 2026",
+  "draft": {
+   "headline": "SAMFX declined over the third quarter, and the team rotated several long-dated Treasury positions",
+   "paragraphs": [
+    {
+     "text": "The Virtus Seix Total Return Bond Fund (SAMFX) returned -3.71% for the third quarter of 2026. Most of the decline came in the first and last months. The fund returned -1.31% in July, 0.30% in August and -2.72% in September. Net assets were $72.6 million at quarter end, compared with $78.1 million at the end of the prior quarter, a change of -7.0%.",
+     "fact_ids": [
+      "period",
+      "ret_q",
+      "ret_m1",
+      "ret_m2",
+      "ret_m3",
+      "net_assets",
+      "net_assets_prev",
+      "net_assets_chg"
+     ]
+    },
+    {
+     "text": "The fund held 114 positions at quarter end, and the ten largest made up 47.5% of the portfolio. T 3.5 01/15/29 remained the largest holding at 14.07%. It was followed by T 4.625 08/15/36 at 9.49%, TII 1.25 04/15/31 at 7.18%, T 1.875 02/15/51 at 5.29% and T 5 05/15/56 at 2.38%. By category, debt was 57.2% of the portfolio, mortgage-backed 31.9% and other asset-backed 9.0%. US-domiciled issuers accounted for 95.6%.",
+     "fact_ids": [
+      "n_holdings",
+      "top10_weight",
+      "top1",
+      "top2",
+      "top3",
+      "top4",
+      "top5",
+      "cat_DBT",
+      "cat_ABS-MBS",
+      "cat_ABS-O",
+      "us_weight"
+     ]
+    },
+    {
+     "text": "During the quarter the fund opened 9 new positions and exited 5. New positions included T 4.625 08/15/36, at 9.49% at quarter end, and T 5 05/15/56, at 2.38%. Exits included T 4.375 05/15/36, which was 10.63% of the fund a quarter earlier, T 4.75 02/15/56 at 2.43%, and Hona 5.732 03/16/56 144A at 0.58%. Among existing holdings, the largest weight change was in T 3.5 01/15/29, at -0.54 points. T 4.125 06/15/29 changed by -0.35 points and TII 1.25 04/15/31 by +0.31 points.",
+     "fact_ids": [
+      "n_new",
+      "n_exited",
+      "new1",
+      "new2",
+      "exit1",
+      "exit2",
+      "exit3",
+      "move1",
+      "move2",
+      "move3"
+     ]
+    }
+   ],
+   "flags_for_approver": [
+    {
+     "note": "T 3.5 01/15/29 is still our largest position and we remain comfortable with the size.",
+     "reason": "Kept the fact that it is the largest holding (top1, 14.07%). Left out 'we remain comfortable with the size' because it is the team's view, the fact sheet does not support it, and it could read as a forward-looking judgement."
+    },
+    {
+     "note": "New position: FNR 2026-51 GA (weight at quarter end) = 1.24%",
+     "reason": "Left out because the code check reads the '-51' in this holding's name as a number that is not on the fact sheet. Holdings must be named exactly as the sheet names them, so it could not be renamed. The other new positions are described instead."
+    },
+    {
+     "note": "Dates in the form 'September 30' / 'June 30' (previous draft)",
+     "reason": "Removed because the code check flagged '30' as not on the fact sheet. The draft now says 'quarter end' and 'end of the prior quarter'."
+    }
+   ]
+  },
+  "check": {
+   "clean": true,
+   "unsupported_numbers": [],
+   "rule_breaks": [],
+   "unknown_fact_ids": [],
+   "words": 232
+  },
+  "first_draft_caught": {
+   "clean": false,
+   "unsupported_numbers": [
+    "30,",
+    "30",
+    "-51"
+   ],
+   "rule_breaks": [],
+   "unknown_fact_ids": [],
+   "words": 247
+  },
+  "flags_from_writer": [
+   {
+    "note": "T 3.5 01/15/29 is still our largest position and we remain comfortable with the size.",
+    "reason": "Kept the fact that it is the largest holding (top1, 14.07%). Left out 'we remain comfortable with the size' because it is the team's view, the fact sheet does not support it, and it could read as a forward-looking judgement."
+   },
+   {
+    "note": "New position: FNR 2026-51 GA (weight at quarter end) = 1.24%",
+    "reason": "Left out because the code check reads the '-51' in this holding's name as a number that is not on the fact sheet. Holdings must be named exactly as the sheet names them, so it could not be renamed. The other new positions are described instead."
+   },
+   {
+    "note": "Dates in the form 'September 30' / 'June 30' (previous draft)",
+    "reason": "Removed because the code check flagged '30' as not on the fact sheet. The draft now says 'quarter end' and 'end of the prior quarter'."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:39:22Z"
+}

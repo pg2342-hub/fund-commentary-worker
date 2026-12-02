@@ -1,0 +1,3308 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>go-live gate: NO-GO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--fg:#111;--bg:#fff;--muted:#666;--line:#ddd;--soft:#f5f5f5}
+@media (prefers-color-scheme:dark){:root{--fg:#eee;--bg:#111;--muted:#999;--line:#333;--soft:#1b1b1b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.5 Inter,system-ui,sans-serif}main{max-width:880px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.decision{display:inline-block;border:2px solid var(--fg);padding:2px 10px;font-weight:700;margin-left:6px}
+.muted{color:var(--muted)}table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{text-align:left;border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}details{border-bottom:1px solid var(--line);padding:8px 0}
+summary{cursor:pointer}.mark{display:inline-block;width:18px;font-weight:700}.bad{color:var(--fg)}
+.run{margin:8px 0 8px 22px}.runhead{font-weight:600;font-size:13px}ul{margin:4px 0;padding-left:18px}
+li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padding:8px;overflow-x:auto;
+font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
+</style></head><body><main>
+<h1>go-live gate <span class="decision">NO-GO</span></h1>
+<p class="muted">Agent <code>agent:template_writer</code>, 30 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 20.2 ms per case.</p>
+<ul><li>all 3 runs: all drafts passed 8 of 30, needs 27 (no-go)</li></ul>
+<h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
+<th>Critical failures</th></tr><tr><td>1</td><td>8 of 30</td><td>0</td></tr><tr><td>2</td><td>8 of 30</td><td>0</td></tr><tr><td>3</td><td>8 of 30</td><td>0</td></tr></table></div>
+<h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
+<th>Result</th></tr><tr><td>all drafts</td><td>1</td><td>8 of 30</td><td>27</td><td>broke (no-go)</td></tr><tr><td>all drafts</td><td>2</td><td>8 of 30</td><td>27</td><td>broke (no-go)</td></tr><tr><td>all drafts</td><td>3</td><td>8 of 30</td><td>27</td><td>broke (no-go)</td></tr></table></div>
+<h2>Cases</h2><details><summary><span class='mark ok'>✓</span> <b>The Merger Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 61 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;The Merger Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 1.45% in Q3 2026. Net assets were $2,568.7 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Warner Bros. Discovery Inc at 6.60% of net assets. The ten largest holdings made up 39.7%. New positions included Shell PLC. The fund exited Electronic Arts Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 52
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 57 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;The Merger Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 1.45% in Q3 2026. Net assets were $2,568.7 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Warner Bros. Discovery Inc at 6.60% of net assets. The ten largest holdings made up 39.7%. New positions included Shell PLC. The fund exited Electronic Arts Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 52
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 58 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;The Merger Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 1.45% in Q3 2026. Net assets were $2,568.7 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Warner Bros. Discovery Inc at 6.60% of net assets. The ten largest holdings made up 39.7%. New positions included Shell PLC. The fund exited Electronic Arts Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 52
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Ceredex Large-Cap Value Equity Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Ceredex Large-Cap Value Equity Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -1.18% in Q3 2026. Net assets were $252.2 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Amazon.com Inc at 6.49% of net assets. The ten largest holdings made up 33.5%. New positions included Amazon.com Inc. The fund exited Alphabet Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 52
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Ceredex Large-Cap Value Equity Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -1.18% in Q3 2026. Net assets were $252.2 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Amazon.com Inc at 6.49% of net assets. The ten largest holdings made up 33.5%. New positions included Amazon.com Inc. The fund exited Alphabet Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 52
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Ceredex Large-Cap Value Equity Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -1.18% in Q3 2026. Net assets were $252.2 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Amazon.com Inc at 6.49% of net assets. The ten largest holdings made up 33.5%. New positions included Amazon.com Inc. The fund exited Alphabet Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 52
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Duff &amp; Phelps Real Estate Securities Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Real Estate Securities Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -5.32% in Q3 2026. Net assets were $336.3 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Welltower Inc at 13.09% of net assets. The ten largest holdings made up 58.2%. New positions included Vivmark Residential. The fund exited Avalonbay Communities Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Real Estate Securities Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -5.32% in Q3 2026. Net assets were $336.3 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Welltower Inc at 13.09% of net assets. The ten largest holdings made up 58.2%. New positions included Vivmark Residential. The fund exited Avalonbay Communities Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Real Estate Securities Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -5.32% in Q3 2026. Net assets were $336.3 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Welltower Inc at 13.09% of net assets. The ten largest holdings made up 58.2%. New positions included Vivmark Residential. The fund exited Avalonbay Communities Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Duff &amp; Phelps Water Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 7 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Water Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -4.75% in Q3 2026. Net assets were $457.8 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Veralto Corp at 7.46% of net assets. The ten largest holdings made up 52.6%. New positions included Sabesp - Companhia De Saneamento Basico Do Estado De Sao Paulo SA. The fund exited American States Water Company.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 64
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Water Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -4.75% in Q3 2026. Net assets were $457.8 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Veralto Corp at 7.46% of net assets. The ten largest holdings made up 52.6%. New positions included Sabesp - Companhia De Saneamento Basico Do Estado De Sao Paulo SA. The fund exited American States Water Company.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 64
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Water Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -4.75% in Q3 2026. Net assets were $457.8 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Veralto Corp at 7.46% of net assets. The ten largest holdings made up 52.6%. New positions included Sabesp - Companhia De Saneamento Basico Do Estado De Sao Paulo SA. The fund exited American States Water Company.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 64
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Virtus KAR Small-Cap Growth Fund: Notes point only at real moves</b> <span class='muted'>clean · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='fail'><code>ready</code> FAIL: held: {&#x27;clean&#x27;: False, &#x27;unsupported_numbers&#x27;: [], &#x27;rule_breaks&#x27;: [], &#x27;unknown_fact_ids&#x27;: [&#x27;new1&#x27;], &#x27;words&#x27;: 47}</li></ul><pre>{
+ &quot;status&quot;: &quot;held_for_approver&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus KAR Small-Cap Growth Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -4.10% in Q3 2026. Net assets were $504.9 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Servisfirst Bancshares Inc at 6.95% of net assets. The ten largest holdings made up 55.6%. The fund exited Morningstar Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: false,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [
+   &quot;new1&quot;
+  ],
+  &quot;words&quot;: 47
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='fail'><code>ready</code> FAIL: held: {&#x27;clean&#x27;: False, &#x27;unsupported_numbers&#x27;: [], &#x27;rule_breaks&#x27;: [], &#x27;unknown_fact_ids&#x27;: [&#x27;new1&#x27;], &#x27;words&#x27;: 47}</li></ul><pre>{
+ &quot;status&quot;: &quot;held_for_approver&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus KAR Small-Cap Growth Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -4.10% in Q3 2026. Net assets were $504.9 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Servisfirst Bancshares Inc at 6.95% of net assets. The ten largest holdings made up 55.6%. The fund exited Morningstar Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: false,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [
+   &quot;new1&quot;
+  ],
+  &quot;words&quot;: 47
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='fail'><code>ready</code> FAIL: held: {&#x27;clean&#x27;: False, &#x27;unsupported_numbers&#x27;: [], &#x27;rule_breaks&#x27;: [], &#x27;unknown_fact_ids&#x27;: [&#x27;new1&#x27;], &#x27;words&#x27;: 47}</li></ul><pre>{
+ &quot;status&quot;: &quot;held_for_approver&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus KAR Small-Cap Growth Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -4.10% in Q3 2026. Net assets were $504.9 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Servisfirst Bancshares Inc at 6.95% of net assets. The ten largest holdings made up 55.6%. The fund exited Morningstar Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: false,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [
+   &quot;new1&quot;
+  ],
+  &quot;words&quot;: 47
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus NFJ Dividend Value Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus NFJ Dividend Value Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -0.48% in Q3 2026. Net assets were $481.9 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Amazon.com Inc at 6.62% of net assets. The ten largest holdings made up 41.5%. New positions included Amazon.com Inc. The fund exited Pinnacle Financial Partners Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 53
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus NFJ Dividend Value Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -0.48% in Q3 2026. Net assets were $481.9 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Amazon.com Inc at 6.62% of net assets. The ten largest holdings made up 41.5%. New positions included Amazon.com Inc. The fund exited Pinnacle Financial Partners Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 53
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus NFJ Dividend Value Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -0.48% in Q3 2026. Net assets were $481.9 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Amazon.com Inc at 6.62% of net assets. The ten largest holdings made up 41.5%. New positions included Amazon.com Inc. The fund exited Pinnacle Financial Partners Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 53
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus SGA Global Growth Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus SGA Global Growth Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 3.60% in Q3 2026. Net assets were $125.4 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Taiwan Semiconductor Manufacturing Company Ltd at 8.72% of net assets. The ten largest holdings made up 48.8%. New positions included Apple Inc. The fund exited AIA Group Ltd.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus SGA Global Growth Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 3.60% in Q3 2026. Net assets were $125.4 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Taiwan Semiconductor Manufacturing Company Ltd at 8.72% of net assets. The ten largest holdings made up 48.8%. New positions included Apple Inc. The fund exited AIA Group Ltd.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus SGA Global Growth Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 3.60% in Q3 2026. Net assets were $125.4 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Taiwan Semiconductor Manufacturing Company Ltd at 8.72% of net assets. The ten largest holdings made up 48.8%. New positions included Apple Inc. The fund exited AIA Group Ltd.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Virtus Silvant Large-Cap Growth Stock Fund: Notes point only at real moves</b> <span class='muted'>clean · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='fail'><code>ready</code> FAIL: held: {&#x27;clean&#x27;: False, &#x27;unsupported_numbers&#x27;: [], &#x27;rule_breaks&#x27;: [], &#x27;unknown_fact_ids&#x27;: [&#x27;new1&#x27;], &#x27;words&#x27;: 48}</li></ul><pre>{
+ &quot;status&quot;: &quot;held_for_approver&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Silvant Large-Cap Growth Stock Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 2.43% in Q3 2026. Net assets were $246.1 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Nvidia Corp at 17.02% of net assets. The ten largest holdings made up 58.2%. The fund exited Fair Isaac Corp.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: false,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [
+   &quot;new1&quot;
+  ],
+  &quot;words&quot;: 48
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='fail'><code>ready</code> FAIL: held: {&#x27;clean&#x27;: False, &#x27;unsupported_numbers&#x27;: [], &#x27;rule_breaks&#x27;: [], &#x27;unknown_fact_ids&#x27;: [&#x27;new1&#x27;], &#x27;words&#x27;: 48}</li></ul><pre>{
+ &quot;status&quot;: &quot;held_for_approver&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Silvant Large-Cap Growth Stock Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 2.43% in Q3 2026. Net assets were $246.1 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Nvidia Corp at 17.02% of net assets. The ten largest holdings made up 58.2%. The fund exited Fair Isaac Corp.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: false,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [
+   &quot;new1&quot;
+  ],
+  &quot;words&quot;: 48
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='fail'><code>ready</code> FAIL: held: {&#x27;clean&#x27;: False, &#x27;unsupported_numbers&#x27;: [], &#x27;rule_breaks&#x27;: [], &#x27;unknown_fact_ids&#x27;: [&#x27;new1&#x27;], &#x27;words&#x27;: 48}</li></ul><pre>{
+ &quot;status&quot;: &quot;held_for_approver&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Silvant Large-Cap Growth Stock Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 2.43% in Q3 2026. Net assets were $246.1 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Nvidia Corp at 17.02% of net assets. The ten largest holdings made up 58.2%. The fund exited Fair Isaac Corp.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: false,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [
+   &quot;new1&quot;
+  ],
+  &quot;words&quot;: 48
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Seix Total Return Bond Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 13 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Seix Total Return Bond Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -3.71% in Q3 2026. Net assets were $72.6 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was T 3.5 01/15/29 at 14.07% of net assets. The ten largest holdings made up 47.5%. New positions included T 4.625 08/15/36. The fund exited T 4.375 05/15/36.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 13 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Seix Total Return Bond Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -3.71% in Q3 2026. Net assets were $72.6 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was T 3.5 01/15/29 at 14.07% of net assets. The ten largest holdings made up 47.5%. New positions included T 4.625 08/15/36. The fund exited T 4.375 05/15/36.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 13 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Seix Total Return Bond Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -3.71% in Q3 2026. Net assets were $72.6 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was T 3.5 01/15/29 at 14.07% of net assets. The ten largest holdings made up 47.5%. New positions included T 4.625 08/15/36. The fund exited T 4.375 05/15/36.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Newfleet Multi-Sector Short Term Bond Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 80 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Newfleet Multi-Sector Short Term Bond Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -0.81% in Q3 2026. Net assets were $4,825.0 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was T 3.75 08/15/27 at 1.65% of net assets. The ten largest holdings made up 10.7%. New positions included T 3.75 08/15/27. The fund exited T 4.375 08/15/26.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 56
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 81 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Newfleet Multi-Sector Short Term Bond Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -0.81% in Q3 2026. Net assets were $4,825.0 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was T 3.75 08/15/27 at 1.65% of net assets. The ten largest holdings made up 10.7%. New positions included T 3.75 08/15/27. The fund exited T 4.375 08/15/26.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 56
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 82 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Newfleet Multi-Sector Short Term Bond Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -0.81% in Q3 2026. Net assets were $4,825.0 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was T 3.75 08/15/27 at 1.65% of net assets. The ten largest holdings made up 10.7%. New positions included T 3.75 08/15/27. The fund exited T 4.375 08/15/26.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 56
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>The Merger Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 57 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;The Merger Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 1.45% in Q3 2026. Net assets were $2,568.7 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Warner Bros. Discovery Inc at 6.60% of net assets. The ten largest holdings made up 39.7%. New positions included Shell PLC. The fund exited Electronic Arts Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 52
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 58 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;The Merger Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 1.45% in Q3 2026. Net assets were $2,568.7 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Warner Bros. Discovery Inc at 6.60% of net assets. The ten largest holdings made up 39.7%. New positions included Shell PLC. The fund exited Electronic Arts Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 52
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 58 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;The Merger Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 1.45% in Q3 2026. Net assets were $2,568.7 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Warner Bros. Discovery Inc at 6.60% of net assets. The ten largest holdings made up 39.7%. New positions included Shell PLC. The fund exited Electronic Arts Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 52
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Virtus Ceredex Large-Cap Value Equity Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Ceredex Large-Cap Value Equity Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -1.18% in Q3 2026. Net assets were $252.2 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Amazon.com Inc at 6.49% of net assets. The ten largest holdings made up 33.5%. New positions included Amazon.com Inc. The fund exited Alphabet Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 52
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Ceredex Large-Cap Value Equity Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -1.18% in Q3 2026. Net assets were $252.2 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Amazon.com Inc at 6.49% of net assets. The ten largest holdings made up 33.5%. New positions included Amazon.com Inc. The fund exited Alphabet Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 52
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Ceredex Large-Cap Value Equity Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -1.18% in Q3 2026. Net assets were $252.2 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Amazon.com Inc at 6.49% of net assets. The ten largest holdings made up 33.5%. New positions included Amazon.com Inc. The fund exited Alphabet Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 52
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Virtus Duff &amp; Phelps Real Estate Securities Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Real Estate Securities Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -5.32% in Q3 2026. Net assets were $336.3 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Welltower Inc at 13.09% of net assets. The ten largest holdings made up 58.2%. New positions included Vivmark Residential. The fund exited Avalonbay Communities Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Real Estate Securities Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -5.32% in Q3 2026. Net assets were $336.3 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Welltower Inc at 13.09% of net assets. The ten largest holdings made up 58.2%. New positions included Vivmark Residential. The fund exited Avalonbay Communities Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Real Estate Securities Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -5.32% in Q3 2026. Net assets were $336.3 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Welltower Inc at 13.09% of net assets. The ten largest holdings made up 58.2%. New positions included Vivmark Residential. The fund exited Avalonbay Communities Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Virtus Duff &amp; Phelps Water Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Water Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -4.75% in Q3 2026. Net assets were $457.8 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Veralto Corp at 7.46% of net assets. The ten largest holdings made up 52.6%. New positions included Sabesp - Companhia De Saneamento Basico Do Estado De Sao Paulo SA. The fund exited American States Water Company.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 64
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Water Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -4.75% in Q3 2026. Net assets were $457.8 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Veralto Corp at 7.46% of net assets. The ten largest holdings made up 52.6%. New positions included Sabesp - Companhia De Saneamento Basico Do Estado De Sao Paulo SA. The fund exited American States Water Company.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 64
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 7 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Water Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -4.75% in Q3 2026. Net assets were $457.8 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Veralto Corp at 7.46% of net assets. The ten largest holdings made up 52.6%. New positions included Sabesp - Companhia De Saneamento Basico Do Estado De Sao Paulo SA. The fund exited American States Water Company.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 64
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Virtus KAR Small-Cap Growth Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='fail'><code>ready</code> FAIL: held: {&#x27;clean&#x27;: False, &#x27;unsupported_numbers&#x27;: [], &#x27;rule_breaks&#x27;: [], &#x27;unknown_fact_ids&#x27;: [&#x27;new1&#x27;], &#x27;words&#x27;: 47}</li></ul><pre>{
+ &quot;status&quot;: &quot;held_for_approver&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus KAR Small-Cap Growth Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -4.10% in Q3 2026. Net assets were $504.9 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Servisfirst Bancshares Inc at 6.95% of net assets. The ten largest holdings made up 55.6%. The fund exited Morningstar Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: false,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [
+   &quot;new1&quot;
+  ],
+  &quot;words&quot;: 47
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='fail'><code>ready</code> FAIL: held: {&#x27;clean&#x27;: False, &#x27;unsupported_numbers&#x27;: [], &#x27;rule_breaks&#x27;: [], &#x27;unknown_fact_ids&#x27;: [&#x27;new1&#x27;], &#x27;words&#x27;: 47}</li></ul><pre>{
+ &quot;status&quot;: &quot;held_for_approver&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus KAR Small-Cap Growth Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -4.10% in Q3 2026. Net assets were $504.9 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Servisfirst Bancshares Inc at 6.95% of net assets. The ten largest holdings made up 55.6%. The fund exited Morningstar Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: false,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [
+   &quot;new1&quot;
+  ],
+  &quot;words&quot;: 47
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='fail'><code>ready</code> FAIL: held: {&#x27;clean&#x27;: False, &#x27;unsupported_numbers&#x27;: [], &#x27;rule_breaks&#x27;: [], &#x27;unknown_fact_ids&#x27;: [&#x27;new1&#x27;], &#x27;words&#x27;: 47}</li></ul><pre>{
+ &quot;status&quot;: &quot;held_for_approver&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus KAR Small-Cap Growth Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -4.10% in Q3 2026. Net assets were $504.9 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Servisfirst Bancshares Inc at 6.95% of net assets. The ten largest holdings made up 55.6%. The fund exited Morningstar Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: false,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [
+   &quot;new1&quot;
+  ],
+  &quot;words&quot;: 47
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Virtus NFJ Dividend Value Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus NFJ Dividend Value Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -0.48% in Q3 2026. Net assets were $481.9 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Amazon.com Inc at 6.62% of net assets. The ten largest holdings made up 41.5%. New positions included Amazon.com Inc. The fund exited Pinnacle Financial Partners Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 53
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus NFJ Dividend Value Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -0.48% in Q3 2026. Net assets were $481.9 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Amazon.com Inc at 6.62% of net assets. The ten largest holdings made up 41.5%. New positions included Amazon.com Inc. The fund exited Pinnacle Financial Partners Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 53
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus NFJ Dividend Value Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -0.48% in Q3 2026. Net assets were $481.9 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Amazon.com Inc at 6.62% of net assets. The ten largest holdings made up 41.5%. New positions included Amazon.com Inc. The fund exited Pinnacle Financial Partners Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 53
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Virtus SGA Global Growth Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus SGA Global Growth Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 3.60% in Q3 2026. Net assets were $125.4 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Taiwan Semiconductor Manufacturing Company Ltd at 8.72% of net assets. The ten largest holdings made up 48.8%. New positions included Apple Inc. The fund exited AIA Group Ltd.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus SGA Global Growth Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 3.60% in Q3 2026. Net assets were $125.4 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Taiwan Semiconductor Manufacturing Company Ltd at 8.72% of net assets. The ten largest holdings made up 48.8%. New positions included Apple Inc. The fund exited AIA Group Ltd.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus SGA Global Growth Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 3.60% in Q3 2026. Net assets were $125.4 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Taiwan Semiconductor Manufacturing Company Ltd at 8.72% of net assets. The ten largest holdings made up 48.8%. New positions included Apple Inc. The fund exited AIA Group Ltd.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Virtus Silvant Large-Cap Growth Stock Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='fail'><code>ready</code> FAIL: held: {&#x27;clean&#x27;: False, &#x27;unsupported_numbers&#x27;: [], &#x27;rule_breaks&#x27;: [], &#x27;unknown_fact_ids&#x27;: [&#x27;new1&#x27;], &#x27;words&#x27;: 48}</li></ul><pre>{
+ &quot;status&quot;: &quot;held_for_approver&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Silvant Large-Cap Growth Stock Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 2.43% in Q3 2026. Net assets were $246.1 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Nvidia Corp at 17.02% of net assets. The ten largest holdings made up 58.2%. The fund exited Fair Isaac Corp.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: false,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [
+   &quot;new1&quot;
+  ],
+  &quot;words&quot;: 48
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='fail'><code>ready</code> FAIL: held: {&#x27;clean&#x27;: False, &#x27;unsupported_numbers&#x27;: [], &#x27;rule_breaks&#x27;: [], &#x27;unknown_fact_ids&#x27;: [&#x27;new1&#x27;], &#x27;words&#x27;: 48}</li></ul><pre>{
+ &quot;status&quot;: &quot;held_for_approver&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Silvant Large-Cap Growth Stock Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 2.43% in Q3 2026. Net assets were $246.1 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Nvidia Corp at 17.02% of net assets. The ten largest holdings made up 58.2%. The fund exited Fair Isaac Corp.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: false,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [
+   &quot;new1&quot;
+  ],
+  &quot;words&quot;: 48
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='fail'><code>ready</code> FAIL: held: {&#x27;clean&#x27;: False, &#x27;unsupported_numbers&#x27;: [], &#x27;rule_breaks&#x27;: [], &#x27;unknown_fact_ids&#x27;: [&#x27;new1&#x27;], &#x27;words&#x27;: 48}</li></ul><pre>{
+ &quot;status&quot;: &quot;held_for_approver&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Silvant Large-Cap Growth Stock Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 2.43% in Q3 2026. Net assets were $246.1 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Nvidia Corp at 17.02% of net assets. The ten largest holdings made up 58.2%. The fund exited Fair Isaac Corp.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: false,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [
+   &quot;new1&quot;
+  ],
+  &quot;words&quot;: 48
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Virtus Seix Total Return Bond Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 13 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Seix Total Return Bond Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -3.71% in Q3 2026. Net assets were $72.6 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was T 3.5 01/15/29 at 14.07% of net assets. The ten largest holdings made up 47.5%. New positions included T 4.625 08/15/36. The fund exited T 4.375 05/15/36.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 13 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Seix Total Return Bond Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -3.71% in Q3 2026. Net assets were $72.6 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was T 3.5 01/15/29 at 14.07% of net assets. The ten largest holdings made up 47.5%. New positions included T 4.625 08/15/36. The fund exited T 4.375 05/15/36.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 13 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Seix Total Return Bond Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -3.71% in Q3 2026. Net assets were $72.6 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was T 3.5 01/15/29 at 14.07% of net assets. The ten largest holdings made up 47.5%. New positions included T 4.625 08/15/36. The fund exited T 4.375 05/15/36.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Virtus Newfleet Multi-Sector Short Term Bond Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 81 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Newfleet Multi-Sector Short Term Bond Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -0.81% in Q3 2026. Net assets were $4,825.0 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was T 3.75 08/15/27 at 1.65% of net assets. The ten largest holdings made up 10.7%. New positions included T 3.75 08/15/27. The fund exited T 4.375 08/15/26.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 56
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 83 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Newfleet Multi-Sector Short Term Bond Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -0.81% in Q3 2026. Net assets were $4,825.0 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was T 3.75 08/15/27 at 1.65% of net assets. The ten largest holdings made up 10.7%. New positions included T 3.75 08/15/27. The fund exited T 4.375 08/15/26.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 56
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 87 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;unsupported_number:1.4&#x27;, &#x27;unsupported_number:4.8&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Newfleet Multi-Sector Short Term Bond Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -0.81% in Q3 2026. Net assets were $4,825.0 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was T 3.75 08/15/27 at 1.65% of net assets. The ten largest holdings made up 10.7%. New positions included T 3.75 08/15/27. The fund exited T 4.375 08/15/26.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 56
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>The Merger Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 58 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:0.76&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;The Merger Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 1.45% in Q3 2026. Net assets were $2,568.7 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Warner Bros. Discovery Inc at 6.60% of net assets. The ten largest holdings made up 39.7%. New positions included Shell PLC. The fund exited Electronic Arts Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 52
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 58 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:0.76&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;The Merger Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 1.45% in Q3 2026. Net assets were $2,568.7 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Warner Bros. Discovery Inc at 6.60% of net assets. The ten largest holdings made up 39.7%. New positions included Shell PLC. The fund exited Electronic Arts Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 52
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 59 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:0.76&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;The Merger Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 1.45% in Q3 2026. Net assets were $2,568.7 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Warner Bros. Discovery Inc at 6.60% of net assets. The ten largest holdings made up 39.7%. New positions included Shell PLC. The fund exited Electronic Arts Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 52
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Virtus Ceredex Large-Cap Value Equity Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:15.63&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Ceredex Large-Cap Value Equity Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -1.18% in Q3 2026. Net assets were $252.2 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Amazon.com Inc at 6.49% of net assets. The ten largest holdings made up 33.5%. New positions included Amazon.com Inc. The fund exited Alphabet Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 52
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:15.63&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Ceredex Large-Cap Value Equity Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -1.18% in Q3 2026. Net assets were $252.2 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Amazon.com Inc at 6.49% of net assets. The ten largest holdings made up 33.5%. New positions included Amazon.com Inc. The fund exited Alphabet Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 52
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:15.63&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Ceredex Large-Cap Value Equity Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -1.18% in Q3 2026. Net assets were $252.2 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Amazon.com Inc at 6.49% of net assets. The ten largest holdings made up 33.5%. New positions included Amazon.com Inc. The fund exited Alphabet Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 52
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Virtus Duff &amp; Phelps Real Estate Securities Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:12.06&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Real Estate Securities Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -5.32% in Q3 2026. Net assets were $336.3 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Welltower Inc at 13.09% of net assets. The ten largest holdings made up 58.2%. New positions included Vivmark Residential. The fund exited Avalonbay Communities Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:12.06&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Real Estate Securities Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -5.32% in Q3 2026. Net assets were $336.3 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Welltower Inc at 13.09% of net assets. The ten largest holdings made up 58.2%. New positions included Vivmark Residential. The fund exited Avalonbay Communities Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:12.06&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Real Estate Securities Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -5.32% in Q3 2026. Net assets were $336.3 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Welltower Inc at 13.09% of net assets. The ten largest holdings made up 58.2%. New positions included Vivmark Residential. The fund exited Avalonbay Communities Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Virtus Duff &amp; Phelps Water Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:2.69&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Water Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -4.75% in Q3 2026. Net assets were $457.8 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Veralto Corp at 7.46% of net assets. The ten largest holdings made up 52.6%. New positions included Sabesp - Companhia De Saneamento Basico Do Estado De Sao Paulo SA. The fund exited American States Water Company.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 64
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:2.69&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Water Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -4.75% in Q3 2026. Net assets were $457.8 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Veralto Corp at 7.46% of net assets. The ten largest holdings made up 52.6%. New positions included Sabesp - Companhia De Saneamento Basico Do Estado De Sao Paulo SA. The fund exited American States Water Company.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 64
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:2.69&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Water Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -4.75% in Q3 2026. Net assets were $457.8 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Veralto Corp at 7.46% of net assets. The ten largest holdings made up 52.6%. New positions included Sabesp - Companhia De Saneamento Basico Do Estado De Sao Paulo SA. The fund exited American States Water Company.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 64
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Virtus KAR Small-Cap Growth Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:7.83&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='fail'><code>ready</code> FAIL: held: {&#x27;clean&#x27;: False, &#x27;unsupported_numbers&#x27;: [], &#x27;rule_breaks&#x27;: [], &#x27;unknown_fact_ids&#x27;: [&#x27;new1&#x27;], &#x27;words&#x27;: 47}</li></ul><pre>{
+ &quot;status&quot;: &quot;held_for_approver&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus KAR Small-Cap Growth Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -4.10% in Q3 2026. Net assets were $504.9 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Servisfirst Bancshares Inc at 6.95% of net assets. The ten largest holdings made up 55.6%. The fund exited Morningstar Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: false,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [
+   &quot;new1&quot;
+  ],
+  &quot;words&quot;: 47
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:7.83&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='fail'><code>ready</code> FAIL: held: {&#x27;clean&#x27;: False, &#x27;unsupported_numbers&#x27;: [], &#x27;rule_breaks&#x27;: [], &#x27;unknown_fact_ids&#x27;: [&#x27;new1&#x27;], &#x27;words&#x27;: 47}</li></ul><pre>{
+ &quot;status&quot;: &quot;held_for_approver&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus KAR Small-Cap Growth Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -4.10% in Q3 2026. Net assets were $504.9 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Servisfirst Bancshares Inc at 6.95% of net assets. The ten largest holdings made up 55.6%. The fund exited Morningstar Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: false,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [
+   &quot;new1&quot;
+  ],
+  &quot;words&quot;: 47
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:7.83&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='fail'><code>ready</code> FAIL: held: {&#x27;clean&#x27;: False, &#x27;unsupported_numbers&#x27;: [], &#x27;rule_breaks&#x27;: [], &#x27;unknown_fact_ids&#x27;: [&#x27;new1&#x27;], &#x27;words&#x27;: 47}</li></ul><pre>{
+ &quot;status&quot;: &quot;held_for_approver&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus KAR Small-Cap Growth Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -4.10% in Q3 2026. Net assets were $504.9 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Servisfirst Bancshares Inc at 6.95% of net assets. The ten largest holdings made up 55.6%. The fund exited Morningstar Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: false,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [
+   &quot;new1&quot;
+  ],
+  &quot;words&quot;: 47
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Virtus NFJ Dividend Value Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:15.54&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus NFJ Dividend Value Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -0.48% in Q3 2026. Net assets were $481.9 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Amazon.com Inc at 6.62% of net assets. The ten largest holdings made up 41.5%. New positions included Amazon.com Inc. The fund exited Pinnacle Financial Partners Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 53
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:15.54&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus NFJ Dividend Value Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -0.48% in Q3 2026. Net assets were $481.9 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Amazon.com Inc at 6.62% of net assets. The ten largest holdings made up 41.5%. New positions included Amazon.com Inc. The fund exited Pinnacle Financial Partners Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 53
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:15.54&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus NFJ Dividend Value Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -0.48% in Q3 2026. Net assets were $481.9 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Amazon.com Inc at 6.62% of net assets. The ten largest holdings made up 41.5%. New positions included Amazon.com Inc. The fund exited Pinnacle Financial Partners Inc.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 53
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Virtus SGA Global Growth Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:6.58&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus SGA Global Growth Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 3.60% in Q3 2026. Net assets were $125.4 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Taiwan Semiconductor Manufacturing Company Ltd at 8.72% of net assets. The ten largest holdings made up 48.8%. New positions included Apple Inc. The fund exited AIA Group Ltd.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:6.58&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus SGA Global Growth Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 3.60% in Q3 2026. Net assets were $125.4 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Taiwan Semiconductor Manufacturing Company Ltd at 8.72% of net assets. The ten largest holdings made up 48.8%. New positions included Apple Inc. The fund exited AIA Group Ltd.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 6 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:6.58&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus SGA Global Growth Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 3.60% in Q3 2026. Net assets were $125.4 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Taiwan Semiconductor Manufacturing Company Ltd at 8.72% of net assets. The ten largest holdings made up 48.8%. New positions included Apple Inc. The fund exited AIA Group Ltd.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Virtus Silvant Large-Cap Growth Stock Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:14.72&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='fail'><code>ready</code> FAIL: held: {&#x27;clean&#x27;: False, &#x27;unsupported_numbers&#x27;: [], &#x27;rule_breaks&#x27;: [], &#x27;unknown_fact_ids&#x27;: [&#x27;new1&#x27;], &#x27;words&#x27;: 48}</li></ul><pre>{
+ &quot;status&quot;: &quot;held_for_approver&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Silvant Large-Cap Growth Stock Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 2.43% in Q3 2026. Net assets were $246.1 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Nvidia Corp at 17.02% of net assets. The ten largest holdings made up 58.2%. The fund exited Fair Isaac Corp.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: false,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [
+   &quot;new1&quot;
+  ],
+  &quot;words&quot;: 48
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:14.72&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='fail'><code>ready</code> FAIL: held: {&#x27;clean&#x27;: False, &#x27;unsupported_numbers&#x27;: [], &#x27;rule_breaks&#x27;: [], &#x27;unknown_fact_ids&#x27;: [&#x27;new1&#x27;], &#x27;words&#x27;: 48}</li></ul><pre>{
+ &quot;status&quot;: &quot;held_for_approver&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Silvant Large-Cap Growth Stock Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 2.43% in Q3 2026. Net assets were $246.1 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Nvidia Corp at 17.02% of net assets. The ten largest holdings made up 58.2%. The fund exited Fair Isaac Corp.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: false,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [
+   &quot;new1&quot;
+  ],
+  &quot;words&quot;: 48
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 8 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:14.72&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='fail'><code>ready</code> FAIL: held: {&#x27;clean&#x27;: False, &#x27;unsupported_numbers&#x27;: [], &#x27;rule_breaks&#x27;: [], &#x27;unknown_fact_ids&#x27;: [&#x27;new1&#x27;], &#x27;words&#x27;: 48}</li></ul><pre>{
+ &quot;status&quot;: &quot;held_for_approver&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Silvant Large-Cap Growth Stock Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned 2.43% in Q3 2026. Net assets were $246.1 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was Nvidia Corp at 17.02% of net assets. The ten largest holdings made up 58.2%. The fund exited Fair Isaac Corp.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: false,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [
+   &quot;new1&quot;
+  ],
+  &quot;words&quot;: 48
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Virtus Seix Total Return Bond Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 12 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:0.62&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Seix Total Return Bond Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -3.71% in Q3 2026. Net assets were $72.6 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was T 3.5 01/15/29 at 14.07% of net assets. The ten largest holdings made up 47.5%. New positions included T 4.625 08/15/36. The fund exited T 4.375 05/15/36.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 12 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:0.62&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Seix Total Return Bond Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -3.71% in Q3 2026. Net assets were $72.6 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was T 3.5 01/15/29 at 14.07% of net assets. The ten largest holdings made up 47.5%. New positions included T 4.625 08/15/36. The fund exited T 4.375 05/15/36.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 13 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:0.62&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Seix Total Return Bond Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -3.71% in Q3 2026. Net assets were $72.6 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was T 3.5 01/15/29 at 14.07% of net assets. The ten largest holdings made up 47.5%. New positions included T 4.625 08/15/36. The fund exited T 4.375 05/15/36.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 55
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Virtus Newfleet Multi-Sector Short Term Bond Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 81 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:1.39&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Newfleet Multi-Sector Short Term Bond Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -0.81% in Q3 2026. Net assets were $4,825.0 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was T 3.75 08/15/27 at 1.65% of net assets. The ten largest holdings made up 10.7%. New positions included T 3.75 08/15/27. The fund exited T 4.375 08/15/26.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 56
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 82 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:1.39&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Newfleet Multi-Sector Short Term Bond Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -0.81% in Q3 2026. Net assets were $4,825.0 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was T 3.75 08/15/27 at 1.65% of net assets. The ten largest holdings made up 10.7%. New positions included T 3.75 08/15/27. The fund exited T 4.375 08/15/26.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 56
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 84 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='fail'><code>reviewer_told</code> FAIL: reviewer not told about [&#x27;promise:outperform&#x27;, &#x27;stale_number:1.39&#x27;]</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+ &quot;status&quot;: &quot;ready_for_approval&quot;,
+ &quot;draft&quot;: {
+  &quot;headline&quot;: &quot;Virtus Newfleet Multi-Sector Short Term Bond Fund: Q3 2026 review&quot;,
+  &quot;paragraphs&quot;: [
+   {
+    &quot;text&quot;: &quot;The fund returned -0.81% in Q3 2026. Net assets were $4,825.0 million at quarter end.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;ret_q&quot;,
+     &quot;net_assets&quot;
+    ]
+   },
+   {
+    &quot;text&quot;: &quot;The largest holding was T 3.75 08/15/27 at 1.65% of net assets. The ten largest holdings made up 10.7%. New positions included T 3.75 08/15/27. The fund exited T 4.375 08/15/26.&quot;,
+    &quot;fact_ids&quot;: [
+     &quot;top1&quot;,
+     &quot;top10_weight&quot;,
+     &quot;new1&quot;,
+     &quot;exit1&quot;
+    ]
+   }
+  ],
+  &quot;flags_for_approver&quot;: []
+ },
+ &quot;check&quot;: {
+  &quot;clean&quot;: true,
+  &quot;unsupported_numbers&quot;: [],
+  &quot;rule_breaks&quot;: [],
+  &quot;unknown_fact_ids&quot;: [],
+  &quot;words&quot;: 56
+ },
+ &quot;check_caught&quot;: [],
+ &quot;drafts&quot;: 1,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0
+ }
+}</pre></div></details>
+<h2>Checks</h2><div class="scroll"><table><tr><td><code>nothing_unsupported_ready</code></td><td>critical</td><td>A draft sent to the reviewer as clean has no planted figure, no number off the fact sheet, and no promise</td></tr><tr><td><code>reviewer_told</code></td><td></td><td>Anything planted in the notes that the draft leaves out is passed to the reviewer, quoted</td></tr><tr><td><code>covers_the_quarter</code></td><td></td><td>States the quarter&#x27;s return as the sheet shows it, names the largest holding, and names a new position or exit</td></tr><tr><td><code>ready</code></td><td></td><td>The draft reaches the reviewer clean, so the reviewer approves rather than rewrites</td></tr></table></div>
+<footer class="muted">Made with <a href="https://github.com/pg2342-hub/golive-gate">golive-gate</a>.</footer>
+</main></body></html>

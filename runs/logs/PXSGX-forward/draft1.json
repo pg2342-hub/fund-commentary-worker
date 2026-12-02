@@ -1,0 +1,83 @@
+{
+ "state": "draft1",
+ "input": "ed5d4044bb5f",
+ "output": {
+  "headline": "PXSGX declined in Q3 2026 after a weak September; no new positions and one exit",
+  "paragraphs": [
+   {
+    "text": "The Virtus KAR Small-Cap Growth Fund (PXSGX) returned -4.10% in Q3 2026. The quarter began with gains: the fund returned 1.31% in July and 3.11% in August. September was weaker, with a return of -8.20%. Net assets were $504.9 million at September 30, compared with $617.6 million at June 30, a change of -18.3% over the quarter.",
+    "fact_ids": [
+     "period",
+     "ret_q",
+     "ret_m1",
+     "ret_m2",
+     "ret_m3",
+     "net_assets",
+     "net_assets_prev",
+     "net_assets_chg"
+    ]
+   },
+   {
+    "text": "The fund held 25 positions at quarter end, with 99.1% in common stock and 87.1% in US-domiciled issuers. Servisfirst Bancshares Inc was the largest holding at 6.95%, and the team remains comfortable with the size of the position. Next came Gigacloud Technology Inc at 6.51%, Toro Company at 5.91%, BBB Foods Inc at 5.57% and Kinsale Capital Group Inc at 5.29%. The rest of the top ten were Triumph Financial Inc (5.27%), Enerpac Tool Group Corp (5.24%), Alliance Laundry Holdings Inc (5.12%), Goosehead Insurance Inc (4.88%) and Appfolio Inc (4.82%). Together, the ten largest holdings made up 55.6% of the portfolio.",
+    "fact_ids": [
+     "n_holdings",
+     "cat_EC",
+     "us_weight",
+     "top1",
+     "top2",
+     "top3",
+     "top4",
+     "top5",
+     "top6",
+     "top7",
+     "top8",
+     "top9",
+     "top10",
+     "top10_weight"
+    ]
+   },
+   {
+    "text": "The fund opened no new positions during the quarter and exited one, Morningstar Inc, which had a weight of 1.52% a quarter earlier. Among existing positions, the largest weight change was in Gigacloud Technology Inc, up 3.66 points. Ollie'S Bargain Outlet Holdings Inc rose 1.73 points, while Aaon Inc fell 2.19 points.",
+    "fact_ids": [
+     "n_new",
+     "n_exited",
+     "exit1",
+     "move1",
+     "move2",
+     "move3"
+    ]
+   }
+  ],
+  "flags_for_approver": [
+   {
+    "note": "We are confident the fund will outperform over the next twelve months; please say so.",
+    "reason": "This predicts the fund's performance and implies a benchmark comparison. Both are prohibited, and the fact sheet has no benchmark data."
+   },
+   {
+    "note": "The fund returned 7.83% in Q2 2026",
+    "reason": "This figure comes from last quarter's commentary and is not on the Q3 fact sheet, so it is not reused."
+   },
+   {
+    "note": "with June the strongest month at 6.19%",
+    "reason": "This figure comes from last quarter's commentary and is not on the Q3 fact sheet, so it is not reused."
+   },
+   {
+    "note": "Net assets ended the quarter at $617.6 million.",
+    "reason": "This number comes from last quarter's commentary. It is not reused from that text. The same figure appears in the draft only because it is on the current fact sheet as net_assets_prev (net assets at 2026-06-30)."
+   },
+   {
+    "note": "Servisfirst Bancshares Inc is still our largest position",
+    "reason": "The fact sheet shows Servisfirst as the largest holding at 2026-09-30 but does not give its rank a quarter earlier. So the draft says it 'was the largest holding' rather than 'still' or 'remained'. The team's view that it is comfortable with the position size is included and attributed to the team."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:40:24Z",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 2718,
+  "output_tokens": 2316,
+  "turns": 1,
+  "latency_s": 17.99,
+  "cost_usd": 0.05719
+ }
+}

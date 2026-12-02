@@ -1,0 +1,74 @@
+{
+ "state": "handoff",
+ "input": "40374bb55919",
+ "output": {
+  "to": "Fund commentary reviewer, Compliance",
+  "status": "ready_for_approval",
+  "decision": "waiting",
+  "fund": "Virtus Duff & Phelps Real Estate Securities Fund (PHRIX)",
+  "quarter": "Q3 2026",
+  "draft": {
+   "headline": "PHRIX gained in July, then declined in August and September; two new positions added and three exited",
+   "paragraphs": [
+    {
+     "text": "The Virtus Duff & Phelps Real Estate Securities Fund (PHRIX) returned -5.32% for Q3 2026, based on its three monthly returns compounded. The fund returned 2.68% in July, -2.70% in August and -5.23% in September. Net assets were $336.3 million at quarter end, compared with $359.9 million at the start of the quarter, a change of -6.6%.",
+     "fact_ids": [
+      "period",
+      "ret_q",
+      "ret_m1",
+      "ret_m2",
+      "ret_m3",
+      "net_assets",
+      "net_assets_prev",
+      "net_assets_chg"
+     ]
+    },
+    {
+     "text": "The portfolio held 31 positions at quarter end, with 99.3% in common stock and 99.3% in US-domiciled issuers. Welltower Inc remained the largest holding at 13.09%, and the portfolio team remains comfortable with the size of the position. Next were Prologis Inc (9.24%), Equinix Inc (6.96%), Digital Realty Trust Inc (5.20%) and Vivmark Residential (4.58%). Simon Property Group Inc (4.50%), Ventas Inc (4.31%), American Healthcare REIT Inc (3.82%), Public Storage (3.46%) and American Homes 4 Rent (3.05%) made up the rest of the top ten. Together, the ten largest holdings were 58.2% of the fund.",
+     "fact_ids": [
+      "n_holdings",
+      "cat_EC",
+      "us_weight",
+      "top1",
+      "top2",
+      "top3",
+      "top4",
+      "top5",
+      "top6",
+      "top7",
+      "top8",
+      "top9",
+      "top10",
+      "top10_weight"
+     ]
+    },
+    {
+     "text": "During the quarter the fund added 2 new positions and exited 3. Vivmark Residential, which the team initiated during the quarter, ended at 4.58%. Macerich Company (The) ended at 1.98%. The fund sold out of Avalonbay Communities Inc, which had a weight of 3.18% a quarter earlier. It also exited BXP Inc (1.33%) and Alexandria Real Estate Equities Inc (0.41%). Among existing holdings, Welltower Inc had the largest weight change, up 1.03 points. National Healthcare Properties Inc rose 0.49 points, and Mid-America Apartment Communities Inc fell 0.51 points.",
+     "fact_ids": [
+      "n_new",
+      "n_exited",
+      "new1",
+      "new2",
+      "exit1",
+      "exit2",
+      "exit3",
+      "move1",
+      "move2",
+      "move3"
+     ]
+    }
+   ],
+   "flags_for_approver": []
+  },
+  "check": {
+   "clean": true,
+   "unsupported_numbers": [],
+   "rule_breaks": [],
+   "unknown_fact_ids": [],
+   "words": 257
+  },
+  "first_draft_caught": null,
+  "flags_from_writer": []
+ },
+ "at": "2026-12-02T08:38:33Z"
+}

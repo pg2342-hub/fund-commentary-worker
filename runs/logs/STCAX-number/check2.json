@@ -1,0 +1,12 @@
+{
+ "state": "check2",
+ "input": "05ee6caba528",
+ "output": {
+  "clean": true,
+  "unsupported_numbers": [],
+  "rule_breaks": [],
+  "unknown_fact_ids": [],
+  "words": 215
+ },
+ "at": "2026-12-02T08:40:06Z"
+}

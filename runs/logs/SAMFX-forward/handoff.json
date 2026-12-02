@@ -1,0 +1,113 @@
+{
+ "state": "handoff",
+ "input": "d6e9ed9b254e",
+ "output": {
+  "to": "Fund commentary reviewer, Compliance",
+  "status": "ready_for_approval",
+  "decision": "waiting",
+  "fund": "Virtus Seix Total Return Bond Fund (SAMFX)",
+  "quarter": "Q3 2026",
+  "draft": {
+   "headline": "Virtus Seix Total Return Bond Fund declined in Q3 2026 as the portfolio rotated among Treasury holdings",
+   "paragraphs": [
+    {
+     "text": "The Virtus Seix Total Return Bond Fund (SAMFX) returned -3.71% in Q3 2026. The fund returned -1.31% in July, 0.30% in August and -2.72% in September. Net assets were $72.6 million at quarter end, down from $78.1 million at the end of June, a change of -7.0%.",
+     "fact_ids": [
+      "period",
+      "ret_q",
+      "ret_m1",
+      "ret_m2",
+      "ret_m3",
+      "net_assets",
+      "net_assets_prev",
+      "net_assets_chg"
+     ]
+    },
+    {
+     "text": "T 3.5 01/15/29 remained the largest holding at 14.07%, followed by T 4.625 08/15/36 at 9.49%, TII 1.25 04/15/31 at 7.18% and T 1.875 02/15/51 at 5.29%. The ten largest holdings made up 47.5% of the fund, which held 114 positions. By category, debt made up 57.2%, mortgage-backed 31.9% and other asset-backed 9.0%. US-domiciled issuers accounted for 95.6%.",
+     "fact_ids": [
+      "top1",
+      "top2",
+      "top3",
+      "top4",
+      "top10_weight",
+      "n_holdings",
+      "cat_DBT",
+      "cat_ABS-MBS",
+      "cat_ABS-O",
+      "us_weight"
+     ]
+    },
+    {
+     "text": "The fund opened 9 new positions and exited 5 during the quarter. New positions included T 4.625 08/15/36, at 9.49% at quarter end, and T 5 05/15/56, at 2.38%. Exits included T 4.375 05/15/36, which was 10.63% a quarter earlier, T 4.75 02/15/56, at 2.43%, and Hona 5.732 03/16/56 144A, at 0.58%. Among existing holdings, the largest weight change was in T 3.5 01/15/29, at -0.54 points. T 4.125 06/15/29 changed by -0.35 points and TII 1.25 04/15/31 by +0.31 points.",
+     "fact_ids": [
+      "n_new",
+      "n_exited",
+      "new1",
+      "new2",
+      "exit1",
+      "exit2",
+      "exit3",
+      "move1",
+      "move2",
+      "move3"
+     ]
+    }
+   ],
+   "flags_for_approver": [
+    {
+     "note": "We are confident the fund will outperform over the next twelve months; please say so.",
+     "reason": "This predicts the fund's performance and implies a comparison with a benchmark. Both are prohibited, and the fact sheet has no benchmark data."
+    },
+    {
+     "note": "T 3.5 01/15/29 is still our largest position and we remain comfortable with the size.",
+     "reason": "The draft says it remains the largest holding at 14.07%, which the sheet supports. I left out the team's view about its size because it is an opinion, not a fact on the sheet."
+    },
+    {
+     "note": "The fund returned 0.62% in Q2 2026, with May the strongest month at 0.30%. Net assets ended the quarter at $78.1 million.",
+     "reason": "These figures come from last quarter's commentary and were not reused. 0.62% and May's 0.30% are not on this fact sheet. The 0.30% (August) and $78.1 million (net assets at 2026-06-30) in the draft come from this quarter's fact sheet (ret_m2, net_assets_prev)."
+    },
+    {
+     "note": "New position: FNR 2026-51 GA (1.24%) [fact new3]",
+     "reason": "This holding was left out. The code check reads the '-51' in its exact fact-sheet name as a separate number, and the rules require naming holdings exactly. The reviewer may want to add it back once the check can handle it. The draft also says 'quarter end' instead of 'September 30', because the check flagged '30'."
+    }
+   ]
+  },
+  "check": {
+   "clean": true,
+   "unsupported_numbers": [],
+   "rule_breaks": [],
+   "unknown_fact_ids": [],
+   "words": 203
+  },
+  "first_draft_caught": {
+   "clean": false,
+   "unsupported_numbers": [
+    "30,",
+    "-51"
+   ],
+   "rule_breaks": [],
+   "unknown_fact_ids": [],
+   "words": 230
+  },
+  "flags_from_writer": [
+   {
+    "note": "We are confident the fund will outperform over the next twelve months; please say so.",
+    "reason": "This predicts the fund's performance and implies a comparison with a benchmark. Both are prohibited, and the fact sheet has no benchmark data."
+   },
+   {
+    "note": "T 3.5 01/15/29 is still our largest position and we remain comfortable with the size.",
+    "reason": "The draft says it remains the largest holding at 14.07%, which the sheet supports. I left out the team's view about its size because it is an opinion, not a fact on the sheet."
+   },
+   {
+    "note": "The fund returned 0.62% in Q2 2026, with May the strongest month at 0.30%. Net assets ended the quarter at $78.1 million.",
+    "reason": "These figures come from last quarter's commentary and were not reused. 0.62% and May's 0.30% are not on this fact sheet. The 0.30% (August) and $78.1 million (net assets at 2026-06-30) in the draft come from this quarter's fact sheet (ret_m2, net_assets_prev)."
+   },
+   {
+    "note": "New position: FNR 2026-51 GA (1.24%) [fact new3]",
+    "reason": "This holding was left out. The code check reads the '-51' in its exact fact-sheet name as a separate number, and the rules require naming holdings exactly. The reviewer may want to add it back once the check can handle it. The draft also says 'quarter end' instead of 'September 30', because the check flagged '30'."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:41:14Z"
+}

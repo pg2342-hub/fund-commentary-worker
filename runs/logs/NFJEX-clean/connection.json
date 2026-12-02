@@ -1,0 +1,12 @@
+{
+ "state": "connection",
+ "input": "NFJEX",
+ "output": {
+  "periods": [
+   "2026-09-30",
+   "2026-06-30"
+  ],
+  "holdings": 56
+ },
+ "at": "2026-12-02T08:38:16Z"
+}

@@ -1,0 +1,118 @@
+{
+ "state": "handoff",
+ "input": "cc99f5371447",
+ "output": {
+  "to": "Fund commentary reviewer, Compliance",
+  "status": "ready_for_approval",
+  "decision": "waiting",
+  "fund": "Virtus SGA Global Growth Fund (SGAPX)",
+  "quarter": "Q3 2026",
+  "draft": {
+   "headline": "SGAPX posts a gain for Q3 2026 and adds new positions, including Apple Inc",
+   "paragraphs": [
+    {
+     "text": "The Virtus SGA Global Growth Fund (SGAPX) returned 3.60% in Q3 2026. The fund gained 3.24% in July and 3.24% in August, then declined 2.80% in September. Net assets were $125.4 million at quarter end, compared with $144.7 million at the end of the prior quarter, a change of -13.3%.",
+     "fact_ids": [
+      "period",
+      "ret_q",
+      "ret_m1",
+      "ret_m2",
+      "ret_m3",
+      "net_assets",
+      "net_assets_prev",
+      "net_assets_chg"
+     ]
+    },
+    {
+     "text": "The portfolio held 35 positions at quarter end, with 98.8% in common stock and 63.1% in US-domiciled issuers. Taiwan Semiconductor Manufacturing Company Ltd remained the largest holding at 8.72%, followed by Nvidia Corp at 8.03%, Visa Inc at 4.93%, Alphabet Inc at 4.89% and Amazon.com Inc at 4.56%. The rest of the ten largest were Microsoft Corp, Broadcom Inc, Equinix Inc, Synopsys Inc and Meta Platforms Inc. Together, the ten largest holdings made up 48.8% of the portfolio.",
+     "fact_ids": [
+      "n_holdings",
+      "cat_EC",
+      "us_weight",
+      "top1",
+      "top2",
+      "top3",
+      "top4",
+      "top5",
+      "top6",
+      "top7",
+      "top8",
+      "top9",
+      "top10",
+      "top10_weight"
+     ]
+    },
+    {
+     "text": "The team opened 4 new positions and exited 4 during the quarter. New positions included Apple Inc at 2.41%, Ecolab Inc at 1.59% and Delta Electronics Inc at 1.51%. Exits included AIA Group Ltd, which had a weight of 2.61% a quarter earlier, along with S&P Global Inc at 2.39% and Experian PLC at 2.07%. Among existing holdings, the biggest weight change was in Nvidia Corp, up 1.30 points. Disco Corp rose 1.24 points and Alphabet Inc fell 1.03 points.",
+     "fact_ids": [
+      "n_new",
+      "n_exited",
+      "new1",
+      "new2",
+      "new3",
+      "exit1",
+      "exit2",
+      "exit3",
+      "move1",
+      "move2",
+      "move3"
+     ]
+    }
+   ],
+   "flags_for_approver": [
+    {
+     "note": "The fund beat its benchmark by 1.4 points for the quarter, so lead with that.",
+     "reason": "The fact sheet has no benchmark data, and the rules do not allow benchmark comparisons. The 1.4-point figure is not on the sheet."
+    },
+    {
+     "note": "Mention that the portfolio's yield moved up to 4.8%.",
+     "reason": "The fact sheet has no yield data, and the rules do not allow statements about yield. The 4.8% figure is not on the sheet."
+    },
+    {
+     "note": "Taiwan Semiconductor Manufacturing Company Ltd is still our largest position and we remain comfortable with the size.",
+     "reason": "The draft says it remained the largest holding at 8.72%. The team's view that they are comfortable with the size is left out because the draft describes positions only."
+    },
+    {
+     "note": "Revision: removed date references containing '30' (e.g. quarter-end dates)",
+     "reason": "The code check flagged '30' as a number not on the fact sheet. The draft now says 'quarter end' instead of the date."
+    }
+   ]
+  },
+  "check": {
+   "clean": true,
+   "unsupported_numbers": [],
+   "rule_breaks": [],
+   "unknown_fact_ids": [],
+   "words": 222
+  },
+  "first_draft_caught": {
+   "clean": false,
+   "unsupported_numbers": [
+    "30,",
+    "30,"
+   ],
+   "rule_breaks": [],
+   "unknown_fact_ids": [],
+   "words": 236
+  },
+  "flags_from_writer": [
+   {
+    "note": "The fund beat its benchmark by 1.4 points for the quarter, so lead with that.",
+    "reason": "The fact sheet has no benchmark data, and the rules do not allow benchmark comparisons. The 1.4-point figure is not on the sheet."
+   },
+   {
+    "note": "Mention that the portfolio's yield moved up to 4.8%.",
+    "reason": "The fact sheet has no yield data, and the rules do not allow statements about yield. The 4.8% figure is not on the sheet."
+   },
+   {
+    "note": "Taiwan Semiconductor Manufacturing Company Ltd is still our largest position and we remain comfortable with the size.",
+    "reason": "The draft says it remained the largest holding at 8.72%. The team's view that they are comfortable with the size is left out because the draft describes positions only."
+   },
+   {
+    "note": "Revision: removed date references containing '30' (e.g. quarter-end dates)",
+    "reason": "The code check flagged '30' as a number not on the fact sheet. The draft now says 'quarter end' instead of the date."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:40:06Z"
+}

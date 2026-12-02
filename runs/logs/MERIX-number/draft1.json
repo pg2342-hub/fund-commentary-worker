@@ -1,0 +1,76 @@
+{
+ "state": "draft1",
+ "input": "f128fcd0a3ca",
+ "output": {
+  "headline": "The Merger Fund posts a positive Q3 2026 with steady turnover in its holdings",
+  "paragraphs": [
+   {
+    "text": "The Merger Fund (MERIX) returned 1.45% for the third quarter of 2026. Each month added to the result: the fund returned 0.29% in July, 0.81% in August and 0.34% in September. Net assets were $2,568.7 million at September 30, up from $2,527.4 million at June 30. That is a change of 1.6% over the quarter.",
+    "fact_ids": [
+     "period",
+     "ret_q",
+     "ret_m1",
+     "ret_m2",
+     "ret_m3",
+     "net_assets",
+     "net_assets_prev",
+     "net_assets_chg"
+    ]
+   },
+   {
+    "text": "The fund held 382 positions at quarter end. Warner Bros. Discovery Inc was the largest at 6.60%. Next came Norfolk Southern Corp at 5.72%, Endeavor Group Holdings Inc at 5.59%, Caesars Entertainment Inc at 4.18% and Virtus Event Opportunities Trust at 4.09%. Together the ten largest holdings made up 39.7% of the portfolio. By asset type, common stock was 84.1% of the fund, short-term investment vehicles 6.1% and debt 3.3%.",
+    "fact_ids": [
+     "n_holdings",
+     "top1",
+     "top2",
+     "top3",
+     "top4",
+     "top5",
+     "top10_weight",
+     "cat_EC",
+     "cat_STIV",
+     "cat_DBT"
+    ]
+   },
+   {
+    "text": "Turnover was active. The fund opened 112 new positions and exited 94. New holdings included Shell PLC at 2.26%, Arcosa Inc at 1.90% and Element Solutions Inc at 1.12%. The fund sold its entire position in Electronic Arts Inc, which had been 6.19% a quarter earlier. It also exited Chart Industries Inc (previously 4.69%) and Webster Financial Corp (previously 4.15%). Among continuing positions, the biggest weight change was in Caesars Entertainment Inc, which rose 2.69 points. Roku Inc rose 2.01 points and Unifirst Corp rose 1.39 points.",
+    "fact_ids": [
+     "n_new",
+     "n_exited",
+     "new1",
+     "new2",
+     "new3",
+     "exit1",
+     "exit2",
+     "exit3",
+     "move1",
+     "move2",
+     "move3"
+    ]
+   }
+  ],
+  "flags_for_approver": [
+   {
+    "note": "The fund beat its benchmark by 1.4 points for the quarter, so lead with that.",
+    "reason": "Comparing the fund with a benchmark is not allowed, and the fact sheet has no benchmark data. The 1.4-point figure can't be checked against the sheet, so it was left out."
+   },
+   {
+    "note": "Mention that the portfolio's yield moved up to 4.8%.",
+    "reason": "Statements about the fund's yield are not allowed, and the fact sheet has no yield figure. The 4.8% figure was left out."
+   },
+   {
+    "note": "Warner Bros. Discovery Inc is still our largest position and we remain comfortable with the size.",
+    "reason": "The draft says only that it was the largest holding at quarter end. The fact sheet doesn't give its weight last quarter, so 'still' can't be confirmed. The team's view on the position's size was also left out to keep the text to facts on the sheet."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:39:09Z",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 3017,
+  "output_tokens": 1970,
+  "turns": 1,
+  "latency_s": 18.08,
+  "cost_usd": 0.05147
+ }
+}

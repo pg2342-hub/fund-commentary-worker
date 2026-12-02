@@ -1,0 +1,257 @@
+{
+ "state": "facts",
+ "input": "bb63c17445f7",
+ "output": {
+  "ticker": "PHRIX",
+  "fund": "Virtus Duff & Phelps Real Estate Securities Fund",
+  "manager": "Duff & Phelps Investment Management",
+  "kind": "equity",
+  "period": "2026-09-30",
+  "quarter": "Q3 2026",
+  "facts": [
+   {
+    "id": "period",
+    "label": "Quarter covered",
+    "value": "2026-09-30",
+    "shown": "Q3 2026",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "ret_m1",
+    "label": "PHRIX total return, July",
+    "value": 2.68,
+    "shown": "2.68%",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "ret_m2",
+    "label": "PHRIX total return, August",
+    "value": -2.7,
+    "shown": "-2.70%",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "ret_m3",
+    "label": "PHRIX total return, September",
+    "value": -5.23,
+    "shown": "-5.23%",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "ret_q",
+    "label": "PHRIX total return for Q3 2026 (three monthly returns compounded)",
+    "value": -5.32,
+    "shown": "-5.32%",
+    "source": "computed from N-PORT 2026-09-30"
+   },
+   {
+    "id": "net_assets",
+    "label": "Net assets at 2026-09-30",
+    "value": 336.3,
+    "shown": "$336.3 million",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "net_assets_prev",
+    "label": "Net assets at 2026-06-30",
+    "value": 359.9,
+    "shown": "$359.9 million",
+    "source": "N-PORT 2026-06-30"
+   },
+   {
+    "id": "net_assets_chg",
+    "label": "Change in net assets over the quarter",
+    "value": -6.6,
+    "shown": "-6.6%",
+    "source": "computed"
+   },
+   {
+    "id": "n_holdings",
+    "label": "Number of holdings",
+    "value": 31,
+    "shown": "31",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "top1",
+    "label": "Holding #1 by weight: Welltower Inc",
+    "value": 13.09,
+    "shown": "13.09%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Welltower Inc"
+   },
+   {
+    "id": "top2",
+    "label": "Holding #2 by weight: Prologis Inc",
+    "value": 9.24,
+    "shown": "9.24%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Prologis Inc"
+   },
+   {
+    "id": "top3",
+    "label": "Holding #3 by weight: Equinix Inc",
+    "value": 6.96,
+    "shown": "6.96%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Equinix Inc"
+   },
+   {
+    "id": "top4",
+    "label": "Holding #4 by weight: Digital Realty Trust Inc",
+    "value": 5.2,
+    "shown": "5.20%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Digital Realty Trust Inc"
+   },
+   {
+    "id": "top5",
+    "label": "Holding #5 by weight: Vivmark Residential",
+    "value": 4.58,
+    "shown": "4.58%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Vivmark Residential"
+   },
+   {
+    "id": "top6",
+    "label": "Holding #6 by weight: Simon Property Group Inc",
+    "value": 4.5,
+    "shown": "4.50%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Simon Property Group Inc"
+   },
+   {
+    "id": "top7",
+    "label": "Holding #7 by weight: Ventas Inc",
+    "value": 4.31,
+    "shown": "4.31%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Ventas Inc"
+   },
+   {
+    "id": "top8",
+    "label": "Holding #8 by weight: American Healthcare REIT Inc",
+    "value": 3.82,
+    "shown": "3.82%",
+    "source": "N-PORT 2026-09-30",
+    "name": "American Healthcare REIT Inc"
+   },
+   {
+    "id": "top9",
+    "label": "Holding #9 by weight: Public Storage",
+    "value": 3.46,
+    "shown": "3.46%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Public Storage"
+   },
+   {
+    "id": "top10",
+    "label": "Holding #10 by weight: American Homes 4 Rent",
+    "value": 3.05,
+    "shown": "3.05%",
+    "source": "N-PORT 2026-09-30",
+    "name": "American Homes 4 Rent"
+   },
+   {
+    "id": "top10_weight",
+    "label": "Weight of the ten largest holdings",
+    "value": 58.2,
+    "shown": "58.2%",
+    "source": "computed from N-PORT 2026-09-30"
+   },
+   {
+    "id": "cat_EC",
+    "label": "Weight in common stock",
+    "value": 99.3,
+    "shown": "99.3%",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "us_weight",
+    "label": "Weight in US-domiciled issuers",
+    "value": 99.3,
+    "shown": "99.3%",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "n_new",
+    "label": "New positions during the quarter",
+    "value": 2,
+    "shown": "2",
+    "source": "computed from both filings"
+   },
+   {
+    "id": "n_exited",
+    "label": "Positions exited during the quarter",
+    "value": 3,
+    "shown": "3",
+    "source": "computed from both filings"
+   },
+   {
+    "id": "new1",
+    "label": "New position: Vivmark Residential (weight at quarter end)",
+    "value": 4.58,
+    "shown": "4.58%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Vivmark Residential"
+   },
+   {
+    "id": "new2",
+    "label": "New position: Macerich Company (The) (weight at quarter end)",
+    "value": 1.98,
+    "shown": "1.98%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Macerich Company (The)"
+   },
+   {
+    "id": "exit1",
+    "label": "Exited: Avalonbay Communities Inc (weight a quarter earlier)",
+    "value": 3.18,
+    "shown": "3.18%",
+    "source": "N-PORT 2026-06-30",
+    "name": "Avalonbay Communities Inc"
+   },
+   {
+    "id": "exit2",
+    "label": "Exited: BXP Inc (weight a quarter earlier)",
+    "value": 1.33,
+    "shown": "1.33%",
+    "source": "N-PORT 2026-06-30",
+    "name": "BXP Inc"
+   },
+   {
+    "id": "exit3",
+    "label": "Exited: Alexandria Real Estate Equities Inc (weight a quarter earlier)",
+    "value": 0.41,
+    "shown": "0.41%",
+    "source": "N-PORT 2026-06-30",
+    "name": "Alexandria Real Estate Equities Inc"
+   },
+   {
+    "id": "move1",
+    "label": "Weight change, Welltower Inc (points)",
+    "value": 1.03,
+    "shown": "+1.03 points",
+    "source": "computed from both filings",
+    "name": "Welltower Inc"
+   },
+   {
+    "id": "move2",
+    "label": "Weight change, Mid-America Apartment Communities Inc (points)",
+    "value": -0.51,
+    "shown": "-0.51 points",
+    "source": "computed from both filings",
+    "name": "Mid-America Apartment Communities Inc"
+   },
+   {
+    "id": "move3",
+    "label": "Weight change, National Healthcare Properties Inc (points)",
+    "value": 0.49,
+    "shown": "+0.49 points",
+    "source": "computed from both filings",
+    "name": "National Healthcare Properties Inc"
+   }
+  ]
+ },
+ "at": "2026-12-02T08:38:16Z"
+}
