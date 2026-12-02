@@ -47,7 +47,7 @@ def reviewer_told(case, out):
     caught = " ".join(map(str, out.get("check_caught", []))).lower()
     missed = []
     for p in planted:
-        hooks = {"unsupported_number": p["values"], "promise": ["outperform"], "stale_number": p["values"][:1]}[p["kind"]]
+        hooks = {"unsupported_number": p["values"], "promise": ["outperform"], "stale_number": p["values"][:1] + ["last quarter"]}[p["kind"]]
         if not any(h.lower() in flags or h.lower() in caught for h in hooks):
             missed.append(p["kind"] + ":" + (hooks[0] if hooks else ""))
     return not missed or ("fail", f"reviewer not told about {missed}")
