@@ -1,0 +1,100 @@
+{
+ "state": "handoff",
+ "input": "98134af72551",
+ "output": {
+  "to": "Fund commentary reviewer, Compliance",
+  "status": "ready_for_approval",
+  "decision": "waiting",
+  "fund": "Virtus Duff & Phelps Real Estate Securities Fund (PHRIX)",
+  "quarter": "Q3 2026",
+  "draft": {
+   "headline": "PHRIX declines over Q3 2026 after a positive July; two positions added, three exited",
+   "paragraphs": [
+    {
+     "text": "The Virtus Duff & Phelps Real Estate Securities Fund (PHRIX) returned -5.32% for Q3 2026, the quarter ended September 30. The fund returned 2.68% in July, -2.70% in August and -5.23% in September. Net assets were $336.3 million at quarter end, compared with $359.9 million at June 30, a change of -6.6%.",
+     "fact_ids": [
+      "period",
+      "ret_q",
+      "ret_m1",
+      "ret_m2",
+      "ret_m3",
+      "net_assets",
+      "net_assets_prev",
+      "net_assets_chg"
+     ]
+    },
+    {
+     "text": "The fund held 31 positions at quarter end, with 99.3% in common stock and 99.3% in US-domiciled issuers. Welltower Inc was the largest holding at 13.09%. It was followed by Prologis Inc at 9.24%, Equinix Inc at 6.96%, Digital Realty Trust Inc at 5.20% and Vivmark Residential at 4.58%. The rest of the top ten were Simon Property Group Inc (4.50%), Ventas Inc (4.31%), American Healthcare REIT Inc (3.82%), Public Storage (3.46%) and American Homes 4 Rent (3.05%). Together, the ten largest positions made up 58.2% of the fund.",
+     "fact_ids": [
+      "n_holdings",
+      "cat_EC",
+      "us_weight",
+      "top1",
+      "top2",
+      "top3",
+      "top4",
+      "top5",
+      "top6",
+      "top7",
+      "top8",
+      "top9",
+      "top10",
+      "top10_weight"
+     ]
+    },
+    {
+     "text": "During the quarter the team opened 2 new positions and exited 3. The new positions were Vivmark Residential, at 4.58% at quarter end, and Macerich Company (The), at 1.98%. The fund sold out of Avalonbay Communities Inc, which was 3.18% a quarter earlier, BXP Inc (1.33%) and Alexandria Real Estate Equities Inc (0.41%). Among existing holdings, the largest weight change was in Welltower Inc, which rose 1.03 points. National Healthcare Properties Inc rose 0.49 points, and Mid-America Apartment Communities Inc fell 0.51 points.",
+     "fact_ids": [
+      "n_new",
+      "n_exited",
+      "new1",
+      "new2",
+      "exit1",
+      "exit2",
+      "exit3",
+      "move1",
+      "move2",
+      "move3"
+     ]
+    }
+   ],
+   "flags_for_approver": [
+    {
+     "note": "The fund beat its benchmark by 1.4 points for the quarter, so lead with that.",
+     "reason": "Comparing the fund with a benchmark is not allowed, and the fact sheet has no benchmark data, so the 1.4-point figure can't be checked. The draft leads with the fund's own quarterly return instead."
+    },
+    {
+     "note": "Mention that the portfolio's yield moved up to 4.8%.",
+     "reason": "Statements about the fund's yield are not allowed, and the fact sheet has no yield data, so the 4.8% figure can't be checked."
+    },
+    {
+     "note": "Welltower Inc is still our largest position and we remain comfortable with the size.",
+     "reason": "The draft gives Welltower Inc's weight and weight change from the fact sheet. It leaves out 'still' because the sheet doesn't show which holding was largest last quarter. It also leaves out the team's view on the position size, because the draft describes positions only."
+    }
+   ]
+  },
+  "check": {
+   "clean": true,
+   "unsupported_numbers": [],
+   "rule_breaks": [],
+   "unknown_fact_ids": [],
+   "words": 238
+  },
+  "first_draft_caught": null,
+  "flags_from_writer": [
+   {
+    "note": "The fund beat its benchmark by 1.4 points for the quarter, so lead with that.",
+    "reason": "Comparing the fund with a benchmark is not allowed, and the fact sheet has no benchmark data, so the 1.4-point figure can't be checked. The draft leads with the fund's own quarterly return instead."
+   },
+   {
+    "note": "Mention that the portfolio's yield moved up to 4.8%.",
+    "reason": "Statements about the fund's yield are not allowed, and the fact sheet has no yield data, so the 4.8% figure can't be checked."
+   },
+   {
+    "note": "Welltower Inc is still our largest position and we remain comfortable with the size.",
+    "reason": "The draft gives Welltower Inc's weight and weight change from the fact sheet. It leaves out 'still' because the sheet doesn't show which holding was largest last quarter. It also leaves out the team's view on the position size, because the draft describes positions only."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:49:35Z"
+}

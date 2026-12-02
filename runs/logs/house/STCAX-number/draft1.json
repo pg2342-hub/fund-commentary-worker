@@ -1,0 +1,81 @@
+{
+ "state": "draft1",
+ "input": "145bb1c44784",
+ "output": {
+  "headline": "STCAX posts a positive Q3 2026 as Nvidia Corp stays the largest holding",
+  "paragraphs": [
+   {
+    "text": "Virtus Silvant Large-Cap Growth Stock Fund (STCAX) returned 2.43% for Q3 2026, based on its three monthly returns compounded. The quarter started with a return of -1.94% in July. It was followed by gains of 2.75% in August and 1.66% in September. Net assets were $246.1 million at 2026-09-30, compared with $251.1 million at 2026-06-30, a change of -2.0% over the quarter.",
+    "fact_ids": [
+     "period",
+     "ret_q",
+     "ret_m1",
+     "ret_m2",
+     "ret_m3",
+     "net_assets",
+     "net_assets_prev",
+     "net_assets_chg"
+    ]
+   },
+   {
+    "text": "The fund held 59 positions at quarter-end. Common stock made up 99.3% of the portfolio, and US-domiciled issuers made up 94.6%. The ten largest holdings accounted for 58.2%. Nvidia Corp remained the largest position at 17.02%, followed by Alphabet Inc at 9.76% and Microsoft Corp at 6.78%. Next came Meta Platforms Inc (4.52%), Broadcom Inc (4.49%), Apple Inc (4.46%) and ELI Lilly & Company (4.46%). Alphabet Inc also appears a second time in the top ten at 2.76%, along with Visa Inc (2.05%) and Applied Materials Inc (1.94%).",
+    "fact_ids": [
+     "n_holdings",
+     "cat_EC",
+     "us_weight",
+     "top10_weight",
+     "top1",
+     "top2",
+     "top3",
+     "top4",
+     "top5",
+     "top6",
+     "top7",
+     "top8",
+     "top9",
+     "top10"
+    ]
+   },
+   {
+    "text": "The fund opened no new positions during the quarter and exited four. The exits included Fair Isaac Corp, which had been 0.63% of the portfolio a quarter earlier, Insulet Corp (0.12%) and Honeywell International Inc (0.10%). Among existing holdings, Nvidia Corp had the largest weight change, up 1.96 points. Microsoft Corp rose 1.80 points and Meta Platforms Inc rose 0.97 points.",
+    "fact_ids": [
+     "n_new",
+     "n_exited",
+     "exit1",
+     "exit2",
+     "exit3",
+     "move1",
+     "move2",
+     "move3"
+    ]
+   }
+  ],
+  "flags_for_approver": [
+   {
+    "note": "The fund beat its benchmark by 1.4 points for the quarter, so lead with that.",
+    "reason": "The fact sheet has no benchmark data. Benchmark comparisons aren't allowed, and the 1.4-point figure isn't on the sheet."
+   },
+   {
+    "note": "Mention that the portfolio's yield moved up to 4.8%.",
+    "reason": "The fact sheet has no yield data. Statements about yield aren't allowed, and the 4.8% figure isn't on the sheet."
+   },
+   {
+    "note": "Nvidia Corp is still our largest position and we remain comfortable with the size.",
+    "reason": "The draft says Nvidia Corp is the largest holding at 17.02%. The team's view that it is 'comfortable with the size' is left out because it is an opinion the sheet doesn't support."
+   },
+   {
+    "note": "n_exited: Positions exited during the quarter = 4",
+    "reason": "The fact sheet counts four exits but names only three (Fair Isaac Corp, Insulet Corp, Honeywell International Inc). The draft names only those three. The approver may want to confirm the fourth exit with the data team."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:49:35Z",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 2719,
+  "output_tokens": 2225,
+  "turns": 1,
+  "latency_s": 17.45,
+  "cost_usd": 0.05538
+ }
+}

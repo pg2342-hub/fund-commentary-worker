@@ -1,0 +1,233 @@
+{
+ "state": "facts",
+ "input": "de6f0cf40cf9",
+ "output": {
+  "ticker": "AWTIX",
+  "fund": "Virtus Duff & Phelps Water Fund",
+  "manager": "Duff & Phelps Investment Management",
+  "kind": "equity",
+  "period": "2026-09-30",
+  "quarter": "Q3 2026",
+  "facts": [
+   {
+    "id": "period",
+    "label": "Quarter covered",
+    "value": "2026-09-30",
+    "shown": "Q3 2026",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "ret_m1",
+    "label": "AWTIX total return, July",
+    "value": -1.07,
+    "shown": "-1.07%",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "ret_m2",
+    "label": "AWTIX total return, August",
+    "value": -0.11,
+    "shown": "-0.11%",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "ret_m3",
+    "label": "AWTIX total return, September",
+    "value": -3.62,
+    "shown": "-3.62%",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "ret_q",
+    "label": "AWTIX total return for Q3 2026 (three monthly returns compounded)",
+    "value": -4.75,
+    "shown": "-4.75%",
+    "source": "computed from N-PORT 2026-09-30"
+   },
+   {
+    "id": "net_assets",
+    "label": "Net assets at 2026-09-30",
+    "value": 457.8,
+    "shown": "$457.8 million",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "net_assets_prev",
+    "label": "Net assets at 2026-06-30",
+    "value": 504.1,
+    "shown": "$504.1 million",
+    "source": "N-PORT 2026-06-30"
+   },
+   {
+    "id": "net_assets_chg",
+    "label": "Change in net assets over the quarter",
+    "value": -9.2,
+    "shown": "-9.2%",
+    "source": "computed"
+   },
+   {
+    "id": "n_holdings",
+    "label": "Number of holdings",
+    "value": 37,
+    "shown": "37",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "top1",
+    "label": "Holding #1 by weight: Veralto Corp",
+    "value": 7.46,
+    "shown": "7.46%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Veralto Corp"
+   },
+   {
+    "id": "top2",
+    "label": "Holding #2 by weight: Sabesp - Companhia De Saneamento Basico Do Estado De Sao Paulo SA",
+    "value": 6.8,
+    "shown": "6.80%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Sabesp - Companhia De Saneamento Basico Do Estado De Sao Paulo SA"
+   },
+   {
+    "id": "top3",
+    "label": "Holding #3 by weight: Xylem Inc",
+    "value": 6.57,
+    "shown": "6.57%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Xylem Inc"
+   },
+   {
+    "id": "top4",
+    "label": "Holding #4 by weight: American Water Works Company Inc",
+    "value": 6.27,
+    "shown": "6.27%",
+    "source": "N-PORT 2026-09-30",
+    "name": "American Water Works Company Inc"
+   },
+   {
+    "id": "top5",
+    "label": "Holding #5 by weight: Ecolab Inc",
+    "value": 5.3,
+    "shown": "5.30%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Ecolab Inc"
+   },
+   {
+    "id": "top6",
+    "label": "Holding #6 by weight: United Utilities Group PLC",
+    "value": 4.74,
+    "shown": "4.74%",
+    "source": "N-PORT 2026-09-30",
+    "name": "United Utilities Group PLC"
+   },
+   {
+    "id": "top7",
+    "label": "Holding #7 by weight: Severn Trent PLC",
+    "value": 4.41,
+    "shown": "4.41%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Severn Trent PLC"
+   },
+   {
+    "id": "top8",
+    "label": "Holding #8 by weight: Core & Main Inc",
+    "value": 3.87,
+    "shown": "3.87%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Core & Main Inc"
+   },
+   {
+    "id": "top9",
+    "label": "Holding #9 by weight: Essential Utilities Inc",
+    "value": 3.77,
+    "shown": "3.77%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Essential Utilities Inc"
+   },
+   {
+    "id": "top10",
+    "label": "Holding #10 by weight: Watts Water Technologies Inc",
+    "value": 3.35,
+    "shown": "3.35%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Watts Water Technologies Inc"
+   },
+   {
+    "id": "top10_weight",
+    "label": "Weight of the ten largest holdings",
+    "value": 52.6,
+    "shown": "52.6%",
+    "source": "computed from N-PORT 2026-09-30"
+   },
+   {
+    "id": "cat_EC",
+    "label": "Weight in common stock",
+    "value": 99.4,
+    "shown": "99.4%",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "us_weight",
+    "label": "Weight in US-domiciled issuers",
+    "value": 63.8,
+    "shown": "63.8%",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "n_new",
+    "label": "New positions during the quarter",
+    "value": 1,
+    "shown": "1",
+    "source": "computed from both filings"
+   },
+   {
+    "id": "n_exited",
+    "label": "Positions exited during the quarter",
+    "value": 1,
+    "shown": "1",
+    "source": "computed from both filings"
+   },
+   {
+    "id": "new1",
+    "label": "New position: Sabesp - Companhia De Saneamento Basico Do Estado De Sao Paulo SA (weight at quarter end)",
+    "value": 0.25,
+    "shown": "0.25%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Sabesp - Companhia De Saneamento Basico Do Estado De Sao Paulo SA"
+   },
+   {
+    "id": "exit1",
+    "label": "Exited: American States Water Company (weight a quarter earlier)",
+    "value": 0.81,
+    "shown": "0.81%",
+    "source": "N-PORT 2026-06-30",
+    "name": "American States Water Company"
+   },
+   {
+    "id": "move1",
+    "label": "Weight change, Pentair PLC (points)",
+    "value": -2.87,
+    "shown": "-2.87 points",
+    "source": "computed from both filings",
+    "name": "Pentair PLC"
+   },
+   {
+    "id": "move2",
+    "label": "Weight change, Ecolab Inc (points)",
+    "value": 1.54,
+    "shown": "+1.54 points",
+    "source": "computed from both filings",
+    "name": "Ecolab Inc"
+   },
+   {
+    "id": "move3",
+    "label": "Weight change, Badger Meter Inc (points)",
+    "value": -1.32,
+    "shown": "-1.32 points",
+    "source": "computed from both filings",
+    "name": "Badger Meter Inc"
+   }
+  ]
+ },
+ "at": "2026-12-02T08:49:35Z"
+}

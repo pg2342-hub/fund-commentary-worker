@@ -1,0 +1,241 @@
+{
+ "state": "facts",
+ "input": "a06131ef9104",
+ "output": {
+  "ticker": "STCAX",
+  "fund": "Virtus Silvant Large-Cap Growth Stock Fund",
+  "manager": "Silvant Capital Management",
+  "kind": "equity",
+  "period": "2026-09-30",
+  "quarter": "Q3 2026",
+  "facts": [
+   {
+    "id": "period",
+    "label": "Quarter covered",
+    "value": "2026-09-30",
+    "shown": "Q3 2026",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "ret_m1",
+    "label": "STCAX total return, July",
+    "value": -1.94,
+    "shown": "-1.94%",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "ret_m2",
+    "label": "STCAX total return, August",
+    "value": 2.75,
+    "shown": "2.75%",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "ret_m3",
+    "label": "STCAX total return, September",
+    "value": 1.66,
+    "shown": "1.66%",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "ret_q",
+    "label": "STCAX total return for Q3 2026 (three monthly returns compounded)",
+    "value": 2.43,
+    "shown": "2.43%",
+    "source": "computed from N-PORT 2026-09-30"
+   },
+   {
+    "id": "net_assets",
+    "label": "Net assets at 2026-09-30",
+    "value": 246.1,
+    "shown": "$246.1 million",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "net_assets_prev",
+    "label": "Net assets at 2026-06-30",
+    "value": 251.1,
+    "shown": "$251.1 million",
+    "source": "N-PORT 2026-06-30"
+   },
+   {
+    "id": "net_assets_chg",
+    "label": "Change in net assets over the quarter",
+    "value": -2.0,
+    "shown": "-2.0%",
+    "source": "computed"
+   },
+   {
+    "id": "n_holdings",
+    "label": "Number of holdings",
+    "value": 59,
+    "shown": "59",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "top1",
+    "label": "Holding #1 by weight: Nvidia Corp",
+    "value": 17.02,
+    "shown": "17.02%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Nvidia Corp"
+   },
+   {
+    "id": "top2",
+    "label": "Holding #2 by weight: Alphabet Inc",
+    "value": 9.76,
+    "shown": "9.76%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Alphabet Inc"
+   },
+   {
+    "id": "top3",
+    "label": "Holding #3 by weight: Microsoft Corp",
+    "value": 6.78,
+    "shown": "6.78%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Microsoft Corp"
+   },
+   {
+    "id": "top4",
+    "label": "Holding #4 by weight: Meta Platforms Inc",
+    "value": 4.52,
+    "shown": "4.52%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Meta Platforms Inc"
+   },
+   {
+    "id": "top5",
+    "label": "Holding #5 by weight: Broadcom Inc",
+    "value": 4.49,
+    "shown": "4.49%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Broadcom Inc"
+   },
+   {
+    "id": "top6",
+    "label": "Holding #6 by weight: Apple Inc",
+    "value": 4.46,
+    "shown": "4.46%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Apple Inc"
+   },
+   {
+    "id": "top7",
+    "label": "Holding #7 by weight: ELI Lilly & Company",
+    "value": 4.46,
+    "shown": "4.46%",
+    "source": "N-PORT 2026-09-30",
+    "name": "ELI Lilly & Company"
+   },
+   {
+    "id": "top8",
+    "label": "Holding #8 by weight: Alphabet Inc",
+    "value": 2.76,
+    "shown": "2.76%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Alphabet Inc"
+   },
+   {
+    "id": "top9",
+    "label": "Holding #9 by weight: Visa Inc",
+    "value": 2.05,
+    "shown": "2.05%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Visa Inc"
+   },
+   {
+    "id": "top10",
+    "label": "Holding #10 by weight: Applied Materials Inc",
+    "value": 1.94,
+    "shown": "1.94%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Applied Materials Inc"
+   },
+   {
+    "id": "top10_weight",
+    "label": "Weight of the ten largest holdings",
+    "value": 58.2,
+    "shown": "58.2%",
+    "source": "computed from N-PORT 2026-09-30"
+   },
+   {
+    "id": "cat_EC",
+    "label": "Weight in common stock",
+    "value": 99.3,
+    "shown": "99.3%",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "us_weight",
+    "label": "Weight in US-domiciled issuers",
+    "value": 94.6,
+    "shown": "94.6%",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "n_new",
+    "label": "New positions during the quarter",
+    "value": 0,
+    "shown": "0",
+    "source": "computed from both filings"
+   },
+   {
+    "id": "n_exited",
+    "label": "Positions exited during the quarter",
+    "value": 4,
+    "shown": "4",
+    "source": "computed from both filings"
+   },
+   {
+    "id": "exit1",
+    "label": "Exited: Fair Isaac Corp (weight a quarter earlier)",
+    "value": 0.63,
+    "shown": "0.63%",
+    "source": "N-PORT 2026-06-30",
+    "name": "Fair Isaac Corp"
+   },
+   {
+    "id": "exit2",
+    "label": "Exited: Insulet Corp (weight a quarter earlier)",
+    "value": 0.12,
+    "shown": "0.12%",
+    "source": "N-PORT 2026-06-30",
+    "name": "Insulet Corp"
+   },
+   {
+    "id": "exit3",
+    "label": "Exited: Honeywell International Inc (weight a quarter earlier)",
+    "value": 0.1,
+    "shown": "0.10%",
+    "source": "N-PORT 2026-06-30",
+    "name": "Honeywell International Inc"
+   },
+   {
+    "id": "move1",
+    "label": "Weight change, Nvidia Corp (points)",
+    "value": 1.96,
+    "shown": "+1.96 points",
+    "source": "computed from both filings",
+    "name": "Nvidia Corp"
+   },
+   {
+    "id": "move2",
+    "label": "Weight change, Microsoft Corp (points)",
+    "value": 1.8,
+    "shown": "+1.80 points",
+    "source": "computed from both filings",
+    "name": "Microsoft Corp"
+   },
+   {
+    "id": "move3",
+    "label": "Weight change, Meta Platforms Inc (points)",
+    "value": 0.97,
+    "shown": "+0.97 points",
+    "source": "computed from both filings",
+    "name": "Meta Platforms Inc"
+   }
+  ]
+ },
+ "at": "2026-12-02T08:49:35Z"
+}

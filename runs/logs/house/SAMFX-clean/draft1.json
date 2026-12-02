@@ -1,0 +1,64 @@
+{
+ "state": "draft1",
+ "input": "c25ea694a9a0",
+ "output": {
+  "headline": "Virtus Seix Total Return Bond Fund: Q3 2026 returns, largest holdings and portfolio changes",
+  "paragraphs": [
+   {
+    "text": "The Virtus Seix Total Return Bond Fund (SAMFX) returned -3.71% for Q3 2026. That result came from returns of -1.31% in July, 0.30% in August and -2.72% in September. Net assets were $72.6 million on 2026-09-30, compared with $78.1 million on 2026-06-30. That is a change of -7.0% over the quarter.",
+    "fact_ids": [
+     "period",
+     "ret_q",
+     "ret_m1",
+     "ret_m2",
+     "ret_m3",
+     "net_assets",
+     "net_assets_prev",
+     "net_assets_chg"
+    ]
+   },
+   {
+    "text": "The fund held 114 positions at quarter end. T 3.5 01/15/29 remained the largest holding at 14.07%, and the portfolio team says it remains comfortable with the position's size. The next largest were T 4.625 08/15/36 at 9.49%, TII 1.25 04/15/31 at 7.18%, T 1.875 02/15/51 at 5.29% and T 5 05/15/56 at 2.38%. Together, the ten largest holdings made up 47.5% of the fund. By category, debt was 57.2%, mortgage-backed securities were 31.9% and other asset-backed securities were 9.0%. US-domiciled issuers were 95.6% of the fund.",
+    "fact_ids": [
+     "n_holdings",
+     "top1",
+     "top2",
+     "top3",
+     "top4",
+     "top5",
+     "top10_weight",
+     "cat_DBT",
+     "cat_ABS-MBS",
+     "cat_ABS-O",
+     "us_weight"
+    ]
+   },
+   {
+    "text": "During the quarter the fund opened 9 new positions and exited 5. The new positions included T 4.625 08/15/36 at 9.49%, T 5 05/15/56 at 2.38% and FNR 2026-51 GA at 1.24%. The fund sold out of T 4.375 05/15/36, which had a weight of 10.63% a quarter earlier. It also exited T 4.75 02/15/56 (2.43%) and Hona 5.732 03/16/56 144A (0.58%). Among positions held in both quarters, the largest weight change was in T 3.5 01/15/29, at -0.54 points. T 4.125 06/15/29 changed by -0.35 points, and TII 1.25 04/15/31 changed by +0.31 points.",
+    "fact_ids": [
+     "n_new",
+     "n_exited",
+     "new1",
+     "new2",
+     "new3",
+     "exit1",
+     "exit2",
+     "exit3",
+     "move1",
+     "move2",
+     "move3"
+    ]
+   }
+  ],
+  "flags_for_approver": []
+ },
+ "at": "2026-12-02T08:49:34Z",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 2980,
+  "output_tokens": 1876,
+  "turns": 1,
+  "latency_s": 15.03,
+  "cost_usd": 0.04944
+ }
+}

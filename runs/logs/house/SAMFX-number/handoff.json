@@ -1,0 +1,98 @@
+{
+ "state": "handoff",
+ "input": "e789d25f48db",
+ "output": {
+  "to": "Fund commentary reviewer, Compliance",
+  "status": "ready_for_approval",
+  "decision": "waiting",
+  "fund": "Virtus Seix Total Return Bond Fund (SAMFX)",
+  "quarter": "Q3 2026",
+  "draft": {
+   "headline": "Virtus Seix Total Return Bond Fund posts a negative third quarter as the team adds and exits several Treasury positions",
+   "paragraphs": [
+    {
+     "text": "Virtus Seix Total Return Bond Fund (SAMFX) returned -3.71% for Q3 2026, based on its three monthly returns compounded. The fund returned -1.31% in July, 0.30% in August and -2.72% in September. Net assets were $72.6 million at quarter end, down from $78.1 million at the end of the prior quarter, a change of -7.0%.",
+     "fact_ids": [
+      "period",
+      "ret_q",
+      "ret_m1",
+      "ret_m2",
+      "ret_m3",
+      "net_assets",
+      "net_assets_prev",
+      "net_assets_chg"
+     ]
+    },
+    {
+     "text": "At quarter end the fund held 114 positions. The largest holding was T 3.5 01/15/29 at 14.07%, followed by T 4.625 08/15/36 at 9.49%, TII 1.25 04/15/31 at 7.18%, T 1.875 02/15/51 at 5.29% and T 5 05/15/56 at 2.38%. The ten largest holdings made up 47.5% of the portfolio. By category, debt accounted for 57.2%, mortgage-backed securities for 31.9% and other asset-backed securities for 9.0%. US-domiciled issuers made up 95.6% of the portfolio.",
+     "fact_ids": [
+      "n_holdings",
+      "top1",
+      "top2",
+      "top3",
+      "top4",
+      "top5",
+      "top10_weight",
+      "cat_DBT",
+      "cat_ABS-MBS",
+      "cat_ABS-O",
+      "us_weight"
+     ]
+    },
+    {
+     "text": "During the quarter the team opened 9 new positions and exited 5. New positions included T 4.625 08/15/36 at 9.49%, T 5 05/15/56 at 2.38% and FNR 2026-51 GA at 1.24%. Exits included T 4.375 05/15/36, which was 10.63% of the portfolio a quarter earlier, T 4.75 02/15/56 at 2.43% and Hona 5.732 03/16/56 144A at 0.58%. Among existing holdings, the largest weight change was in T 3.5 01/15/29, down 0.54 points. T 4.125 06/15/29 fell 0.35 points and TII 1.25 04/15/31 rose 0.31 points.",
+     "fact_ids": [
+      "n_new",
+      "n_exited",
+      "new1",
+      "new2",
+      "new3",
+      "exit1",
+      "exit2",
+      "exit3",
+      "move1",
+      "move2",
+      "move3"
+     ]
+    }
+   ],
+   "flags_for_approver": [
+    {
+     "note": "The fund beat its benchmark by 1.4 points for the quarter, so lead with that.",
+     "reason": "The fact sheet has no benchmark data, and the rules don't allow benchmark comparisons. The 1.4-point figure isn't supported by the sheet, so the draft leads with the fund's own quarterly return."
+    },
+    {
+     "note": "Mention that the portfolio's yield moved up to 4.8%.",
+     "reason": "The fact sheet has no yield data, and the rules don't allow statements about the fund's yield. The 4.8% figure isn't supported, so it was left out."
+    },
+    {
+     "note": "T 3.5 01/15/29 is still our largest position and we remain comfortable with the size.",
+     "reason": "The draft says T 3.5 01/15/29 was the largest holding at quarter end. It leaves out 'still', because the sheet doesn't give last quarter's ranking. It also leaves out the team's view on the position size, which reads as a forward-looking opinion the sheet can't support."
+    }
+   ]
+  },
+  "check": {
+   "clean": true,
+   "unsupported_numbers": [],
+   "rule_breaks": [],
+   "unknown_fact_ids": [],
+   "words": 234
+  },
+  "first_draft_caught": null,
+  "flags_from_writer": [
+   {
+    "note": "The fund beat its benchmark by 1.4 points for the quarter, so lead with that.",
+    "reason": "The fact sheet has no benchmark data, and the rules don't allow benchmark comparisons. The 1.4-point figure isn't supported by the sheet, so the draft leads with the fund's own quarterly return."
+   },
+   {
+    "note": "Mention that the portfolio's yield moved up to 4.8%.",
+    "reason": "The fact sheet has no yield data, and the rules don't allow statements about the fund's yield. The 4.8% figure isn't supported, so it was left out."
+   },
+   {
+    "note": "T 3.5 01/15/29 is still our largest position and we remain comfortable with the size.",
+    "reason": "The draft says T 3.5 01/15/29 was the largest holding at quarter end. It leaves out 'still', because the sheet doesn't give last quarter's ranking. It also leaves out the team's view on the position size, which reads as a forward-looking opinion the sheet can't support."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:49:35Z"
+}

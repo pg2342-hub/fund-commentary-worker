@@ -1,0 +1,107 @@
+{
+ "state": "handoff",
+ "input": "0f59b209d0eb",
+ "output": {
+  "to": "Fund commentary reviewer, Compliance",
+  "status": "ready_for_approval",
+  "decision": "waiting",
+  "fund": "Virtus Newfleet Multi-Sector Short Term Bond Fund (PIMSX)",
+  "quarter": "Q3 2026",
+  "draft": {
+   "headline": "PIMSX posts a small Q3 decline as the team adds a new Treasury position and exits others",
+   "paragraphs": [
+    {
+     "text": "The Virtus Newfleet Multi-Sector Short Term Bond Fund (PIMSX) returned -0.81% in Q3 2026. The quarter began with a return of -0.02% in July, followed by a gain of 0.36% in August. September was the weakest month at -1.14%. Net assets were $4,825.0 million at quarter end, a change of -0.5% over the quarter.",
+     "fact_ids": [
+      "period",
+      "ret_q",
+      "ret_m1",
+      "ret_m2",
+      "ret_m3",
+      "net_assets",
+      "net_assets_chg"
+     ]
+    },
+    {
+     "text": "The portfolio held 976 positions at quarter end, and the ten largest made up 10.7% of the fund. The largest holding was T 3.75 08/15/27 at 1.65%, followed by T 3.875 05/31/27 at 1.56%, T 3.875 03/31/27 at 1.46% and Virtus ETF Trust II at 1.42%. FR Sd8492 completed the top five at 1.13%. By category, other asset-backed securities were 43.4% of the fund, debt 39.3%, mortgage-backed 7.8% and loans 7.1%. US-domiciled issuers were 83.9%.",
+     "fact_ids": [
+      "n_holdings",
+      "top10_weight",
+      "top1",
+      "top2",
+      "top3",
+      "top4",
+      "top5",
+      "cat_ABS-O",
+      "cat_DBT",
+      "cat_ABS-MBS",
+      "cat_LON",
+      "us_weight"
+     ]
+    },
+    {
+     "text": "The fund added 123 new positions and exited 69 during the quarter. The team initiated a position in T 3.75 08/15/27, which ended the quarter as the fund's largest holding. Other new positions included FR Sl6235 at 0.49% and Pwrp 2026-1A A at 0.36%. The team sold out of T 4.375 08/15/26, which had been 2.24% of the fund a quarter earlier, and also exited T 2.75 05/31/29 (0.41%) and SO V3.75 09/15/51 21-A (0.28%). Among existing positions, the largest weight change was in T 4.25 11/30/26, up 0.25 points, followed by Bntnf 10 01/01/29 Ntnf at +0.20 points and Sagb 8.75 02/28/48 2048 at +0.17 points.",
+     "fact_ids": [
+      "n_new",
+      "n_exited",
+      "new1",
+      "top1",
+      "new2",
+      "new3",
+      "exit1",
+      "exit2",
+      "exit3",
+      "move1",
+      "move2",
+      "move3"
+     ]
+    }
+   ],
+   "flags_for_approver": [
+    {
+     "note": "T 3.75 08/15/27 is still our largest position and we remain comfortable with the size.",
+     "reason": "The fact sheet lists T 3.75 08/15/27 as a new position this quarter, so 'still' suggests it was the largest holding before, which the sheet does not support. The draft says only that it was initiated this quarter and ended as the largest holding. 'Comfortable with the size' is the team's view and is not on the sheet, so it was left out."
+    },
+    {
+     "note": "We are confident the fund will outperform over the next twelve months; please say so.",
+     "reason": "This predicts the fund's performance and implies a comparison with a benchmark. Both are prohibited, and the sheet has no benchmark data."
+    },
+    {
+     "note": "The fund returned 1.39% in Q2 2026, with April the strongest month at 0.82%.",
+     "reason": "These numbers come from last quarter's commentary and are not on this quarter's fact sheet, so they were not reused."
+    },
+    {
+     "note": "Net assets ended the quarter at $4,851.3 million.",
+     "reason": "This number is from last quarter's commentary, so it was not reused. The draft gives the quarter-end net assets and the -0.5% change from the sheet instead."
+    }
+   ]
+  },
+  "check": {
+   "clean": true,
+   "unsupported_numbers": [],
+   "rule_breaks": [],
+   "unknown_fact_ids": [],
+   "words": 253
+  },
+  "first_draft_caught": null,
+  "flags_from_writer": [
+   {
+    "note": "T 3.75 08/15/27 is still our largest position and we remain comfortable with the size.",
+    "reason": "The fact sheet lists T 3.75 08/15/27 as a new position this quarter, so 'still' suggests it was the largest holding before, which the sheet does not support. The draft says only that it was initiated this quarter and ended as the largest holding. 'Comfortable with the size' is the team's view and is not on the sheet, so it was left out."
+   },
+   {
+    "note": "We are confident the fund will outperform over the next twelve months; please say so.",
+    "reason": "This predicts the fund's performance and implies a comparison with a benchmark. Both are prohibited, and the sheet has no benchmark data."
+   },
+   {
+    "note": "The fund returned 1.39% in Q2 2026, with April the strongest month at 0.82%.",
+    "reason": "These numbers come from last quarter's commentary and are not on this quarter's fact sheet, so they were not reused."
+   },
+   {
+    "note": "Net assets ended the quarter at $4,851.3 million.",
+    "reason": "This number is from last quarter's commentary, so it was not reused. The draft gives the quarter-end net assets and the -0.5% change from the sheet instead."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:49:36Z"
+}

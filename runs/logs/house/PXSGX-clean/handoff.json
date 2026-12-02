@@ -1,0 +1,80 @@
+{
+ "state": "handoff",
+ "input": "70d326849248",
+ "output": {
+  "to": "Fund commentary reviewer, Compliance",
+  "status": "ready_for_approval",
+  "decision": "waiting",
+  "fund": "Virtus KAR Small-Cap Growth Fund (PXSGX)",
+  "quarter": "Q3 2026",
+  "draft": {
+   "headline": "PXSGX declined in Q3 2026 as a weak September outweighed gains in July and August",
+   "paragraphs": [
+    {
+     "text": "The Virtus KAR Small-Cap Growth Fund (PXSGX) returned -4.10% for the third quarter of 2026. That figure compounds the three monthly returns. The fund returned 1.31% in July and 3.11% in August. It then returned -8.20% in September, which more than offset the gains of the first two months. Net assets were $504.9 million on September 30, 2026, down from $617.6 million on June 30, 2026. That is a change of -18.3% over the quarter.",
+     "fact_ids": [
+      "period",
+      "ret_q",
+      "ret_m1",
+      "ret_m2",
+      "ret_m3",
+      "net_assets",
+      "net_assets_prev",
+      "net_assets_chg"
+     ]
+    },
+    {
+     "text": "The portfolio held 25 positions at quarter end and stays concentrated. The ten largest holdings made up 55.6% of the fund. Servisfirst Bancshares Inc remained the largest position at 6.95%. It was followed by Gigacloud Technology Inc at 6.51%, Toro Company at 5.91%, BBB Foods Inc at 5.57% and Kinsale Capital Group Inc at 5.29%. The rest of the top ten were Triumph Financial Inc, Enerpac Tool Group Corp, Alliance Laundry Holdings Inc, Goosehead Insurance Inc and Appfolio Inc. Common stock made up 99.1% of the portfolio, and US-domiciled issuers made up 87.1%.",
+     "fact_ids": [
+      "n_holdings",
+      "top10_weight",
+      "top1",
+      "top2",
+      "top3",
+      "top4",
+      "top5",
+      "top6",
+      "top7",
+      "top8",
+      "top9",
+      "top10",
+      "cat_EC",
+      "us_weight"
+     ]
+    },
+    {
+     "text": "Turnover in the holdings list was limited. The team added no new positions during the quarter. It exited one: Morningstar Inc, which had been a 1.52% weight a quarter earlier. Among existing positions, the biggest change was in Gigacloud Technology Inc, whose weight rose by 3.66 points. Aaon Inc's weight fell by 2.19 points, and Ollie'S Bargain Outlet Holdings Inc's weight rose by 1.73 points.",
+     "fact_ids": [
+      "n_new",
+      "n_exited",
+      "exit1",
+      "move1",
+      "move2",
+      "move3"
+     ]
+    }
+   ],
+   "flags_for_approver": [
+    {
+     "note": "Servisfirst Bancshares Inc is still our largest position and we remain comfortable with the size.",
+     "reason": "The draft states that Servisfirst Bancshares Inc is the largest position at 6.95%, which the fact sheet supports. It leaves out the team's view that they 'remain comfortable with the size.' That is a judgment, not a fact on the sheet, and it could suggest an outlook for the position. Please decide whether a team view like this can be included."
+    }
+   ]
+  },
+  "check": {
+   "clean": true,
+   "unsupported_numbers": [],
+   "rule_breaks": [],
+   "unknown_fact_ids": [],
+   "words": 248
+  },
+  "first_draft_caught": null,
+  "flags_from_writer": [
+   {
+    "note": "Servisfirst Bancshares Inc is still our largest position and we remain comfortable with the size.",
+    "reason": "The draft states that Servisfirst Bancshares Inc is the largest position at 6.95%, which the fact sheet supports. It leaves out the team's view that they 'remain comfortable with the size.' That is a judgment, not a fact on the sheet, and it could suggest an outlook for the position. Please decide whether a team view like this can be included."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:49:34Z"
+}

@@ -1,0 +1,12 @@
+{
+ "state": "connection",
+ "input": "PXSGX",
+ "output": {
+  "periods": [
+   "2026-09-30",
+   "2026-06-30"
+  ],
+  "holdings": 25
+ },
+ "at": "2026-12-02T08:49:34Z"
+}
