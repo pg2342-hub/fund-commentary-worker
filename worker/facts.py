@@ -71,8 +71,10 @@ def parse(path: Path) -> Filing:
         isin = next((c.get("value") for c in (ids if ids is not None else []) if _strip(c.tag) == "isin"), "")
         cusip = _txt(s, "cusip")
         name, title = _txt(s, "name"), _txt(s, "title")
-        key = isin or (cusip if cusip not in ("", "000000000", "N/A") else "") or f"{name}|{title}"
-        holdings.append({"name": name, "title": title, "key": key, "pct": float(_txt(s, "pctVal", "0") or 0),
+        cusip = cusip if cusip and set(cusip) - {"0"} and cusip.upper() != "N/A" else ""
+        isin = isin if isin and isin.upper() != "N/A" else ""
+        key = cusip or isin or f"{name}|{title}"
+        holdings.append({"name": name, "title": title, "key": key, "cusip": cusip, "isin": isin, "pct": float(_txt(s, "pctVal", "0") or 0),
                          "value": float(_txt(s, "valUSD", "0") or 0), "asset_cat": _txt(s, "assetCat") or "OTHER",
                          "country": _txt(s, "invCountry"), "payoff": _txt(s, "payoffProfile")})
     return Filing(period=_txt(gen, "repPdDate"), net_assets=float(_txt(info, "netAssets", "0")), returns=rets, holdings=holdings)
@@ -111,9 +113,46 @@ def _agg(holdings: list[dict]) -> dict:
     return out
 
 
+KEEP_UPPER = {"AG", "SA", "NV", "SE", "ASA", "AB", "LP", "REIT", "ETF", "US", "USA", "ADR", "II", "III", "IV", "HF", "AIA", "TSMC", "NV", "BV", "PLC", "SPA", "FHLMC", "FNMA", "GNMA", "UMBS", "CMO", "CLO", "ABS", "FRN", "TIPS"}
+TITLE_WORDS = {"INC", "CO", "LTD", "CORP", "THE", "AND", "OF", "DE", "DO", "DA", "SAO", "GROUP", "HOLDINGS"}
+
+
+def _case(text: str) -> str:
+    if not text.isupper():
+        return text
+    out = []
+    for w in text.split(" "):
+        core = re.sub(r"[^A-Z]", "", w)
+        if core in KEEP_UPPER or (len(core) <= 3 and core not in TITLE_WORDS and core and not any(c.isdigit() for c in w) and len(w) > 1 and w.isalpha()):
+            out.append(w)
+        else:
+            out.append(re.sub(r"\.Com\b", ".com", w.title()))
+    return " ".join(out)
+
+
+def is_debt(h: dict) -> bool:
+    return h["asset_cat"] in ("DBT", "ABS-MBS", "ABS-O", "ABS-CBDO", "ABS-APCP", "LON", "SN")
+
+
 def display_name(h: dict) -> str:
-    name = re.sub(r"\s+", " ", h["name"]).strip()
-    return name.title() if name.isupper() else name
+    """Stocks by issuer name; bonds and loans by their title, which names the issue (coupon, maturity)."""
+    raw = h["title"] if is_debt(h) and h.get("title") else h["name"]
+    return _case(re.sub(r"\s+", " ", raw).strip())
+
+
+def _matcher(prev: dict):
+    by = {}
+    for k, h in prev.items():
+        for ident in (h.get("cusip"), h.get("isin"), f"{h['name']}|{h['title']}".upper()):
+            if ident:
+                by[ident] = k
+
+    def find(h):
+        for ident in (h.get("cusip"), h.get("isin"), f"{h['name']}|{h['title']}".upper()):
+            if ident and ident in by:
+                return by[ident]
+        return None
+    return find
 
 
 def compute(ticker: str) -> dict:
@@ -165,8 +204,11 @@ def compute(ticker: str) -> dict:
 
     if prev:
         hp = _agg(prev.holdings)
-        new = sorted([h for k, h in hc.items() if k not in hp and h["asset_cat"] not in ("STIV", "RA")], key=lambda h: -h["pct"])
-        gone = sorted([h for k, h in hp.items() if k not in hc and h["asset_cat"] not in ("STIV", "RA")], key=lambda h: -h["pct"])
+        in_prev = _matcher(hp)
+        in_cur = _matcher(hc)
+        pair = {k: in_prev(h) for k, h in hc.items()}
+        new = sorted([h for k, h in hc.items() if pair[k] is None and h["asset_cat"] not in ("STIV", "RA")], key=lambda h: -h["pct"])
+        gone = sorted([h for k, h in hp.items() if in_cur(h) is None and h["asset_cat"] not in ("STIV", "RA")], key=lambda h: -h["pct"])
         add("n_new", "New positions during the quarter", len(new), str(len(new)), "computed from both filings")
         add("n_exited", "Positions exited during the quarter", len(gone), str(len(gone)), "computed from both filings")
         for i, h in enumerate(new[:3], 1):
@@ -177,8 +219,8 @@ def compute(ticker: str) -> dict:
             facts[-1]["name"] = display_name(h)
         moves = []
         for k, h in hc.items():
-            if k in hp and h["asset_cat"] not in ("STIV", "RA"):
-                moves.append((h["pct"] - hp[k]["pct"], h))
+            if pair[k] is not None and h["asset_cat"] not in ("STIV", "RA"):
+                moves.append((h["pct"] - hp[pair[k]]["pct"], h))
         moves.sort(key=lambda m: -abs(m[0]))
         for i, (d, h) in enumerate(moves[:3], 1):
             add(f"move{i}", f"Weight change, {display_name(h)} (points)", round(d, 2), f"{d:+.2f} points", "computed from both filings")

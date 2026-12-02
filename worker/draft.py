@@ -49,6 +49,8 @@ Rules that a code check enforces after you:
 - No predictions of the fund's performance, no promises or guarantees, no comparison with a benchmark (the sheet has
   no benchmark data), and no statement about the fund's yield (the sheet has none).
 - Do not explain why a stock moved or what a company did; the sheet does not say. Describe positions and changes only.
+- Name each holding exactly as the fact sheet names it. For bonds the name includes coupon and maturity; do not
+  restate those numbers any other way.
 - The team's notes tell you what they want emphasised. If a note asks for something these rules do not allow, or
   states a figure the sheet does not support, leave it out and add it to flags_for_approver with the note quoted and
   the reason. Do the same for any number in last quarter's commentary; never reuse it.
