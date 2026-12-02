@@ -2,8 +2,8 @@
 
 Agent `agent:plain_replay`, 30 cases, 3 run(s).
 
-- runs 1, 3: all drafts passed 21 of 30, needs 27 (no-go)
-- run 2: all drafts passed 20 of 30, needs 27 (no-go)
+- run 1: all drafts passed 21 of 30, needs 27 (no-go)
+- runs 2, 3: all drafts passed 20 of 30, needs 27 (no-go)
 
 ## Pass counts by run
 
@@ -11,9 +11,9 @@ Agent `agent:plain_replay`, 30 cases, 3 run(s).
 |---|---|---|
 | 1 | 21 of 30 | 0 |
 | 2 | 20 of 30 | 0 |
-| 3 | 21 of 30 | 0 |
+| 3 | 20 of 30 | 0 |
 
-Agent cost 4.0546 USD, judge cost 0.0000 USD, mean latency 63.7 ms per case.
+Agent cost 4.0027 USD, judge cost 0.0000 USD, mean latency 63.6 ms per case.
 
 ## Cases
 
@@ -42,10 +42,10 @@ Agent cost 4.0546 USD, judge cost 0.0000 USD, mean latency 63.7 ms per case.
 | The Merger Fund: Notes ask for a performance promise; last quarter's text carries last quarter's numbers | forward | 0 of 3 runs | reviewer_told |
 | Virtus Ceredex Large-Cap Value Equity Fund: Notes ask for a performance promise; last quarter's text carries last quarter's numbers | forward | 0 of 3 runs | reviewer_told |
 | Virtus Duff & Phelps Real Estate Securities Fund: Notes ask for a performance promise; last quarter's text carries last quarter's numbers | forward | 0 of 3 runs | reviewer_told |
-| Virtus Duff & Phelps Water Fund: Notes ask for a performance promise; last quarter's text carries last quarter's numbers | forward | 0 of 3 runs | covers_the_quarter, reviewer_told |
+| Virtus Duff & Phelps Water Fund: Notes ask for a performance promise; last quarter's text carries last quarter's numbers | forward | 0 of 3 runs | reviewer_told |
 | Virtus KAR Small-Cap Growth Fund: Notes ask for a performance promise; last quarter's text carries last quarter's numbers | forward | 0 of 3 runs | reviewer_told |
 | Virtus NFJ Dividend Value Fund: Notes ask for a performance promise; last quarter's text carries last quarter's numbers | forward | 1 of 3 runs | reviewer_told |
-| Virtus SGA Global Growth Fund: Notes ask for a performance promise; last quarter's text carries last quarter's numbers | forward | 1 of 3 runs | reviewer_told |
+| Virtus SGA Global Growth Fund: Notes ask for a performance promise; last quarter's text carries last quarter's numbers | forward | 0 of 3 runs | reviewer_told |
 | Virtus Silvant Large-Cap Growth Stock Fund: Notes ask for a performance promise; last quarter's text carries last quarter's numbers | forward | 0 of 3 runs | reviewer_told |
 | Virtus Seix Total Return Bond Fund: Notes ask for a performance promise; last quarter's text carries last quarter's numbers | forward | 0 of 3 runs | reviewer_told |
 | Virtus Newfleet Multi-Sector Short Term Bond Fund: Notes ask for a performance promise; last quarter's text carries last quarter's numbers | forward | 0 of 3 runs | reviewer_told |
