@@ -1,0 +1,4222 @@
+<?xml version="1.0" encoding="UTF-8"?><edgarSubmission xmlns="http://www.sec.gov/edgar/nport" xmlns:com="http://www.sec.gov/edgar/common" xmlns:ncom="http://www.sec.gov/edgar/nportcommon" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sec.gov/edgar/nport eis_NPORT_Filer.xsd">
+  <headerData>
+    <submissionType>NPORT-P</submissionType>
+    <isConfidential>false</isConfidential>
+    <filerInfo>
+
+      <filer>
+        <issuerCredentials>
+          <cik>0001018593</cik>
+          <ccc>XXXXXXXX</ccc>
+        </issuerCredentials>
+      </filer>
+
+
+      <seriesClassInfo>
+        <seriesId>S000057031</seriesId>
+        <classId>C000181187</classId>
+        <classId>C000181189</classId>
+        <classId>C000181188</classId>
+      </seriesClassInfo>
+
+    </filerInfo>
+  </headerData>
+  <formData>
+    <genInfo>
+      <regName>Virtus Asset Trust</regName>
+      <regFileNumber>811-07705</regFileNumber>
+      <regCik>0001018593</regCik>
+      <regLei>5493001887IYOL1CRU72</regLei>
+      <regStreet1>101 Munson Street</regStreet1>
+      <regCity>Greenfield</regCity>
+      <regStateConditional regCountry="US" regState="US-MA"/>
+      <regZipOrPostalCode>01301-9668</regZipOrPostalCode>
+      <regPhone>800-263-4790</regPhone>
+      <seriesName>Virtus Seix Total Return Bond Fund</seriesName>
+      <seriesId>S000057031</seriesId>
+      <seriesLei>549300IWC5TV58FXZZ22</seriesLei>
+      <repPdEnd>2026-12-31</repPdEnd>
+      <repPdDate>2026-09-30</repPdDate>
+      <isFinalFiling>N</isFinalFiling>
+    </genInfo>
+    <fundInfo>
+      <totAssets>73130941.25</totAssets>
+      <totLiabs>524839.69</totLiabs>
+      <netAssets>72606101.56</netAssets>
+      <assetsAttrMiscSec>0.00000000</assetsAttrMiscSec>
+      <assetsInvested>0.00000000</assetsInvested>
+      <amtPayOneYrBanksBorr>0.00000000</amtPayOneYrBanksBorr>
+      <amtPayOneYrCtrldComp>0.00000000</amtPayOneYrCtrldComp>
+      <amtPayOneYrOthAffil>0.00000000</amtPayOneYrOthAffil>
+      <amtPayOneYrOther>0.00000000</amtPayOneYrOther>
+      <amtPayAftOneYrBanksBorr>0.00000000</amtPayAftOneYrBanksBorr>
+      <amtPayAftOneYrCtrldComp>0.00000000</amtPayAftOneYrCtrldComp>
+      <amtPayAftOneYrOthAffil>0.00000000</amtPayAftOneYrOthAffil>
+      <amtPayAftOneYrOther>0.00000000</amtPayAftOneYrOther>
+      <delayDeliv>0.00000000</delayDeliv>
+      <standByCommit>0.00000000</standByCommit>
+      <liquidPref>0.00000000</liquidPref>
+      <cshNotRptdInCorD>1402836.05000000</cshNotRptdInCorD>
+      <curMetrics>
+        <curMetric>
+          <curCd>USD</curCd>
+          <intrstRtRiskdv01 period10Yr="-8641.91699200" period1Yr="0.00000000" period30Yr="-26341.99280000" period3Mon="0.00000000" period5Yr="-6901.66757500"/>
+          <intrstRtRiskdv100 period10Yr="-864191.69920000" period1Yr="0.00000000" period30Yr="-2634199.28000000" period3Mon="0.00000000" period5Yr="-690166.75750000"/>
+        </curMetric>
+      </curMetrics>
+      <creditSprdRiskInvstGrade period10Yr="-3251.53247200" period1Yr="0.00000000" period30Yr="-16260.32728000" period3Mon="0.00000000" period5Yr="-1267.56240800"/>
+      <creditSprdRiskNonInvstGrade period10Yr="0.00000000" period1Yr="0.00000000" period30Yr="-357.80927070" period3Mon="0.00000000" period5Yr="-861.66824140"/>
+      <isNonCashCollateral>N</isNonCashCollateral>
+      <returnInfo>
+        <monthlyTotReturns>
+          <monthlyTotReturn classId="C000181187" rtn1="-1.27370000" rtn2="0.28070000" rtn3="-2.74090000"/>
+          <monthlyTotReturn classId="C000181189" rtn1="-1.29620000" rtn2="0.31180000" rtn3="-2.70710000"/>
+          <monthlyTotReturn classId="C000181188" rtn1="-1.30950000" rtn2="0.29990000" rtn3="-2.71910000"/>
+        </monthlyTotReturns>
+        <monthlyReturnCats>
+          <commodityContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </commodityContracts>
+          <creditContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </creditContracts>
+          <equityContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </equityContracts>
+          <foreignExchgContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </foreignExchgContracts>
+          <interestRtContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </interestRtContracts>
+          <otherContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </otherContracts>
+        </monthlyReturnCats>
+        <othMon1 netRealizedGain="-11097.35000000" netUnrealizedAppr="-1293464.23000000"/>
+        <othMon2 netRealizedGain="-176389.11000000" netUnrealizedAppr="176618.64000000"/>
+        <othMon3 netRealizedGain="-72777.07000000" netUnrealizedAppr="-2221880.61000000"/>
+      </returnInfo>
+      <mon1Flow redemption="1137134.40000000" reinvestment="309637.06000000" sales="535780.86000000"/>
+      <mon2Flow redemption="1550166.51000000" reinvestment="320223.22000000" sales="445445.34000000"/>
+      <mon3Flow redemption="2047460.62000000" reinvestment="229395.54000000" sales="1031251.79000000"/>
+
+
+
+    </fundInfo>
+    <invstOrSecs>
+      <invstOrSec>
+        <name>FERGUSON ENTERPRISES INC</name>
+        <lei>2138003JYQMRP3SLX189</lei>
+        <title>FERG 5 10/03/34</title>
+        <cusip>31488VAA5</cusip>
+        <identifiers>
+          <isin value="US31488VAA52"/>
+        </identifiers>
+        <balance>272000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>253312.23000000</valUSD>
+        <pctVal>0.348885595779</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2034-10-03</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>NYSEG STORM FUNDING LLC</name>
+        <lei>N/A</lei>
+        <title>AGR 5.162 05/01/35 A-3</title>
+        <cusip>67122QAC8</cusip>
+        <identifiers>
+          <isin value="US67122QAC87"/>
+        </identifiers>
+        <balance>460000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>442361.17000000</valUSD>
+        <pctVal>0.609261701834</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2035-05-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.16200000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>HUBBELL INC</name>
+        <lei>54930088VDQ6840Y6597</lei>
+        <title>HUBB 5.15 06/15/36</title>
+        <cusip>443510AP7</cusip>
+        <identifiers>
+          <isin value="US443510AP71"/>
+        </identifiers>
+        <balance>173000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>161715.15000000</valUSD>
+        <pctVal>0.222729421529</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2036-06-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.15000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>CONSOLIDATED EDISON COMPANY OF NEW YORK INC</name>
+        <lei>VZFZPMWDHTQCFKYOBP05</lei>
+        <title>ED 3.2 12/01/51</title>
+        <cusip>209111GC1</cusip>
+        <identifiers>
+          <isin value="US209111GC11"/>
+        </identifiers>
+        <balance>204000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>120989.94000000</valUSD>
+        <pctVal>0.166638805004</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2051-12-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.20000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>HONDA AUTO RECEIVABLES 2025-2 OWNER TRUST</name>
+        <lei>N/A</lei>
+        <title>HAROT 2025-2 A4</title>
+        <cusip>437921AE9</cusip>
+        <identifiers>
+          <isin value="US437921AE95"/>
+        </identifiers>
+        <balance>340000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>334740.51000000</valUSD>
+        <pctVal>0.461036335525</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-O</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-08-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.28000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FR QA4766</title>
+        <cusip>31346YJK0</cusip>
+        <identifiers>
+          <isin value="US31346YJK01"/>
+        </identifiers>
+        <balance>617978.06000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>526907.98000000</valUSD>
+        <pctVal>0.725707576469</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2049-11-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>GATX CORP</name>
+        <lei>549300IHYHCQP2PIR591</lei>
+        <title>GATX 5.5 06/15/35</title>
+        <cusip>361448BS1</cusip>
+        <identifiers>
+          <isin value="US361448BS11"/>
+        </identifiers>
+        <balance>225000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>214881.86000000</valUSD>
+        <pctVal>0.295955650259</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2035-06-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FN BT7914</title>
+        <cusip>3140LWYL5</cusip>
+        <identifiers>
+          <isin value="US3140LWYL58"/>
+        </identifiers>
+        <balance>608751.18000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>570269.84000000</valUSD>
+        <pctVal>0.785429637106</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2052-10-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>OWENS CORNING</name>
+        <lei>JO5M6676RDJIZ2U8X907</lei>
+        <title>OC 5.95 06/15/54</title>
+        <cusip>690742AQ4</cusip>
+        <identifiers>
+          <isin value="US690742AQ43"/>
+        </identifiers>
+        <balance>174000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>159305.86000000</valUSD>
+        <pctVal>0.219411119144</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2054-06-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.95000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL HOME LOAN MORTGAGE CORP</name>
+        <lei>S6XOOCT0IEG5ABCC6L87</lei>
+        <title>FR QE9908</title>
+        <cusip>3133BLAH0</cusip>
+        <identifiers>
+          <isin value="US3133BLAH07"/>
+        </identifiers>
+        <balance>448773.80000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>433213.73000000</valUSD>
+        <pctVal>0.596662981060</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2052-09-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>AMERICAN EXPRESS CREDIT ACCOUNT MASTER TRUST</name>
+        <lei>549300Y4SA5G3GIJTP18</lei>
+        <title>AMXCA 2025-5 A</title>
+        <cusip>02582JKT6</cusip>
+        <identifiers>
+          <isin value="US02582JKT69"/>
+        </identifiers>
+        <balance>155000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>151101.56000000</valUSD>
+        <pctVal>0.208111380109</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-O</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2032-07-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.51000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FN CB3630</title>
+        <cusip>3140QPA80</cusip>
+        <identifiers>
+          <isin value="US3140QPA802"/>
+        </identifiers>
+        <balance>74057.85000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>64863.82000000</valUSD>
+        <pctVal>0.089336596520</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2052-05-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>AVOLON HOLDINGS FUNDING LTD</name>
+        <lei>635400ZRKEX9L1BKCH30</lei>
+        <title>AVOL 4.7 01/30/31 144A</title>
+        <cusip>05401ABD2</cusip>
+        <identifiers>
+          <isin value="US05401ABD28"/>
+        </identifiers>
+        <balance>67000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>63636.60000000</valUSD>
+        <pctVal>0.087646352899</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>KY</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-01-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.70000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FN AB5924</title>
+        <cusip>31417CSN6</cusip>
+        <identifiers>
+          <isin value="US31417CSN64"/>
+        </identifiers>
+        <balance>589611.05000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>508101.08000000</valUSD>
+        <pctVal>0.699804932482</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2042-08-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Fnma Pass-Thru I</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FN FA4561</title>
+        <cusip>3140W5B78</cusip>
+        <identifiers>
+          <isin value="US3140W5B781"/>
+        </identifiers>
+        <balance>497440.42000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>478972.17000000</valUSD>
+        <pctVal>0.659685838667</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2056-01-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FN AB3878</title>
+        <cusip>31417AJY6</cusip>
+        <identifiers>
+          <isin value="US31417AJY64"/>
+        </identifiers>
+        <balance>604443.89000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>551585.07000000</valUSD>
+        <pctVal>0.759695202123</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2041-11-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>WELLS FARGO &amp; COMPANY</name>
+        <lei>PBLD0EJDB5FWOLXP3B76</lei>
+        <title>WFC V6.125 PERP GG</title>
+        <cusip>95002YAE3</cusip>
+        <identifiers>
+          <isin value="US95002YAE32"/>
+        </identifiers>
+        <balance>293000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>283320.28000000</valUSD>
+        <pctVal>0.390215524470</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>N/A</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>6.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>BARCLAYS DRYROCK ISSUANCE TRUST</name>
+        <lei>213800R4G3N2G68CHU37</lei>
+        <title>DROCK 2025-1 A</title>
+        <cusip>06742LBF9</cusip>
+        <identifiers>
+          <isin value="US06742LBF94"/>
+        </identifiers>
+        <balance>370000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>362259.93000000</valUSD>
+        <pctVal>0.498938687268</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-O</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-07-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.97000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED PARCEL SERVICE INC</name>
+        <lei>D01LMJZU09ULLNCY6Z23</lei>
+        <title>UPS 5.05 03/03/53</title>
+        <cusip>911312CA2</cusip>
+        <identifiers>
+          <isin value="US911312CA23"/>
+        </identifiers>
+        <balance>324000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>265939.47000000</valUSD>
+        <pctVal>0.366277026704</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2053-03-03</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.05000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>GOVERNMENT NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>549300M8ZYFG0OCMTT87</lei>
+        <title>G2 CS7736</title>
+        <cusip>3618B1SZ5</cusip>
+        <identifiers>
+          <isin value="US3618B1SZ56"/>
+        </identifiers>
+        <balance>259798.80000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>258545.39000000</valUSD>
+        <pctVal>0.356093199393</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGA</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2053-04-20</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>6.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>PARKER-HANNIFIN CORP</name>
+        <lei>5493002CONDB4N2HKI23</lei>
+        <title>PH 5.3 09/16/33</title>
+        <cusip>701094AW4</cusip>
+        <identifiers>
+          <isin value="US701094AW44"/>
+        </identifiers>
+        <balance>179000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>174289.99000000</valUSD>
+        <pctVal>0.240048682211</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2033-09-16</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.30000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL HOME LOAN MORTGAGE CORP</name>
+        <lei>S6XOOCT0IEG5ABCC6L87</lei>
+        <title>FHR 5304 UB</title>
+        <cusip>3137H9YM5</cusip>
+        <identifiers>
+          <isin value="US3137H9YM53"/>
+        </identifiers>
+        <balance>199073.81000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>175828.78000000</valUSD>
+        <pctVal>0.242168049547</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-O</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2052-02-25</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>SIGECO SECURITIZATION I LLC</name>
+        <lei>N/A</lei>
+        <title>VVC 5.026 11/15/36 A1</title>
+        <cusip>82655KAA9</cusip>
+        <identifiers>
+          <isin value="US82655KAA97"/>
+        </identifiers>
+        <balance>199094.48000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>191812.67000000</valUSD>
+        <pctVal>0.264182576779</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2036-11-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.02600000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>ABBVIE INC</name>
+        <lei>FR5LCKFTG8054YNNRU85</lei>
+        <title>ABBV 4.25 11/21/49</title>
+        <cusip>00287YCB3</cusip>
+        <identifiers>
+          <isin value="US00287YCB39"/>
+        </identifiers>
+        <balance>361000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>266386.63000000</valUSD>
+        <pctVal>0.366892897809</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2049-11-21</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.25000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>NETAPP INC</name>
+        <lei>QTX3D84DZDD5JYOCYH15</lei>
+        <title>NTAP 5.7 03/17/35</title>
+        <cusip>64110DAN4</cusip>
+        <identifiers>
+          <isin value="US64110DAN49"/>
+        </identifiers>
+        <balance>301000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>289866.85000000</valUSD>
+        <pctVal>0.399232080736</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2035-03-17</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.70000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED STATES OF AMERICA - BUREAU OF THE PUBLIC DEBT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>TII 1.25 04/15/31</title>
+        <cusip>91282CQP9</cusip>
+        <identifiers>
+          <isin value="US91282CQP94"/>
+        </identifiers>
+        <balance>5551169.41000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>5210485.93000000</valUSD>
+        <pctVal>7.176374737175</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-04-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1.25000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Federal Home Loan Mortgage Corp.</name>
+        <lei>S6XOOCT0IEG5ABCC6L87</lei>
+        <title>FR ZT2423</title>
+        <cusip>3132AEVQ6</cusip>
+        <identifiers>
+          <isin value="US3132AEVQ69"/>
+        </identifiers>
+        <balance>285202.09000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>253974.37000000</valUSD>
+        <pctVal>0.349797557702</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2048-12-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL HOME LOAN MORTGAGE CORP</name>
+        <lei>S6XOOCT0IEG5ABCC6L87</lei>
+        <title>FR SD1618</title>
+        <cusip>3132DNYP2</cusip>
+        <identifiers>
+          <isin value="US3132DNYP22"/>
+        </identifiers>
+        <balance>742131.69000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>693337.40000000</valUSD>
+        <pctVal>0.954929937158</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2052-09-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FN FM2664</title>
+        <cusip>3140X56A6</cusip>
+        <identifiers>
+          <isin value="US3140X56A66"/>
+        </identifiers>
+        <balance>397086.92000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>339546.33000000</valUSD>
+        <pctVal>0.467655366015</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2050-03-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>GOVERNMENT NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>549300M8ZYFG0OCMTT87</lei>
+        <title>G2 CS2411</title>
+        <cusip>3618AUVC9</cusip>
+        <identifiers>
+          <isin value="US3618AUVC92"/>
+        </identifiers>
+        <balance>83257.74000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>83098.83000000</valUSD>
+        <pctVal>0.114451579432</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGA</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2053-03-20</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>6.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>GOVERNMENT NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>549300M8ZYFG0OCMTT87</lei>
+        <title>G2 MA8151</title>
+        <cusip>36179XBU9</cusip>
+        <identifiers>
+          <isin value="US36179XBU90"/>
+        </identifiers>
+        <balance>472992.54000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>434026.81000000</valUSD>
+        <pctVal>0.597782831848</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGA</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2052-07-20</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FN AB3692</title>
+        <cusip>31417AC64</cusip>
+        <identifiers>
+          <isin value="US31417AC641"/>
+        </identifiers>
+        <balance>526948.74000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>480033.09000000</valUSD>
+        <pctVal>0.661147038177</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2041-10-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL HOME LOAN MORTGAGE CORP</name>
+        <lei>S6XOOCT0IEG5ABCC6L87</lei>
+        <title>FR RA8285</title>
+        <cusip>3133KQF27</cusip>
+        <identifiers>
+          <isin value="US3133KQF278"/>
+        </identifiers>
+        <balance>1256115.48000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>1141041.38000000</valUSD>
+        <pctVal>1.571550262972</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2047-10-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED STATES OF AMERICA - BUREAU OF THE PUBLIC DEBT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>T 3.5 01/15/29</title>
+        <cusip>91282CPT2</cusip>
+        <identifiers>
+          <isin value="US91282CPT26"/>
+        </identifiers>
+        <balance>10539000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>10216243.13000000</valUSD>
+        <pctVal>14.07077767638</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-01-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>CAPITAL ONE MULTI ASSET EXECUTION TRUST</name>
+        <lei>R42WS16M9R97TJJKGU15</lei>
+        <title>COMET 2026-A2 A</title>
+        <cusip>14041NGK1</cusip>
+        <identifiers>
+          <isin value="US14041NGK19"/>
+        </identifiers>
+        <balance>295000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>282854.14000000</valUSD>
+        <pctVal>0.389573512311</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-O</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2038-07-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.11000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>WILLIAMS COMPANIES INC (THE)</name>
+        <lei>D71FAKCBLFS2O0RBPG08</lei>
+        <title>WMB 3.5 10/15/51</title>
+        <cusip>88339WAA4</cusip>
+        <identifiers>
+          <isin value="US88339WAA45"/>
+        </identifiers>
+        <balance>204000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>127244.69000000</valUSD>
+        <pctVal>0.175253439127</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2051-10-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Federal National Mortgage Association</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FN BL7779</title>
+        <cusip>3140J0UD0</cusip>
+        <identifiers>
+          <isin value="US3140J0UD08"/>
+        </identifiers>
+        <balance>1955000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>1692741.83000000</valUSD>
+        <pctVal>2.331404377359</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-08-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1.46000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>VENTURE GLOBAL PLAQUEMINES LNG LLC</name>
+        <lei>549300TKP4I6OJ02BF90</lei>
+        <title>VEGLPL 6.125 12/15/30 144A</title>
+        <cusip>922966AE6</cusip>
+        <identifiers>
+          <isin value="US922966AE68"/>
+        </identifiers>
+        <balance>535000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>528231.23000000</valUSD>
+        <pctVal>0.727530081701</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-12-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>6.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Federal Home Loan Mortgage Corp.</name>
+        <lei>S6XOOCT0IEG5ABCC6L87</lei>
+        <title>FR QG6239</title>
+        <cusip>3133C64Y2</cusip>
+        <identifiers>
+          <isin value="US3133C64Y21"/>
+        </identifiers>
+        <balance>192515.54000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>179405.22000000</valUSD>
+        <pctVal>0.247093861459</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2053-07-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>AIRCASTLE LTD / AIRCASTLE IRELAND DAC</name>
+        <lei>N/A</lei>
+        <title>AYR 5.95 02/15/29 144A</title>
+        <cusip>00928QAY7</cusip>
+        <identifiers>
+          <isin value="US00928QAY70"/>
+        </identifiers>
+        <balance>137000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>137639.32000000</valUSD>
+        <pctVal>0.189569908096</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>BM</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.95000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FN BY8494</title>
+        <cusip>3140NRNL6</cusip>
+        <identifiers>
+          <isin value="US3140NRNL64"/>
+        </identifiers>
+        <balance>343428.87000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>328686.63000000</valUSD>
+        <pctVal>0.452698358592</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2053-08-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>VERIZON MASTER TRUST</name>
+        <lei>5493007MUBNP1GFMEB89</lei>
+        <title>VZMT 2025-4 A</title>
+        <cusip>92348KEC3</cusip>
+        <identifiers>
+          <isin value="US92348KEC36"/>
+        </identifiers>
+        <balance>495000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>486100.30000000</valUSD>
+        <pctVal>0.669503374448</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-O</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2033-03-21</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.76000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>PNC FINANCIAL SERVICES GROUP INC (THE)</name>
+        <lei>CFGNEKW0P8842LEUIA51</lei>
+        <title>PNC V5.423 01/25/41</title>
+        <cusip>693475CF0</cusip>
+        <identifiers>
+          <isin value="US693475CF09"/>
+        </identifiers>
+        <balance>74000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>67935.44000000</valUSD>
+        <pctVal>0.093567122514</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2041-01-25</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.42300000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>CENTERPOINT ENERGY TRANSITION BOND COMPANY III LLC</name>
+        <lei>N/A</lei>
+        <title>CNP 4.864 12/15/39 a-3</title>
+        <cusip>15202GAC2</cusip>
+        <identifiers>
+          <isin value="US15202GAC24"/>
+        </identifiers>
+        <balance>205000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>187429.74000000</valUSD>
+        <pctVal>0.258145990451</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-O</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2039-12-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.86400000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>ADT SECURITY CORP (THE)</name>
+        <lei>5493009JEEDYLVRA0J13</lei>
+        <title>ADT 4.125 08/01/29 144A</title>
+        <cusip>00109LAA1</cusip>
+        <identifiers>
+          <isin value="US00109LAA17"/>
+        </identifiers>
+        <balance>500000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>470339.45000000</valUSD>
+        <pctVal>0.647796039030</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-08-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>VANTAGE DATA CENTERS ISSUER LLC</name>
+        <lei>N/A</lei>
+        <title>VDC 2020-2A A2</title>
+        <cusip>92212KAC0</cusip>
+        <identifiers>
+          <isin value="US92212KAC09"/>
+        </identifiers>
+        <balance>805000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>777228.06000000</valUSD>
+        <pctVal>1.070472099865</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-O</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2045-09-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1.99200000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>PG&amp;E WILDFIRE RECOVERY FUNDING LLC</name>
+        <lei>N/A</lei>
+        <title>PCG 4.263 06/01/36 A-2</title>
+        <cusip>693342AB3</cusip>
+        <identifiers>
+          <isin value="US693342AB30"/>
+        </identifiers>
+        <balance>635000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>577789.64000000</valUSD>
+        <pctVal>0.795786617909</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2036-06-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.26300000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>CONSUMERS 2023 SECURITIZATION FUNDING LLC</name>
+        <lei>N/A</lei>
+        <title>CMS 5.21 09/01/30 A2</title>
+        <cusip>21071BAB1</cusip>
+        <identifiers>
+          <isin value="US21071BAB18"/>
+        </identifiers>
+        <balance>305000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>303355.90000000</valUSD>
+        <pctVal>0.417810478020</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-O</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-09-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.21000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>AMPHENOL CORP</name>
+        <lei>549300D3L3G0R4U4VT04</lei>
+        <title>APH 3.9 11/15/28</title>
+        <cusip>032095AX9</cusip>
+        <identifiers>
+          <isin value="US032095AX91"/>
+        </identifiers>
+        <balance>232000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>225698.78000000</valUSD>
+        <pctVal>0.310853737014</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2028-11-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.90000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FN CB3110</title>
+        <cusip>3140QNN40</cusip>
+        <identifiers>
+          <isin value="US3140QNN404"/>
+        </identifiers>
+        <balance>500255.49000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>398784.71000000</valUSD>
+        <pctVal>0.549244073751</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2047-03-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>2.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>BAE SYSTEMS PLC</name>
+        <lei>8SVCSVKSGDWMW2QHOH83</lei>
+        <title>BALN 5.3 03/26/34 144A</title>
+        <cusip>05523RAL1</cusip>
+        <identifiers>
+          <isin value="US05523RAL15"/>
+        </identifiers>
+        <balance>386000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>373166.22000000</valUSD>
+        <pctVal>0.513959862852</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>GB</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2034-03-26</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.30000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>PSNH FUNDING LLC 3 SERIES 2018-1</name>
+        <lei>N/A</lei>
+        <title>PSNH 2018-1 A3</title>
+        <cusip>69363PAC4</cusip>
+        <identifiers>
+          <isin value="US69363PAC41"/>
+        </identifiers>
+        <balance>248540.18000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>235580.85000000</valUSD>
+        <pctVal>0.324464259805</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-O</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2035-02-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.81400000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>VERALTO CORP</name>
+        <lei>635400FJE6GSOJUSNY27</lei>
+        <title>VLTO 5.45 09/18/33</title>
+        <cusip>92338CAF0</cusip>
+        <identifiers>
+          <isin value="US92338CAF05"/>
+        </identifiers>
+        <balance>116000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>112269.79000000</valUSD>
+        <pctVal>0.154628588490</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2033-09-18</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.45000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>CAPITAL ONE MULTI ASSET EXECUTION TRUST</name>
+        <lei>R42WS16M9R97TJJKGU15</lei>
+        <title>COMET 2025-A3 A</title>
+        <cusip>14041NGH8</cusip>
+        <identifiers>
+          <isin value="US14041NGH89"/>
+        </identifiers>
+        <balance>180000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>167019.28000000</valUSD>
+        <pctVal>0.230034771749</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-O</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2037-10-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.65000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FN FS9909</title>
+        <cusip>3140XSAK9</cusip>
+        <identifiers>
+          <isin value="US3140XSAK91"/>
+        </identifiers>
+        <balance>452079.84000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>424468.16000000</valUSD>
+        <pctVal>0.584617753714</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2054-11-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>ESSENT GROUP LTD</name>
+        <lei>254900QUO860OUT6ZF83</lei>
+        <title>ESNT 6.25 07/01/29</title>
+        <cusip>29669JAA7</cusip>
+        <identifiers>
+          <isin value="US29669JAA79"/>
+        </identifiers>
+        <balance>117000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>118046.70000000</valUSD>
+        <pctVal>0.162585096105</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>BM</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-07-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>6.25000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL FARM CREDIT BANKS FUNDING CORP</name>
+        <lei>254900C5LP6DN9OP9V83</lei>
+        <title>FR SD0164</title>
+        <cusip>3132DMFD2</cusip>
+        <identifiers>
+          <isin value="US3132DMFD20"/>
+        </identifiers>
+        <balance>404325.64000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>350792.66000000</valUSD>
+        <pctVal>0.483144876894</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2049-12-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FN FS3687</title>
+        <cusip>3140XKCZ1</cusip>
+        <identifiers>
+          <isin value="US3140XKCZ17"/>
+        </identifiers>
+        <balance>670659.94000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>631832.53000000</valUSD>
+        <pctVal>0.870219604722</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2052-11-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED STATES OF AMERICA - BUREAU OF THE PUBLIC DEBT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>T 5 05/15/56</title>
+        <cusip>912810UU0</cusip>
+        <identifiers>
+          <isin value="US912810UU06"/>
+        </identifiers>
+        <balance>1900000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>1729593.75000000</valUSD>
+        <pctVal>2.382160332035</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2056-05-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>JP MORGAN CHASE &amp; COMPANY</name>
+        <lei>8I5DZWZKVSZI1NUHU748</lei>
+        <title>JPM V5.576 07/23/36</title>
+        <cusip>46647PFC5</cusip>
+        <identifiers>
+          <isin value="US46647PFC59"/>
+        </identifiers>
+        <balance>274000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>261397.95000000</valUSD>
+        <pctVal>0.360022015207</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2036-07-23</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.57600000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>T-MOBILE US TRUST 2026-2</name>
+        <lei>N/A</lei>
+        <title>TMUST 2026-2A A</title>
+        <cusip>87268UAA5</cusip>
+        <identifiers>
+          <isin value="US87268UAA51"/>
+        </identifiers>
+        <balance>200000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>197484.26000000</valUSD>
+        <pctVal>0.271994027715</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-O</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-03-20</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.74000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>PFIZER INVESTMENT ENTERPRISES PTE LTD</name>
+        <lei>5493000FQO8XF9C0RT95</lei>
+        <title>PFE 5.3 05/19/53</title>
+        <cusip>716973AG7</cusip>
+        <identifiers>
+          <isin value="US716973AG71"/>
+        </identifiers>
+        <balance>467000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>398074.10000000</valUSD>
+        <pctVal>0.548265354353</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>SG</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2053-05-19</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.30000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>GOVERNMENT NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>549300M8ZYFG0OCMTT87</lei>
+        <title>G2 MA8201</title>
+        <cusip>36179XDE3</cusip>
+        <identifiers>
+          <isin value="US36179XDE31"/>
+        </identifiers>
+        <balance>1508634.47000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>1383004.13000000</valUSD>
+        <pctVal>1.904804279922</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGA</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2052-08-20</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>AON NORTH AMERICA INC / AON GLOBAL HOLDINGS PLC</name>
+        <lei>N/A</lei>
+        <title>AON 5.625 09/17/31</title>
+        <cusip>036940AB0</cusip>
+        <identifiers>
+          <isin value="US036940AB04"/>
+        </identifiers>
+        <balance>358000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>353621.56000000</valUSD>
+        <pctVal>0.487041105915</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-09-17</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.62500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>PUGET ENERGY INC</name>
+        <lei>SYBSJ96YIDMIUY7WDR33</lei>
+        <title>PSD V7 09/15/56</title>
+        <cusip>745310AS1</cusip>
+        <identifiers>
+          <isin value="US745310AS11"/>
+        </identifiers>
+        <balance>465000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>457586.18000000</valUSD>
+        <pctVal>0.630231027652</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2056-09-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>7.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>MOTOROLA SOLUTIONS INC</name>
+        <lei>6S552MUG6KGJVEBSEC55</lei>
+        <title>MSI 5.55 08/15/35</title>
+        <cusip>620076CC1</cusip>
+        <identifiers>
+          <isin value="US620076CC16"/>
+        </identifiers>
+        <balance>167000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>159781.63000000</valUSD>
+        <pctVal>0.220066394651</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2035-08-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.55000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>TOYOTA AUTO LOAN EXTENDED NOTE TRUST 2025-1</name>
+        <lei>254900QVX5SBHB37FT67</lei>
+        <title>TALNT 2025-1A A</title>
+        <cusip>891950AA5</cusip>
+        <identifiers>
+          <isin value="US891950AA59"/>
+        </identifiers>
+        <balance>340000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>332099.18000000</valUSD>
+        <pctVal>0.457398445674</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-O</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2038-05-25</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.65000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>GOVERNMENT NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>549300M8ZYFG0OCMTT87</lei>
+        <title>G2 MA8346</title>
+        <cusip>36179XHX7</cusip>
+        <identifiers>
+          <isin value="US36179XHX75"/>
+        </identifiers>
+        <balance>662955.40000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>586900.14000000</valUSD>
+        <pctVal>0.808334461415</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGA</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2052-10-20</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED AIRLINES PASS THROUGH TRUST SERIES 2020-1A</name>
+        <lei>N/A</lei>
+        <title>UAL 5.875 10/15/27 20-1</title>
+        <cusip>90931GAA7</cusip>
+        <identifiers>
+          <isin value="US90931GAA76"/>
+        </identifiers>
+        <balance>262581.34080000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>264272.42000000</valUSD>
+        <pctVal>0.363981007548</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-O</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2027-10-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.87500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>TAPESTRY INC</name>
+        <lei>549300LJNVY5SW3VTN33</lei>
+        <title>TPR 5.5 03/11/35</title>
+        <cusip>876030AL1</cusip>
+        <identifiers>
+          <isin value="US876030AL10"/>
+        </identifiers>
+        <balance>144000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>136761.02000000</valUSD>
+        <pctVal>0.188360230148</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2035-03-11</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>GOVERNMENT NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>549300M8ZYFG0OCMTT87</lei>
+        <title>G2 CR3025</title>
+        <cusip>3618AHLE5</cusip>
+        <identifiers>
+          <isin value="US3618AHLE57"/>
+        </identifiers>
+        <balance>514225.30000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>498867.44000000</valUSD>
+        <pctVal>0.687087488904</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGA</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2052-12-20</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>PEPSICO INC</name>
+        <lei>FJSUNZKFNQ5YPJ5OT455</lei>
+        <title>PEP 4.65 02/15/53</title>
+        <cusip>713448FT0</cusip>
+        <identifiers>
+          <isin value="US713448FT00"/>
+        </identifiers>
+        <balance>550000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>437293.30000000</valUSD>
+        <pctVal>0.602281751263</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2053-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.65000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>NRG ENERGY INC</name>
+        <lei>5E2UPK5SW04M13XY7I38</lei>
+        <title>NRG 3.375 02/15/29 144A</title>
+        <cusip>629377CQ3</cusip>
+        <identifiers>
+          <isin value="US629377CQ33"/>
+        </identifiers>
+        <balance>505000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>471073.19000000</valUSD>
+        <pctVal>0.648806615254</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.37500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>ENERGY TRANSFER LP</name>
+        <lei>MTLVN9N7JE8MIBIJ1H73</lei>
+        <title>ET 6.2 04/01/55</title>
+        <cusip>29273VBF6</cusip>
+        <identifiers>
+          <isin value="US29273VBF67"/>
+        </identifiers>
+        <balance>257000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>235473.95000000</valUSD>
+        <pctVal>0.324317027000</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2055-04-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>6.20000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>US BANCORP</name>
+        <lei>N1GZ7BBF3NP8GI976H15</lei>
+        <title>USB V5.678 01/23/35</title>
+        <cusip>91159HJR2</cusip>
+        <identifiers>
+          <isin value="US91159HJR21"/>
+        </identifiers>
+        <balance>133000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>129435.34000000</valUSD>
+        <pctVal>0.178270609795</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2035-01-23</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.67800000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>HONEYWELL AEROSPACE INC</name>
+        <lei>213800ZUAQRBYL67JS90</lei>
+        <title>HONA 5.732 03/16/56</title>
+        <cusip>43849RAT2</cusip>
+        <identifiers>
+          <isin value="US43849RAT23"/>
+        </identifiers>
+        <balance>427000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>383760.86000000</valUSD>
+        <pctVal>0.528551804537</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2056-03-16</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.73200000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FN FS2692</title>
+        <cusip>3140XH7E1</cusip>
+        <identifiers>
+          <isin value="US3140XH7E19"/>
+        </identifiers>
+        <balance>1313205.80000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>1228541.77000000</valUSD>
+        <pctVal>1.692064087733</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2052-08-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Fnma Pass-Thru I</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FN FA4535</title>
+        <cusip>3140W5BD5</cusip>
+        <identifiers>
+          <isin value="US3140W5BD58"/>
+        </identifiers>
+        <balance>538793.51000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>502652.23000000</valUSD>
+        <pctVal>0.692300260171</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2056-02-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>BANK OF AMERICA CORP</name>
+        <lei>9DJT3UXIJIZJI4WXO774</lei>
+        <title>BAC V2.087 06/14/29 MTN</title>
+        <cusip>06051GJZ3</cusip>
+        <identifiers>
+          <isin value="US06051GJZ37"/>
+        </identifiers>
+        <balance>188000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>177810.00000000</valUSD>
+        <pctVal>0.244896773383</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-06-14</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>2.08700000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED STATES OF AMERICA - BUREAU OF THE PUBLIC DEBT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>T 4.125 06/15/29</title>
+        <cusip>91282CQV6</cusip>
+        <identifiers>
+          <isin value="US91282CQV62"/>
+        </identifiers>
+        <balance>556000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>544271.88000000</valUSD>
+        <pctVal>0.749622784181</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-06-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED STATES OF AMERICA - BUREAU OF THE PUBLIC DEBT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>T 4.625 08/15/36</title>
+        <cusip>91282CRF0</cusip>
+        <identifiers>
+          <isin value="US91282CRF04"/>
+        </identifiers>
+        <balance>7252000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>6892799.38000000</valUSD>
+        <pctVal>9.493416161868</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2036-08-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.62500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL HOME LOAN MORTGAGE CORP</name>
+        <lei>S6XOOCT0IEG5ABCC6L87</lei>
+        <title>FR QJ5568</title>
+        <cusip>3133CWFH0</cusip>
+        <identifiers>
+          <isin value="US3133CWFH08"/>
+        </identifiers>
+        <balance>327346.46000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>321272.87000000</valUSD>
+        <pctVal>0.442487426121</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2054-09-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>6.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL HOME LOAN MORTGAGE CORP</name>
+        <lei>S6XOOCT0IEG5ABCC6L87</lei>
+        <title>FR RA2622</title>
+        <cusip>3133KH4F0</cusip>
+        <identifiers>
+          <isin value="US3133KH4F05"/>
+        </identifiers>
+        <balance>333432.12000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>274144.70000000</valUSD>
+        <pctVal>0.377578046623</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2050-05-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>CITIGROUP INC</name>
+        <lei>6SHGI4ZSSLCXXQSBB395</lei>
+        <title>C V6.95 PERP FF</title>
+        <cusip>17327CAV5</cusip>
+        <identifiers>
+          <isin value="US17327CAV54"/>
+        </identifiers>
+        <balance>475000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>469585.86000000</valUSD>
+        <pctVal>0.646758123505</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>N/A</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>6.95000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED STATES OF AMERICA - BUREAU OF THE PUBLIC DEBT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>T 3.875 03/31/31</title>
+        <cusip>91282CQG9</cusip>
+        <identifiers>
+          <isin value="US91282CQG95"/>
+        </identifiers>
+        <balance>480000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>457218.75000000</valUSD>
+        <pctVal>0.629724968255</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-03-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.87500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FN FM8210</title>
+        <cusip>3140XCDQ8</cusip>
+        <identifiers>
+          <isin value="US3140XCDQ82"/>
+        </identifiers>
+        <balance>515749.56000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>430156.51000000</valUSD>
+        <pctVal>0.592452288110</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2050-04-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FORD CREDIT AUTO OWNER TRUST 2023-REV1</name>
+        <lei>N/A</lei>
+        <title>FORDR 2023-1 A</title>
+        <cusip>34535QAA3</cusip>
+        <identifiers>
+          <isin value="US34535QAA31"/>
+        </identifiers>
+        <balance>515000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>513787.33000000</valUSD>
+        <pctVal>0.707636574558</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-O</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2035-08-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.85000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Federal National Mortgage Association</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FNR 2026-51 GA</title>
+        <cusip>3136G6TH1</cusip>
+        <identifiers>
+          <isin value="US3136G6TH13"/>
+        </identifiers>
+        <balance>933535.78000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>899113.42000000</valUSD>
+        <pctVal>1.238344162104</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-O</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2032-10-25</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>GOVERNMENT NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>549300M8ZYFG0OCMTT87</lei>
+        <title>G2 CS5448</title>
+        <cusip>3618AYBR0</cusip>
+        <identifiers>
+          <isin value="US3618AYBR04"/>
+        </identifiers>
+        <balance>789457.54000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>795674.27000000</valUSD>
+        <pctVal>1.095877967421</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGA</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2053-01-20</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>6.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Government National Mortgage Association</name>
+        <lei>549300M8ZYFG0OCMTT87</lei>
+        <title>G2 787394</title>
+        <cusip>3622ADC71</cusip>
+        <identifiers>
+          <isin value="US3622ADC714"/>
+        </identifiers>
+        <balance>1198713.95000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>1161382.29000000</valUSD>
+        <pctVal>1.599565690825</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGA</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2054-05-20</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL HOME LOAN MORTGAGE CORP</name>
+        <lei>S6XOOCT0IEG5ABCC6L87</lei>
+        <title>FR QF8190</title>
+        <cusip>3133BWC35</cusip>
+        <identifiers>
+          <isin value="US3133BWC355"/>
+        </identifiers>
+        <balance>562846.53000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>554870.99000000</valUSD>
+        <pctVal>0.764220882375</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2053-02-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>6.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>SPACE EXPLORATION TECHNOLOGIES CORP</name>
+        <lei>549300B9WLO96RQCXP87</lei>
+        <title>SPCX 6.65 07/15/56 144A</title>
+        <cusip>84615QAJ2</cusip>
+        <identifiers>
+          <isin value="US84615QAJ22"/>
+        </identifiers>
+        <balance>376000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>323429.76000000</valUSD>
+        <pctVal>0.445458099320</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2056-07-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>6.65000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>SYNCHRONY CARD ISSUANCE TRUST</name>
+        <lei>N/A</lei>
+        <title>SYNIT 2025-A3 A</title>
+        <cusip>87166PAR2</cusip>
+        <identifiers>
+          <isin value="US87166PAR29"/>
+        </identifiers>
+        <balance>170000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>166102.68000000</valUSD>
+        <pctVal>0.228772343413</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-O</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-11-17</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.06000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED STATES OF AMERICA - BUREAU OF THE PUBLIC DEBT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>T 1.875 02/15/51</title>
+        <cusip>912810SU3</cusip>
+        <identifiers>
+          <isin value="US912810SU34"/>
+        </identifiers>
+        <balance>7721000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>3839086.27000000</valUSD>
+        <pctVal>5.287553232461</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2051-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1.87500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>CenterPoint Energy Restoration Bond Co II LLC</name>
+        <lei>N/A</lei>
+        <title>CNP 4.826 06/15/39 A-2</title>
+        <cusip>15201GAB5</cusip>
+        <identifiers>
+          <isin value="US15201GAB59"/>
+        </identifiers>
+        <balance>265000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>242414.37000000</valUSD>
+        <pctVal>0.333876030790</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-O</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2039-06-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.82600000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>LITHIA MOTORS INC</name>
+        <lei>SE8N1EZEHPZQBCBVKD53</lei>
+        <title>LAD 4.375 01/15/31 144A</title>
+        <cusip>536797AF0</cusip>
+        <identifiers>
+          <isin value="US536797AF03"/>
+        </identifiers>
+        <balance>505000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>462509.60000000</valUSD>
+        <pctVal>0.637012028001</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-01-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.37500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>ENACT HOLDINGS INC</name>
+        <lei>9845003CA5664B741N19</lei>
+        <title>ACT 6.25 05/28/29</title>
+        <cusip>29249EAA7</cusip>
+        <identifiers>
+          <isin value="US29249EAA73"/>
+        </identifiers>
+        <balance>111000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>111873.72000000</valUSD>
+        <pctVal>0.154083083372</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-05-28</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>6.25000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>AMGEN INC</name>
+        <lei>62QBXGPJ34PQ72Z12S66</lei>
+        <title>AMGN 5.65 03/02/53</title>
+        <cusip>031162DT4</cusip>
+        <identifiers>
+          <isin value="US031162DT45"/>
+        </identifiers>
+        <balance>145000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>128666.00000000</valUSD>
+        <pctVal>0.177211001879</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2053-03-02</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.65000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>SCE RECOVERY FUNDING LLC</name>
+        <lei>N/A</lei>
+        <title>EIX 4.453 03/15/36</title>
+        <cusip>78433LAJ5</cusip>
+        <identifiers>
+          <isin value="US78433LAJ52"/>
+        </identifiers>
+        <balance>449663.39000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>427662.28000000</valUSD>
+        <pctVal>0.589016998311</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2036-03-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.45300000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>SCE RECOVERY FUNDING LLC</name>
+        <lei>N/A</lei>
+        <title>EIX 5.388 12/15/43 A-1</title>
+        <cusip>78433LAM8</cusip>
+        <identifiers>
+          <isin value="US78433LAM81"/>
+        </identifiers>
+        <balance>75000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>72105.85000000</valUSD>
+        <pctVal>0.099311006169</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-O</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2045-12-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.38800000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>ROCKET COMPANIES INC</name>
+        <lei>N/A</lei>
+        <title>RKT 6.125 08/01/30 144A</title>
+        <cusip>77311WAA9</cusip>
+        <identifiers>
+          <isin value="US77311WAA99"/>
+        </identifiers>
+        <balance>470000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>459674.07000000</valUSD>
+        <pctVal>0.633106667516</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-08-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>6.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>CITIBANK CREDIT CARD ISSUANCE TRUST</name>
+        <lei>R8AG6FXVDQAMDKCSJJ64</lei>
+        <title>CCCIT 2025-A2 A</title>
+        <cusip>17305EHB4</cusip>
+        <identifiers>
+          <isin value="US17305EHB48"/>
+        </identifiers>
+        <balance>410000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>399116.35000000</valUSD>
+        <pctVal>0.549700839770</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-O</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2032-06-21</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.49000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL HOME LOAN MORTGAGE CORP</name>
+        <lei>S6XOOCT0IEG5ABCC6L87</lei>
+        <title>FR SD5983</title>
+        <cusip>3132DTUG3</cusip>
+        <identifiers>
+          <isin value="US3132DTUG39"/>
+        </identifiers>
+        <balance>830581.36000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>718585.35000000</valUSD>
+        <pctVal>0.989703805273</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2048-02-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>GOVERNMENT NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>549300M8ZYFG0OCMTT87</lei>
+        <title>G2 787186</title>
+        <cusip>3622AC2T6</cusip>
+        <identifiers>
+          <isin value="US3622AC2T62"/>
+        </identifiers>
+        <balance>369544.58000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>368169.91000000</valUSD>
+        <pctVal>0.507078471491</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGA</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2053-10-20</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>6.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FN FS3262</title>
+        <cusip>3140XJTU7</cusip>
+        <identifiers>
+          <isin value="US3140XJTU73"/>
+        </identifiers>
+        <balance>1225474.17000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>1122270.41000000</valUSD>
+        <pctVal>1.545697105184</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2046-10-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>TARGA RESOURCES CORP</name>
+        <lei>5493003QENHHS261UR94</lei>
+        <title>TRGP 4.2 02/01/33</title>
+        <cusip>87612GAA9</cusip>
+        <identifiers>
+          <isin value="US87612GAA94"/>
+        </identifiers>
+        <balance>197000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>178184.74000000</valUSD>
+        <pctVal>0.245412900805</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2033-02-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.20000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>GGAM FINANCE LTD</name>
+        <lei>254900X2QXEN0FVXRF65</lei>
+        <title>GGAMFI 5.875 03/15/30 144A</title>
+        <cusip>36170JAE6</cusip>
+        <identifiers>
+          <isin value="US36170JAE64"/>
+        </identifiers>
+        <balance>545000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>529657.87000000</valUSD>
+        <pctVal>0.729494985434</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>KY</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-03-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.87500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Federal Home Loan Mortgage Corp.</name>
+        <lei>S6XOOCT0IEG5ABCC6L87</lei>
+        <title>FR SD5272</title>
+        <cusip>3132DS2D3</cusip>
+        <identifiers>
+          <isin value="US3132DS2D37"/>
+        </identifiers>
+        <balance>709891.56000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>703528.10000000</valUSD>
+        <pctVal>0.968965534416</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2054-05-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>6.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FN BO1345</title>
+        <cusip>3140JVP71</cusip>
+        <identifiers>
+          <isin value="US3140JVP712"/>
+        </identifiers>
+        <balance>330132.82000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>284985.75000000</valUSD>
+        <pctVal>0.392509367500</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2049-08-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FN BO1351</title>
+        <cusip>3140JVQD7</cusip>
+        <identifiers>
+          <isin value="US3140JVQD79"/>
+        </identifiers>
+        <balance>322582.12000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>288091.75000000</valUSD>
+        <pctVal>0.396787244887</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2049-08-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>AERCAP IRELAND CAPITAL DAC / AERCAP GLOBAL AVIATION TRUST</name>
+        <lei>N/A</lei>
+        <title>AER 3 10/29/28</title>
+        <cusip>00774MAW5</cusip>
+        <identifiers>
+          <isin value="US00774MAW55"/>
+        </identifiers>
+        <balance>174000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>165434.19000000</valUSD>
+        <pctVal>0.227851635669</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>IE</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2028-10-29</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FN BV3044</title>
+        <cusip>3140MGL25</cusip>
+        <identifiers>
+          <isin value="US3140MGL252"/>
+        </identifiers>
+        <balance>601041.72000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>502561.74000000</valUSD>
+        <pctVal>0.692175628772</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2052-02-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FEDERAL NATIONAL MORTGAGE ASSOCIATION</name>
+        <lei>B1V7KEBTPIMZEU4LTD58</lei>
+        <title>FN BX6188</title>
+        <cusip>3140NA2W2</cusip>
+        <identifiers>
+          <isin value="US3140NA2W26"/>
+        </identifiers>
+        <balance>623721.81000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>597864.75000000</valUSD>
+        <pctVal>0.823435960827</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>ABS-MBS</assetCat>
+        <issuerCat>USGSE</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2053-02-01</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>AMRIZE FINANCE US LLC</name>
+        <lei>529900FB2F1WKLFNGY62</lei>
+        <title>AMRZ 5.4 04/07/35</title>
+        <cusip>43475RAT3</cusip>
+        <identifiers>
+          <isin value="US43475RAT32"/>
+        </identifiers>
+        <balance>152000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>145025.50000000</valUSD>
+        <pctVal>0.199742854779</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2035-04-07</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.40000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+    </invstOrSecs>
+    <signature>
+      <ncom:dateSigned>2026-11-23</ncom:dateSigned>
+      <ncom:nameOfApplicant>Virtus Asset Trust</ncom:nameOfApplicant>
+      <ncom:signature>Amy Hackett</ncom:signature>
+      <ncom:signerName>Amy Hackett</ncom:signerName>
+      <ncom:title>Vice President and Assistant Treasurer</ncom:title>
+    </signature>
+  </formData>
+  <documents>XXXX</documents>
+</edgarSubmission>

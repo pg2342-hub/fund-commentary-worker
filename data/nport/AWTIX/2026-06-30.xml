@@ -1,0 +1,1343 @@
+<?xml version="1.0" encoding="UTF-8"?><edgarSubmission xmlns="http://www.sec.gov/edgar/nport" xmlns:com="http://www.sec.gov/edgar/common" xmlns:ncom="http://www.sec.gov/edgar/nportcommon" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sec.gov/edgar/nport eis_NPORT_Filer.xsd">
+  <headerData>
+    <submissionType>NPORT-P</submissionType>
+    <isConfidential>false</isConfidential>
+    <filerInfo>
+
+      <filer>
+        <issuerCredentials>
+          <cik>0001423227</cik>
+          <ccc>XXXXXXXX</ccc>
+        </issuerCredentials>
+      </filer>
+
+
+      <seriesClassInfo>
+        <seriesId>S000021463</seriesId>
+        <classId>C000061366</classId>
+        <classId>C000066034</classId>
+        <classId>C000061367</classId>
+      </seriesClassInfo>
+
+    </filerInfo>
+  </headerData>
+  <formData>
+    <genInfo>
+      <regName>Virtus Strategy Trust</regName>
+      <regFileNumber>811-22167</regFileNumber>
+      <regCik>0001423227</regCik>
+      <regLei>549300PO6JSVIR6RII57</regLei>
+      <regStreet1>101 MUNSON STREET</regStreet1>
+      <regCity>GREENFIELD</regCity>
+      <regStateConditional regCountry="US" regState="US-MA"/>
+      <regZipOrPostalCode>01301-9668</regZipOrPostalCode>
+      <regPhone>800-243-1574</regPhone>
+      <seriesName>Virtus Duff &amp; Phelps Water Fund</seriesName>
+      <seriesId>S000021463</seriesId>
+      <seriesLei>549300HV77NI47YM2B40</seriesLei>
+      <repPdEnd>2026-09-30</repPdEnd>
+      <repPdDate>2026-06-30</repPdDate>
+      <isFinalFiling>N</isFinalFiling>
+    </genInfo>
+    <fundInfo>
+      <totAssets>509389270.41</totAssets>
+      <totLiabs>5247889.13</totLiabs>
+      <netAssets>504141381.28</netAssets>
+      <assetsAttrMiscSec>0.00000000</assetsAttrMiscSec>
+      <assetsInvested>0.00000000</assetsInvested>
+      <amtPayOneYrBanksBorr>0.00000000</amtPayOneYrBanksBorr>
+      <amtPayOneYrCtrldComp>0.00000000</amtPayOneYrCtrldComp>
+      <amtPayOneYrOthAffil>0.00000000</amtPayOneYrOthAffil>
+      <amtPayOneYrOther>0.00000000</amtPayOneYrOther>
+      <amtPayAftOneYrBanksBorr>0.00000000</amtPayAftOneYrBanksBorr>
+      <amtPayAftOneYrCtrldComp>0.00000000</amtPayAftOneYrCtrldComp>
+      <amtPayAftOneYrOthAffil>0.00000000</amtPayAftOneYrOthAffil>
+      <amtPayAftOneYrOther>0.00000000</amtPayAftOneYrOther>
+      <delayDeliv>0.00000000</delayDeliv>
+      <standByCommit>0.00000000</standByCommit>
+      <liquidPref>0.00000000</liquidPref>
+      <cshNotRptdInCorD>3864634.66000000</cshNotRptdInCorD>
+      <isNonCashCollateral>N</isNonCashCollateral>
+      <returnInfo>
+        <monthlyTotReturns>
+          <monthlyTotReturn classId="C000061366" rtn1="3.30310000" rtn2="-5.51830000" rtn3="5.13100000"/>
+          <monthlyTotReturn classId="C000066034" rtn1="3.34430000" rtn2="-5.51720000" rtn3="5.16560000"/>
+          <monthlyTotReturn classId="C000061367" rtn1="3.18100000" rtn2="-5.54930000" rtn3="5.04450000"/>
+        </monthlyTotReturns>
+        <monthlyReturnCats>
+          <commodityContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </commodityContracts>
+          <creditContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </creditContracts>
+          <equityContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </equityContracts>
+          <foreignExchgContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </foreignExchgContracts>
+          <interestRtContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </interestRtContracts>
+          <otherContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </otherContracts>
+        </monthlyReturnCats>
+        <othMon1 netRealizedGain="8021795.57000000" netUnrealizedAppr="9002134.12000000"/>
+        <othMon2 netRealizedGain="3438072.06000000" netUnrealizedAppr="-34130084.62000000"/>
+        <othMon3 netRealizedGain="1344715.66000000" netUnrealizedAppr="23243951.18000000"/>
+      </returnInfo>
+      <mon1Flow redemption="7553869.61000000" reinvestment="0.00000000" sales="3511599.65000000"/>
+      <mon2Flow redemption="9825477.38000000" reinvestment="0.00000000" sales="3923880.59000000"/>
+      <mon3Flow redemption="13930019.59000000" reinvestment="0.00000000" sales="3284398.14000000"/>
+
+
+
+    </fundInfo>
+    <invstOrSecs>
+      <invstOrSec>
+        <name>COMPANHIA SANEAMENTO DE MINAS GERAIS SA (COPASA)</name>
+        <lei>N/A</lei>
+        <title>COMPANHIA SANEAMENTO DE MINAS GERAIS SA (COPASA) COM NPV</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="BRCSMGACNOR5"/>
+          <ticker value="CSMG3"/>
+          <other otherDesc="SEDOL" value="B0YBZJ2"/>
+        </identifiers>
+        <balance>429200.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="BRL" exchangeRt="5.16230000"/>
+        <valUSD>4966026.00000000</valUSD>
+        <pctVal>0.985046295424</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>BR</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FORTUNE BRANDS INNOVATIONS INC</name>
+        <lei>54930032LHW54PQUJD44</lei>
+        <title>FORTUNE BRANDS INNOVATIONS INC COM</title>
+        <cusip>34964C106</cusip>
+        <identifiers>
+          <isin value="US34964C1062"/>
+          <ticker value="FBIN"/>
+        </identifiers>
+        <balance>64584.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>3545661.60000000</valUSD>
+        <pctVal>0.703306995152</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>VERALTO CORP</name>
+        <lei>635400FJE6GSOJUSNY27</lei>
+        <title>VERALTO CORP COM SHS</title>
+        <cusip>92338C103</cusip>
+        <identifiers>
+          <isin value="US92338C1036"/>
+          <ticker value="VLTO"/>
+        </identifiers>
+        <balance>406800.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>36075024.00000000</valUSD>
+        <pctVal>7.155735541567</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>PENNON GROUP PLC</name>
+        <lei>213800V1CCTS41GWH423</lei>
+        <title>PENNON GROUP PLC ORD GBP0.6105</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="GB00BNNTLN49"/>
+          <ticker value="PNN"/>
+          <other otherDesc="SEDOL" value="BNNTLN4"/>
+        </identifiers>
+        <balance>1288189.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="GBP" exchangeRt="0.75389197"/>
+        <valUSD>7959209.84000000</valUSD>
+        <pctVal>1.578765428815</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>GB</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>KURITA WATER INDUSTRIES LTD</name>
+        <lei>52990086GS2ON69UMX34</lei>
+        <title>KURITA WATER INDUSTRIES LTD NPV</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="JP3270000007"/>
+          <ticker value="6370"/>
+          <other otherDesc="SEDOL" value="6497963"/>
+        </identifiers>
+        <balance>250800.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="JPY" exchangeRt="162.59500000"/>
+        <valUSD>14115260.62000000</valUSD>
+        <pctVal>2.799861535698</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>JP</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>BADGER METER INC</name>
+        <lei>5493002JENE20OGTUG20</lei>
+        <title>BADGER METER INC COM</title>
+        <cusip>056525108</cusip>
+        <identifiers>
+          <isin value="US0565251081"/>
+          <ticker value="BMI"/>
+        </identifiers>
+        <balance>52111.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>7732230.18000000</valUSD>
+        <pctVal>1.533742411775</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>H2O AMERICA</name>
+        <lei>N/A</lei>
+        <title>H2O AMERICA COM</title>
+        <cusip>784305104</cusip>
+        <identifiers>
+          <isin value="US7843051043"/>
+          <ticker value="HTO"/>
+        </identifiers>
+        <balance>175942.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>10691995.34000000</valUSD>
+        <pctVal>2.120832714198</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>MUELLER WATER PRODUCTS INC</name>
+        <lei>549300F7ZU4P1F8V8L60</lei>
+        <title>MUELLER WATER PRODUCTS INC COM SER A</title>
+        <cusip>624758108</cusip>
+        <identifiers>
+          <isin value="US6247581084"/>
+          <ticker value="MWA"/>
+        </identifiers>
+        <balance>468223.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>12094200.09000000</valUSD>
+        <pctVal>2.398969919765</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>ADVANCED DRAINAGE SYSTEMS INC</name>
+        <lei>6QQTOZ5MF5DHM7K92I60</lei>
+        <title>ADVANCED DRAINAGE SYSTEMS INC COM</title>
+        <cusip>00790R104</cusip>
+        <identifiers>
+          <isin value="US00790R1041"/>
+          <ticker value="WMS"/>
+        </identifiers>
+        <balance>98471.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>15456008.16000000</valUSD>
+        <pctVal>3.065808270044</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>WASTE MANAGEMENT INC</name>
+        <lei>549300YX8JIID70NFS41</lei>
+        <title>WASTE MANAGEMENT INC COM</title>
+        <cusip>94106L109</cusip>
+        <identifiers>
+          <isin value="US94106L1098"/>
+          <ticker value="WM"/>
+        </identifiers>
+        <balance>23790.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>5302315.20000000</valUSD>
+        <pctVal>1.051751630968</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>ESSENTIAL UTILITIES INC</name>
+        <lei>549300ILTEOF3E3QY357</lei>
+        <title>ESSENTIAL UTILITIES INC COM</title>
+        <cusip>29670G102</cusip>
+        <identifiers>
+          <isin value="US29670G1022"/>
+          <ticker value="WTRG"/>
+        </identifiers>
+        <balance>506183.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>19391870.73000000</valUSD>
+        <pctVal>3.846514380701</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>CORE &amp; MAIN INC</name>
+        <lei>N/A</lei>
+        <title>CORE &amp; MAIN INC CL A</title>
+        <cusip>21874C102</cusip>
+        <identifiers>
+          <isin value="US21874C1027"/>
+          <ticker value="CNM"/>
+        </identifiers>
+        <balance>454963.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>21951964.75000000</valUSD>
+        <pctVal>4.354327092583</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>BELIMO HOLDING AG</name>
+        <lei>506700339DLX749VEM23</lei>
+        <title>BELIMO HOLDING AG CHF0.05 (REGD)</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="CH1101098163"/>
+          <ticker value="BEAN"/>
+          <other otherDesc="SEDOL" value="BP0QDP8"/>
+        </identifiers>
+        <balance>8668.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="CHF" exchangeRt="0.80800000"/>
+        <valUSD>9762227.72000000</valUSD>
+        <pctVal>1.936406746697</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>CH</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>ARCADIS NV</name>
+        <lei>7245000UZH70GO047N03</lei>
+        <title>ARCADIS NV EUR0.02</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="NL0006237562"/>
+          <ticker value="ARCAD"/>
+          <other otherDesc="SEDOL" value="5769209"/>
+        </identifiers>
+        <balance>58293.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519692"/>
+        <valUSD>2239279.66000000</valUSD>
+        <pctVal>0.444176920036</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>NL</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>THERMO FISHER SCIENTIFIC INC</name>
+        <lei>HCHV7422L5HDJZCRFL38</lei>
+        <title>THERMO FISHER SCIENTIFIC INC COM</title>
+        <cusip>883556102</cusip>
+        <identifiers>
+          <isin value="US8835561023"/>
+          <ticker value="TMO"/>
+        </identifiers>
+        <balance>6992.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>3505509.12000000</valUSD>
+        <pctVal>0.695342467444</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>VEOLIA ENVIRONNEMENT SA</name>
+        <lei>969500LENY69X51OOT31</lei>
+        <title>VEOLIA ENVIRONNEMENT SA EUR5</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="FR0000124141"/>
+          <ticker value="VIE"/>
+          <other otherDesc="SEDOL" value="4031879"/>
+        </identifiers>
+        <balance>309206.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="EUR" exchangeRt="0.87519692"/>
+        <valUSD>12874207.38000000</valUSD>
+        <pctVal>2.553689869161</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>FR</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>VALMONT INDUSTRIES INC</name>
+        <lei>5493009ZGZJJ8F77JN08</lei>
+        <title>VALMONT INDUSTRIES INC COM</title>
+        <cusip>920253101</cusip>
+        <identifiers>
+          <isin value="US9202531011"/>
+          <ticker value="VMI"/>
+        </identifiers>
+        <balance>19563.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>11299588.80000000</valUSD>
+        <pctVal>2.241353163930</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>AMERICAN STATES WATER COMPANY</name>
+        <lei>529900L26LIS2V8PWM23</lei>
+        <title>AMERICAN STATES WATER COMPANY COM</title>
+        <cusip>029899101</cusip>
+        <identifiers>
+          <isin value="US0298991011"/>
+          <ticker value="AWR"/>
+        </identifiers>
+        <balance>49561.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>4095225.43000000</valUSD>
+        <pctVal>0.812316858338</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>WATTS WATER TECHNOLOGIES INC</name>
+        <lei>549300REJOO94ERQN318</lei>
+        <title>WATTS WATER TECHNOLOGIES INC CL A</title>
+        <cusip>942749102</cusip>
+        <identifiers>
+          <isin value="US9427491025"/>
+          <ticker value="WTS"/>
+        </identifiers>
+        <balance>46636.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>18255662.20000000</valUSD>
+        <pctVal>3.621139402135</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>DANAHER CORP</name>
+        <lei>S4BKK9OTCEWQ3YHPFM11</lei>
+        <title>DANAHER CORP COM</title>
+        <cusip>235851102</cusip>
+        <identifiers>
+          <isin value="US2358511028"/>
+          <ticker value="DHR"/>
+        </identifiers>
+        <balance>39206.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>7467958.88000000</valUSD>
+        <pctVal>1.481322334825</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>IDEX CORP</name>
+        <lei>549300U5Y5EL6PHYLF13</lei>
+        <title>IDEX CORP COM</title>
+        <cusip>45167R104</cusip>
+        <identifiers>
+          <isin value="US45167R1041"/>
+          <ticker value="IEX"/>
+        </identifiers>
+        <balance>48469.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>11000039.55000000</valUSD>
+        <pctVal>2.181935456690</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>ZURN ELKAY WATER SOLUTIONS CORP</name>
+        <lei>549300AM3633XDFU1Q85</lei>
+        <title>ZURN ELKAY WATER SOLUTIONS CORP COM</title>
+        <cusip>98983L108</cusip>
+        <identifiers>
+          <isin value="US98983L1089"/>
+          <ticker value="ZWS"/>
+        </identifiers>
+        <balance>253717.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>12820320.01000000</valUSD>
+        <pctVal>2.543000929114</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED UTILITIES GROUP PLC</name>
+        <lei>2138002IEYQAOC88ZJ59</lei>
+        <title>UNITED UTILITIES GROUP PLC ORD GBP0.05</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="GB00B39J2M42"/>
+          <ticker value="UU/"/>
+          <other otherDesc="SEDOL" value="B39J2M4"/>
+        </identifiers>
+        <balance>1022925.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="GBP" exchangeRt="0.75389197"/>
+        <valUSD>17761282.56000000</valUSD>
+        <pctVal>3.523075712393</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>GB</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>XYLEM INC</name>
+        <lei>549300DF5MV96DRYLQ48</lei>
+        <title>XYLEM INC COM</title>
+        <cusip>98419M100</cusip>
+        <identifiers>
+          <isin value="US98419M1009"/>
+          <ticker value="XYL"/>
+        </identifiers>
+        <balance>336467.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>39773764.07000000</valUSD>
+        <pctVal>7.889406731305</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>GEBERIT AG</name>
+        <lei>52990093Z5OHD6T7BS47</lei>
+        <title>GEBERIT AG CHF0.10 (REGD)</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="CH0030170408"/>
+          <ticker value="GEBN"/>
+          <other otherDesc="SEDOL" value="B1WGG93"/>
+        </identifiers>
+        <balance>18075.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="CHF" exchangeRt="0.80800000"/>
+        <valUSD>12075352.72000000</valUSD>
+        <pctVal>2.395231410946</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>CH</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>GEORG FISCHER AG</name>
+        <lei>529900CMRQYW4U1W2456</lei>
+        <title>GEORG FISCHER AG CHF0.05 (REGD) (POST SPLIT)</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="CH1169151003"/>
+          <ticker value="GF"/>
+          <other otherDesc="SEDOL" value="BM8J5G3"/>
+        </identifiers>
+        <balance>160834.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="CHF" exchangeRt="0.80800000"/>
+        <valUSD>8340277.97000000</valUSD>
+        <pctVal>1.654352981067</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>CH</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FRANKLIN ELECTRIC CO INC</name>
+        <lei>RR6AURIKMXUE4Q24G284</lei>
+        <title>FRANKLIN ELECTRIC CO INC COM</title>
+        <cusip>353514102</cusip>
+        <identifiers>
+          <isin value="US3535141028"/>
+          <ticker value="FELE"/>
+        </identifiers>
+        <balance>87642.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>9394345.98000000</valUSD>
+        <pctVal>1.863434807939</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>GFL ENVIRONMENTAL INC</name>
+        <lei>894500E7NLBY9VZRT696</lei>
+        <title>GFL ENVIRONMENTAL INC SUB VTG SHS</title>
+        <cusip>36168Q104</cusip>
+        <identifiers>
+          <isin value="CA36168Q1046"/>
+          <ticker value="GFL"/>
+        </identifiers>
+        <balance>288093.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>10598941.47000000</valUSD>
+        <pctVal>2.102374822532</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>CA</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>PENTAIR PLC</name>
+        <lei>549300EVR9D56WPSRP15</lei>
+        <title>PENTAIR PLC COM USD0.01</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="IE00BLS09M33"/>
+          <ticker value="PNR"/>
+          <other otherDesc="SEDOL" value="BLS09M3"/>
+        </identifiers>
+        <balance>217494.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>16673090.04000000</valUSD>
+        <pctVal>3.307225048193</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>IE</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>HALMA PLC</name>
+        <lei>2138007FRGLUR9KGBT40</lei>
+        <title>HALMA PLC ORD GBP0.10</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="GB0004052071"/>
+          <ticker value="HLMA"/>
+          <other otherDesc="SEDOL" value="0405207"/>
+        </identifiers>
+        <balance>119762.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="GBP" exchangeRt="0.75389197"/>
+        <valUSD>6249485.71000000</valUSD>
+        <pctVal>1.239629584489</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>GB</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FERGUSON ENTERPRISES INC</name>
+        <lei>2138003JYQMRP3SLX189</lei>
+        <title>FERGUSON ENTERPRISES INC COMMON STOCK NEW</title>
+        <cusip>31488V107</cusip>
+        <identifiers>
+          <isin value="US31488V1070"/>
+          <ticker value="FERG"/>
+        </identifiers>
+        <balance>30415.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>7218391.95000000</valUSD>
+        <pctVal>1.431818973414</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>SEVERN TRENT PLC</name>
+        <lei>213800RPBXRETY4A4C59</lei>
+        <title>SEVERN TRENT PLC ORD GBP0.9789</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="GB00B1FH8J72"/>
+          <ticker value="SVT"/>
+          <other otherDesc="SEDOL" value="B1FH8J7"/>
+        </identifiers>
+        <balance>490504.00000000</balance>
+        <units>NS</units>
+        <currencyConditional curCd="GBP" exchangeRt="0.75389197"/>
+        <valUSD>19232594.15000000</valUSD>
+        <pctVal>3.814920747265</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>GB</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>AMERICAN WATER WORKS COMPANY INC</name>
+        <lei>549300DXHIJQMD5WFW18</lei>
+        <title>AMERICAN WATER WORKS COMPANY INC COM</title>
+        <cusip>030420103</cusip>
+        <identifiers>
+          <isin value="US0304201033"/>
+          <ticker value="AWK"/>
+        </identifiers>
+        <balance>227934.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>29991555.72000000</valUSD>
+        <pctVal>5.949036685671</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>CALIFORNIA WATER SERVICE GROUP</name>
+        <lei>529900QABDOBU6UVRQ36</lei>
+        <title>CALIFORNIA WATER SERVICE GROUP COM</title>
+        <cusip>130788102</cusip>
+        <identifiers>
+          <isin value="US1307881029"/>
+          <ticker value="CWT"/>
+        </identifiers>
+        <balance>183168.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>8911123.20000000</valUSD>
+        <pctVal>1.767584160097</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>ECOLAB INC</name>
+        <lei>82DYEISM090VG8LTLS26</lei>
+        <title>ECOLAB INC COM</title>
+        <cusip>278865100</cusip>
+        <identifiers>
+          <isin value="US2788651006"/>
+          <ticker value="ECL"/>
+        </identifiers>
+        <balance>67978.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>18939350.58000000</valUSD>
+        <pctVal>3.756753816144</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>TETRA TECH INC</name>
+        <lei>549300UJ1LP7JGJC5P32</lei>
+        <title>TETRA TECH INC COM</title>
+        <cusip>88162G103</cusip>
+        <identifiers>
+          <isin value="US88162G1031"/>
+          <ticker value="TTEK"/>
+        </identifiers>
+        <balance>193449.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>5588741.61000000</valUSD>
+        <pctVal>1.108566330304</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>SABESP - COMPANHIA DE SANEAMENTO BASICO DO ESTADO DE SAO PAULO SA</name>
+        <lei>254900UOXRZRS2TNWP19</lei>
+        <title>SABESP - COMPANHIA DE SANEAMENTO BASICO DO ESTADO DE SAO PAULO SA SPONSORED ADR</title>
+        <cusip>20441A102</cusip>
+        <identifiers>
+          <isin value="US20441A1025"/>
+          <ticker value="SBS"/>
+        </identifiers>
+        <balance>6399698.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>36990254.44000000</valUSD>
+        <pctVal>7.337277956846</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>BR</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+    </invstOrSecs>
+    <signature>
+      <ncom:dateSigned>2026-08-28</ncom:dateSigned>
+      <ncom:nameOfApplicant>Virtus Strategy Trust</ncom:nameOfApplicant>
+      <ncom:signature>Amy Hackett</ncom:signature>
+      <ncom:signerName>Amy Hackett</ncom:signerName>
+      <ncom:title>Vice President and Assistant Treasurer</ncom:title>
+    </signature>
+  </formData>
+  <documents>XXXX</documents>
+</edgarSubmission>

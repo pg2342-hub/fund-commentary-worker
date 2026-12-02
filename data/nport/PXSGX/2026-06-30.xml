@@ -1,0 +1,1069 @@
+<?xml version="1.0" encoding="UTF-8"?><edgarSubmission xmlns="http://www.sec.gov/edgar/nport" xmlns:com="http://www.sec.gov/edgar/common" xmlns:ncom="http://www.sec.gov/edgar/nportcommon" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sec.gov/edgar/nport eis_NPORT_Filer.xsd">
+  <headerData>
+    <submissionType>NPORT-P</submissionType>
+    <isConfidential>false</isConfidential>
+    <filerInfo>
+
+      <filer>
+        <issuerCredentials>
+          <cik>0000034273</cik>
+          <ccc>XXXXXXXX</ccc>
+        </issuerCredentials>
+      </filer>
+
+
+      <seriesClassInfo>
+        <seriesId>S000021170</seriesId>
+        <classId>C000060263</classId>
+        <classId>C000060264</classId>
+        <classId>C000060265</classId>
+        <classId>C000199780</classId>
+      </seriesClassInfo>
+
+    </filerInfo>
+  </headerData>
+  <formData>
+    <genInfo>
+      <regName>Virtus Equity Trust</regName>
+      <regFileNumber>811-00945</regFileNumber>
+      <regCik>0000034273</regCik>
+      <regLei>549300BN8LS7IJSSNN03</regLei>
+      <regStreet1>101 Munson Street</regStreet1>
+      <regCity>Greenfield</regCity>
+      <regStateConditional regCountry="US" regState="US-MA"/>
+      <regZipOrPostalCode>01301-9668</regZipOrPostalCode>
+      <regPhone>800-243-1574</regPhone>
+      <seriesName>Virtus KAR Small-Cap Growth Fund</seriesName>
+      <seriesId>S000021170</seriesId>
+      <seriesLei>549300XYP5FI9C1IIT49</seriesLei>
+      <repPdEnd>2026-09-30</repPdEnd>
+      <repPdDate>2026-06-30</repPdDate>
+      <isFinalFiling>N</isFinalFiling>
+    </genInfo>
+    <fundInfo>
+      <totAssets>628879825.32</totAssets>
+      <totLiabs>11276983.64</totLiabs>
+      <netAssets>617602841.68</netAssets>
+      <assetsAttrMiscSec>0.00000000</assetsAttrMiscSec>
+      <assetsInvested>0.00000000</assetsInvested>
+      <amtPayOneYrBanksBorr>0.00000000</amtPayOneYrBanksBorr>
+      <amtPayOneYrCtrldComp>0.00000000</amtPayOneYrCtrldComp>
+      <amtPayOneYrOthAffil>0.00000000</amtPayOneYrOthAffil>
+      <amtPayOneYrOther>0.00000000</amtPayOneYrOther>
+      <amtPayAftOneYrBanksBorr>0.00000000</amtPayAftOneYrBanksBorr>
+      <amtPayAftOneYrCtrldComp>0.00000000</amtPayAftOneYrCtrldComp>
+      <amtPayAftOneYrOthAffil>0.00000000</amtPayAftOneYrOthAffil>
+      <amtPayAftOneYrOther>0.00000000</amtPayAftOneYrOther>
+      <delayDeliv>0.00000000</delayDeliv>
+      <standByCommit>0.00000000</standByCommit>
+      <liquidPref>0.00000000</liquidPref>
+      <cshNotRptdInCorD>4593316.92000000</cshNotRptdInCorD>
+      <borrowers>
+        <borrower aggrVal="192273.92000000" lei="KBVRJ5K57JZ3E2AVWX40" name="ING Financial Markets LLC"/>
+        <borrower aggrVal="9360892.80000000" lei="ZBUT11V806EZRVTWT807" name="J.P. Morgan Securities LLC"/>
+      </borrowers>
+      <isNonCashCollateral>N</isNonCashCollateral>
+      <returnInfo>
+        <monthlyTotReturns>
+          <monthlyTotReturn classId="C000060263" rtn1="4.28970000" rtn2="-2.62980000" rtn3="6.16340000"/>
+          <monthlyTotReturn classId="C000060264" rtn1="4.09290000" rtn2="-2.65670000" rtn3="6.11350000"/>
+          <monthlyTotReturn classId="C000060265" rtn1="4.23350000" rtn2="-2.58460000" rtn3="6.19080000"/>
+          <monthlyTotReturn classId="C000199780" rtn1="4.29020000" rtn2="-2.60130000" rtn3="6.21120000"/>
+        </monthlyTotReturns>
+        <monthlyReturnCats>
+          <commodityContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </commodityContracts>
+          <creditContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </creditContracts>
+          <equityContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </equityContracts>
+          <foreignExchgContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </foreignExchgContracts>
+          <interestRtContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </interestRtContracts>
+          <otherContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </otherContracts>
+        </monthlyReturnCats>
+        <othMon1 netRealizedGain="4288202.97000000" netUnrealizedAppr="31803727.49000000"/>
+        <othMon2 netRealizedGain="3969403.26000000" netUnrealizedAppr="-21981948.42000000"/>
+        <othMon3 netRealizedGain="4735283.09000000" netUnrealizedAppr="31870197.79000000"/>
+      </returnInfo>
+      <mon1Flow redemption="177093525.42000000" reinvestment="0.00000000" sales="12097680.59000000"/>
+      <mon2Flow redemption="60426671.47000000" reinvestment="13.48000000" sales="8512547.34000000"/>
+      <mon3Flow redemption="52391482.33000000" reinvestment="0.00000000" sales="7446144.49000000"/>
+
+
+
+    </fundInfo>
+    <invstOrSecs>
+      <invstOrSec>
+        <name>SERVISFIRST BANCSHARES INC</name>
+        <lei>N/A</lei>
+        <title>SERVISFIRST BANCSHARES INC COM</title>
+        <cusip>81768T108</cusip>
+        <identifiers>
+          <isin value="US81768T1088"/>
+          <ticker value="SFBS"/>
+        </identifiers>
+        <balance>515335.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>44705311.25000000</valUSD>
+        <pctVal>7.238520977072</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>KINSALE CAPITAL GROUP INC</name>
+        <lei>529900QTUQHNZ6HOA508</lei>
+        <title>KINSALE CAPITAL GROUP INC COM</title>
+        <cusip>49714P108</cusip>
+        <identifiers>
+          <isin value="US49714P1084"/>
+          <ticker value="KNSL"/>
+        </identifiers>
+        <balance>95379.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>31456947.99000000</valUSD>
+        <pctVal>5.093394308943</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FIGURE TECHNOLOGY SOLUTIONS INC</name>
+        <lei>N/A</lei>
+        <title>FIGURE TECHNOLOGY SOLUTIONS INC COM CL A</title>
+        <cusip>349381103</cusip>
+        <identifiers>
+          <isin value="US3493811034"/>
+          <ticker value="FIGR"/>
+        </identifiers>
+        <balance>492353.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>15120160.63000000</valUSD>
+        <pctVal>2.448201272660</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>REVOLVE GROUP INC</name>
+        <lei>N/A</lei>
+        <title>REVOLVE GROUP INC CL A</title>
+        <cusip>76156B107</cusip>
+        <identifiers>
+          <isin value="US76156B1070"/>
+          <ticker value="RVLV"/>
+        </identifiers>
+        <balance>582692.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>13337819.88000000</valUSD>
+        <pctVal>2.159611157830</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>APPFOLIO INC</name>
+        <lei>529900OOUUGT6JFC0S15</lei>
+        <title>APPFOLIO INC COM CL A</title>
+        <cusip>03783C100</cusip>
+        <identifiers>
+          <isin value="US03783C1009"/>
+          <ticker value="APPF"/>
+        </identifiers>
+        <balance>148141.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>23754409.35000000</valUSD>
+        <pctVal>3.846227340111</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>INSTALLED BUILDING PRODUCTS INC</name>
+        <lei>549300I95Y9P9YM5FI86</lei>
+        <title>INSTALLED BUILDING PRODUCTS INC COM</title>
+        <cusip>45780R101</cusip>
+        <identifiers>
+          <isin value="US45780R1014"/>
+          <ticker value="IBP"/>
+        </identifiers>
+        <balance>99105.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>22778293.20000000</valUSD>
+        <pctVal>3.688178172567</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>U.S. PHYSICAL THERAPY INC</name>
+        <lei>529900KL1UXQYFIOMY96</lei>
+        <title>U.S. PHYSICAL THERAPY INC COM</title>
+        <cusip>90337L108</cusip>
+        <identifiers>
+          <isin value="US90337L1089"/>
+          <ticker value="USPH"/>
+        </identifiers>
+        <balance>393615.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>27033478.20000000</valUSD>
+        <pctVal>4.377162210987</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>RYAN SPECIALTY HOLDINGS INC</name>
+        <lei>N/A</lei>
+        <title>RYAN SPECIALTY HOLDINGS INC CL A</title>
+        <cusip>78351F107</cusip>
+        <identifiers>
+          <isin value="US78351F1075"/>
+          <ticker value="RYAN"/>
+        </identifiers>
+        <balance>750273.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>28330308.48000000</valUSD>
+        <pctVal>4.587140240957</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="9553166.72000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>GIGACLOUD TECHNOLOGY INC</name>
+        <lei>N/A</lei>
+        <title>GIGACLOUD TECHNOLOGY INC CLASS A ORD</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="KYG386441037"/>
+          <ticker value="GCT"/>
+          <other otherDesc="SEDOL" value="BP0WTV4"/>
+        </identifiers>
+        <balance>557945.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>17631062.00000000</valUSD>
+        <pctVal>2.854757266342</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>KY</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>OLLIE'S BARGAIN OUTLET HOLDINGS INC</name>
+        <lei>529900YO5DSQCPEFDZ05</lei>
+        <title>OLLIE'S BARGAIN OUTLET HOLDINGS INC COM</title>
+        <cusip>681116109</cusip>
+        <identifiers>
+          <isin value="US6811161099"/>
+          <ticker value="OLLI"/>
+        </identifiers>
+        <balance>226537.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>17416164.56000000</valUSD>
+        <pctVal>2.819961856494</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>DREAM FINDERS HOMES INC</name>
+        <lei>N/A</lei>
+        <title>DREAM FINDERS HOMES INC COM CL A</title>
+        <cusip>26154D100</cusip>
+        <identifiers>
+          <isin value="US26154D1000"/>
+          <ticker value="DFH"/>
+        </identifiers>
+        <balance>1234962.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>21315444.12000000</valUSD>
+        <pctVal>3.451318983898</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>GOOSEHEAD INSURANCE INC</name>
+        <lei>549300WH5MBIWHJ9XY95</lei>
+        <title>GOOSEHEAD INSURANCE INC COM CL A</title>
+        <cusip>38267D109</cusip>
+        <identifiers>
+          <isin value="US38267D1090"/>
+          <ticker value="GSHD"/>
+        </identifiers>
+        <balance>655219.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>31778121.50000000</valUSD>
+        <pctVal>5.145397552504</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>AAON INC</name>
+        <lei>549300ZHF0E5VM7PUD37</lei>
+        <title>AAON INC COM PAR $0.004</title>
+        <cusip>000360206</cusip>
+        <identifiers>
+          <isin value="US0003602069"/>
+          <ticker value="AAON"/>
+        </identifiers>
+        <balance>326615.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>41434378.90000000</valUSD>
+        <pctVal>6.708903538605</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>NCINO INC</name>
+        <lei>549300WVRR2WR3L6MZ46</lei>
+        <title>NCINO INC COM</title>
+        <cusip>63947X101</cusip>
+        <identifiers>
+          <isin value="US63947X1019"/>
+          <ticker value="NCNO"/>
+        </identifiers>
+        <balance>833486.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>13627496.10000000</valUSD>
+        <pctVal>2.206514475051</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>NRC HEALTH</name>
+        <lei>549300FQIORB6GZCYT15</lei>
+        <title>NRC HEALTH COM NEW</title>
+        <cusip>637372202</cusip>
+        <identifiers>
+          <isin value="US6373722023"/>
+          <ticker value="NRC"/>
+        </identifiers>
+        <balance>922881.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>19906543.17000000</valUSD>
+        <pctVal>3.223194879714</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>DREYFUS GOVERNMENT CASH MANAGEMENT FUNDS</name>
+        <lei>549300F7IDB6WRO7VJ11</lei>
+        <title>DREYFUS GOVERNMENT CASH MANAGEMENT FUNDS SH BEN INT</title>
+        <cusip>262006208</cusip>
+        <identifiers>
+          <isin value="US2620062081"/>
+        </identifiers>
+        <balance>10119878.44000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>10119878.44000000</valUSD>
+        <pctVal>1.638573814277</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>STIV</assetCat>
+        <issuerCat>RF</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <cashCollateralCondition cashCollateralVal="10119878.41000000" isCashCollateral="Y"/>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FTI CONSULTING INC</name>
+        <lei>549300K17GM8EQD0FQ48</lei>
+        <title>FTI CONSULTING INC COM</title>
+        <cusip>302941109</cusip>
+        <identifiers>
+          <isin value="US3029411093"/>
+          <ticker value="FCN"/>
+        </identifiers>
+        <balance>127551.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>19006374.51000000</valUSD>
+        <pctVal>3.077442852804</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>BBB FOODS INC</name>
+        <lei>N/A</lei>
+        <title>BBB FOODS INC CL A COM</title>
+        <cusip>000000000</cusip>
+        <identifiers>
+          <isin value="VGG0896C1032"/>
+          <ticker value="TBBB"/>
+          <other otherDesc="SEDOL" value="BMCGP59"/>
+        </identifiers>
+        <balance>629378.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>26226181.26000000</valUSD>
+        <pctVal>4.246447634317</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>VG</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>ENERPAC TOOL GROUP CORP</name>
+        <lei>IZW37BPZKUJE1QXGB081</lei>
+        <title>ENERPAC TOOL GROUP CORP CL A COM</title>
+        <cusip>292765104</cusip>
+        <identifiers>
+          <isin value="US2927651040"/>
+          <ticker value="EPAC"/>
+        </identifiers>
+        <balance>888632.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>31866343.52000000</valUSD>
+        <pctVal>5.159682140275</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>TORO COMPANY</name>
+        <lei>YJKE4YIT6BWQHVEW0D14</lei>
+        <title>TORO COMPANY COM</title>
+        <cusip>891092108</cusip>
+        <identifiers>
+          <isin value="US8910921084"/>
+          <ticker value="TTC"/>
+        </identifiers>
+        <balance>360424.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>35112506.08000000</valUSD>
+        <pctVal>5.685288944669</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>PRICESMART INC</name>
+        <lei>549300JVYOSTGVSDZS46</lei>
+        <title>PRICESMART INC COM</title>
+        <cusip>741511109</cusip>
+        <identifiers>
+          <isin value="US7415111092"/>
+          <ticker value="PSMT"/>
+        </identifiers>
+        <balance>83595.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>16329447.30000000</valUSD>
+        <pctVal>2.644004560532</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>ALLIANCE LAUNDRY HOLDINGS INC</name>
+        <lei>N/A</lei>
+        <title>ALLIANCE LAUNDRY HOLDINGS INC COM</title>
+        <cusip>01862Q107</cusip>
+        <identifiers>
+          <isin value="US01862Q1076"/>
+          <ticker value="ALH"/>
+        </identifiers>
+        <balance>1388103.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>36812491.56000000</valUSD>
+        <pctVal>5.960544394495</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>MORNINGSTAR INC</name>
+        <lei>529900YGNQPOVAXQ7F29</lei>
+        <title>MORNINGSTAR INC COM</title>
+        <cusip>617700109</cusip>
+        <identifiers>
+          <isin value="US6177001095"/>
+          <ticker value="MORN"/>
+        </identifiers>
+        <balance>60100.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>9376802.00000000</valUSD>
+        <pctVal>1.518257586783</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>OMEGA FLEX INC</name>
+        <lei>254900V3UM4PIXLDNU54</lei>
+        <title>OMEGA FLEX INC COM</title>
+        <cusip>682095104</cusip>
+        <identifiers>
+          <isin value="US6820951043"/>
+          <ticker value="OFLX"/>
+        </identifiers>
+        <balance>216833.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>6806387.87000000</valUSD>
+        <pctVal>1.102065504019</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>TRIUMPH FINANCIAL INC</name>
+        <lei>5493003RNRMEVYDZ1Q52</lei>
+        <title>TRIUMPH FINANCIAL INC COM</title>
+        <cusip>89679E300</cusip>
+        <identifiers>
+          <isin value="US89679E3009"/>
+          <ticker value="TFIN"/>
+        </identifiers>
+        <balance>520885.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>39748734.35000000</valUSD>
+        <pctVal>6.435970119871</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>SMITH DOUGLAS HOMES CORP</name>
+        <lei>N/A</lei>
+        <title>SMITH DOUGLAS HOMES CORP COM SHS CL A</title>
+        <cusip>83207R107</cusip>
+        <identifiers>
+          <isin value="US83207R1077"/>
+          <ticker value="SDHC"/>
+        </identifiers>
+        <balance>458159.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>7119790.86000000</valUSD>
+        <pctVal>1.152810573318</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>IRADIMED CORP</name>
+        <lei>549300YVHWP0YJ1YW816</lei>
+        <title>IRADIMED CORP COM</title>
+        <cusip>46266A109</cusip>
+        <identifiers>
+          <isin value="US46266A1097"/>
+          <ticker value="IRMD"/>
+        </identifiers>
+        <balance>136772.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>13069932.32000000</valUSD>
+        <pctVal>2.116235780983</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+    </invstOrSecs>
+    <signature>
+      <ncom:dateSigned>2026-08-28</ncom:dateSigned>
+      <ncom:nameOfApplicant>Virtus Equity Trust</ncom:nameOfApplicant>
+      <ncom:signature>Amy Hackett</ncom:signature>
+      <ncom:signerName>Amy Hackett</ncom:signerName>
+      <ncom:title>Vice President and Assistant Treasurer</ncom:title>
+    </signature>
+  </formData>
+  <documents>XXXX</documents>
+</edgarSubmission>
