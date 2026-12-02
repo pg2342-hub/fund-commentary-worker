@@ -4,7 +4,7 @@
 
 Writes data/nport/<TICKER>/<period>.xml (the filing's primary_doc.xml). N-PORT is filed quarterly
 and made public about 60 days after quarter end, so the latest public quarter is the one this worker reports on.
-SEC asks automated clients to name themselves; set SEC_USER_AGENT to override the default below.
+SEC asks automated clients to identify themselves; set SEC_USER_AGENT to a name and contact email.
 """
 
 from __future__ import annotations
@@ -20,7 +20,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-UA = os.environ.get("SEC_USER_AGENT", "fund-commentary-worker 273664482+pg2342-hub@users.noreply.github.com")
+UA = os.environ.get("SEC_USER_AGENT", "fund-commentary-worker github.com/pg2342-hub/fund-commentary-worker")
 
 
 def get(url: str) -> bytes:
