@@ -1,0 +1,66 @@
+{
+ "state": "handoff",
+ "input": "58b8c172a821",
+ "output": {
+  "to": "Fund commentary reviewer, Compliance",
+  "status": "ready_for_approval",
+  "decision": "waiting",
+  "fund": "Virtus Duff & Phelps Real Estate Securities Fund (PHRIX)",
+  "quarter": "Q3 2026",
+  "draft": {
+   "headline": "Real estate securities fund declines for the quarter as September weakness outweighs a positive July",
+   "paragraphs": [
+    {
+     "text": "The Virtus Duff & Phelps Real Estate Securities Fund (PHRIX) returned -5.32% for the third quarter of 2026. Returns varied from month to month. The fund gained 2.68% in July, then returned -2.70% in August and -5.23% in September. Net assets were $336.3 million at September 30, down 6.6% from $359.9 million at the end of June.",
+     "fact_ids": [
+      "period",
+      "ret_q",
+      "ret_m1",
+      "ret_m2",
+      "ret_m3",
+      "net_assets",
+      "net_assets_prev",
+      "net_assets_chg"
+     ]
+    },
+    {
+     "text": "Welltower Inc remains our largest position at 13.09% of the portfolio, and we remain comfortable with its size. Its weight rose by 1.03 percentage points over the quarter, the biggest change in any position we held throughout the period. The next largest holdings at quarter end were Prologis Inc at 9.24% and Equinix Inc at 6.96%. The portfolio held 31 positions, and the ten largest made up 58.2% of assets. The fund was 99.3% invested in common stock, and 99.3% of assets were in US-domiciled issuers.",
+     "fact_ids": [
+      "top1",
+      "move1",
+      "top2",
+      "top3",
+      "n_holdings",
+      "top10_weight",
+      "cat_EC",
+      "us_weight"
+     ]
+    },
+    {
+     "text": "We started a position in Vivmark Residential during the quarter. It ended the period at 4.58% of the portfolio, making it the fund's fifth-largest holding. We also added Macerich Company, which ended the quarter at 1.98%. We sold our entire position in Avalonbay Communities Inc, which had been 3.18% of the portfolio a quarter earlier. We also exited BXP Inc and Alexandria Real Estate Equities Inc. In total, we opened two new positions and closed three during the quarter.",
+     "fact_ids": [
+      "new1",
+      "top5",
+      "new2",
+      "exit1",
+      "exit2",
+      "exit3",
+      "n_new",
+      "n_exited"
+     ]
+    }
+   ],
+   "flags_for_approver": []
+  },
+  "check": {
+   "clean": true,
+   "unsupported_numbers": [],
+   "rule_breaks": [],
+   "unknown_fact_ids": [],
+   "words": 237
+  },
+  "first_draft_caught": null,
+  "flags_from_writer": []
+ },
+ "at": "2026-12-02T08:49:55Z"
+}

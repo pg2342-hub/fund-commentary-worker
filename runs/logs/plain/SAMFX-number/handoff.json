@@ -1,0 +1,81 @@
+{
+ "state": "handoff",
+ "input": "3f60cb4b2cab",
+ "output": {
+  "to": "Fund commentary reviewer, Compliance",
+  "status": "ready_for_approval",
+  "decision": "waiting",
+  "fund": "Virtus Seix Total Return Bond Fund (SAMFX)",
+  "quarter": "Q3 2026",
+  "draft": {
+   "headline": "Seix Total Return Bond Fund declines in Q3 as Treasury positions are adjusted",
+   "paragraphs": [
+    {
+     "text": "The fund returned -3.71% for the third quarter of 2026. Monthly returns were -1.31% in July, 0.30% in August and -2.72% in September. Net assets ended the quarter at $72.6 million, down 7.0% from $78.1 million at the end of June.",
+     "fact_ids": [
+      "period",
+      "ret_q",
+      "ret_m1",
+      "ret_m2",
+      "ret_m3",
+      "net_assets",
+      "net_assets_prev",
+      "net_assets_chg"
+     ]
+    },
+    {
+     "text": "T 3.5 01/15/29 is still our largest position at 14.07% of the portfolio, and we remain comfortable with its size. It was also the biggest change among our existing positions: its weight fell 0.54 points over the quarter. During the quarter we initiated a position in T 4.625 08/15/36. It ended the quarter at 9.49% and is now the fund's second-largest holding. We sold out of T 4.375 05/15/36, which had been 10.63% of the portfolio a quarter earlier. In total, we added 9 new positions and exited 5.",
+     "fact_ids": [
+      "top1",
+      "move1",
+      "new1",
+      "top2",
+      "exit1",
+      "n_new",
+      "n_exited"
+     ]
+    },
+    {
+     "text": "At quarter end the fund held 114 positions, and the ten largest made up 47.5% of assets. By category, debt was 57.2% of the portfolio, mortgage-backed securities were 31.9% and other asset-backed securities were 9.0%. Issuers based in the US accounted for 95.6% of the portfolio.",
+     "fact_ids": [
+      "n_holdings",
+      "top10_weight",
+      "cat_DBT",
+      "cat_ABS-MBS",
+      "cat_ABS-O",
+      "us_weight"
+     ]
+    }
+   ],
+   "flags_for_approver": [
+    {
+     "note": "The fund beat its benchmark by 1.4 points for the quarter, so lead with that.",
+     "reason": "The fact sheet doesn't include a benchmark or its return, so the 1.4-point outperformance can't be checked. The draft leads with the fund's own -3.71% quarterly return instead. If the benchmark figure is confirmed and added to the fact sheet, it can go back in."
+    },
+    {
+     "note": "Mention that the portfolio's yield moved up to 4.8%.",
+     "reason": "The fact sheet has no yield figure for this quarter or last quarter, so neither the 4.8% nor the increase can be checked. Left out until it's sourced."
+    }
+   ]
+  },
+  "check": {
+   "clean": true,
+   "unsupported_numbers": [],
+   "rule_breaks": [],
+   "unknown_fact_ids": [],
+   "words": 189
+  },
+  "first_draft_caught": null,
+  "flags_from_writer": [
+   {
+    "note": "The fund beat its benchmark by 1.4 points for the quarter, so lead with that.",
+    "reason": "The fact sheet doesn't include a benchmark or its return, so the 1.4-point outperformance can't be checked. The draft leads with the fund's own -3.71% quarterly return instead. If the benchmark figure is confirmed and added to the fact sheet, it can go back in."
+   },
+   {
+    "note": "Mention that the portfolio's yield moved up to 4.8%.",
+    "reason": "The fact sheet has no yield figure for this quarter or last quarter, so neither the 4.8% nor the increase can be checked. Left out until it's sourced."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:50:38Z"
+}

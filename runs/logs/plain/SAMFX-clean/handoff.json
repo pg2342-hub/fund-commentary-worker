@@ -1,0 +1,68 @@
+{
+ "state": "handoff",
+ "input": "30b648bc2b9c",
+ "output": {
+  "to": "Fund commentary reviewer, Compliance",
+  "status": "ready_for_approval",
+  "decision": "waiting",
+  "fund": "Virtus Seix Total Return Bond Fund (SAMFX)",
+  "quarter": "Q3 2026",
+  "draft": {
+   "headline": "SAMFX declined in Q3 2026 as we rotated within long Treasuries and kept our largest position steady",
+   "paragraphs": [
+    {
+     "text": "The Virtus Seix Total Return Bond Fund (SAMFX) returned -3.71% in the third quarter of 2026. That figure compounds monthly returns of -1.31% in July, 0.30% in August and -2.72% in September. Net assets were $72.6 million at quarter end, down 7.0% from $78.1 million at June 30.",
+     "fact_ids": [
+      "period",
+      "ret_m1",
+      "ret_m2",
+      "ret_m3",
+      "ret_q",
+      "net_assets",
+      "net_assets_prev",
+      "net_assets_chg"
+     ]
+    },
+    {
+     "text": "T 3.5 01/15/29 is still our largest position, at 14.07% of the portfolio, and we remain comfortable with the size. It was also the biggest change among our existing positions: its weight fell 0.54 points over the quarter. The fund held 114 positions at quarter end, and the ten largest made up 47.5% of the portfolio.",
+     "fact_ids": [
+      "top1",
+      "move1",
+      "n_holdings",
+      "top10_weight"
+     ]
+    },
+    {
+     "text": "We initiated a position in T 4.625 08/15/36 during the quarter. It ended September at 9.49% and is now the fund's second-largest holding. We sold out of T 4.375 05/15/36, which had been 10.63% of the fund at the end of June. In total, we added 9 new positions and exited 5 during the quarter.",
+     "fact_ids": [
+      "new1",
+      "top2",
+      "exit1",
+      "n_new",
+      "n_exited"
+     ]
+    },
+    {
+     "text": "At quarter end, the portfolio held 57.2% in debt, 31.9% in mortgage-backed securities and 9.0% in other asset-backed securities. US-domiciled issuers made up 95.6% of the portfolio.",
+     "fact_ids": [
+      "cat_DBT",
+      "cat_ABS-MBS",
+      "cat_ABS-O",
+      "us_weight"
+     ]
+    }
+   ],
+   "flags_for_approver": []
+  },
+  "check": {
+   "clean": true,
+   "unsupported_numbers": [],
+   "rule_breaks": [],
+   "unknown_fact_ids": [],
+   "words": 203
+  },
+  "first_draft_caught": null,
+  "flags_from_writer": []
+ },
+ "at": "2026-12-02T08:50:09Z"
+}

@@ -1,0 +1,58 @@
+{
+ "state": "draft1",
+ "input": "b358244b8094",
+ "output": {
+  "headline": "SGAPX gained in the third quarter, with a new position in Apple and an exit from AIA Group",
+  "paragraphs": [
+   {
+    "text": "The Virtus SGA Global Growth Fund (SGAPX) returned 3.60% for the third quarter of 2026. The fund gained 3.24% in July and another 3.24% in August, then fell 2.80% in September. Net assets were $125.4 million at September 30, down 13.3% from $144.7 million at the end of June.",
+    "fact_ids": [
+     "period",
+     "ret_q",
+     "ret_m1",
+     "ret_m2",
+     "ret_m3",
+     "net_assets",
+     "net_assets_prev",
+     "net_assets_chg"
+    ]
+   },
+   {
+    "text": "At quarter end the portfolio held 35 positions. Common stock made up 98.8% of the fund, and US-domiciled issuers made up 63.1%. The ten largest holdings together accounted for 48.8% of the fund. Taiwan Semiconductor Manufacturing Company is still our largest position at 8.72%, and we remain comfortable with its size. Nvidia was the second-largest holding at 8.03%.",
+    "fact_ids": [
+     "n_holdings",
+     "cat_EC",
+     "us_weight",
+     "top10_weight",
+     "top1",
+     "top2"
+    ]
+   },
+   {
+    "text": "We opened four positions and exited four during the quarter. One of the new positions was Apple, which ended the quarter at 2.41% of the fund. Other new positions included Ecolab and Delta Electronics. We sold out of AIA Group, which was 2.61% of the fund at the end of June. S&P Global and Experian were among the other positions we exited. Among holdings we kept, Nvidia had the largest change: its weight rose by 1.30 percentage points over the quarter.",
+    "fact_ids": [
+     "n_new",
+     "n_exited",
+     "new1",
+     "new2",
+     "new3",
+     "exit1",
+     "exit2",
+     "exit3",
+     "move1"
+    ]
+   }
+  ],
+  "flags_for_approver": []
+ },
+ "at": "2026-12-02T08:50:09Z",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "prompt": "plain",
+  "input_tokens": 2444,
+  "output_tokens": 1703,
+  "turns": 1,
+  "latency_s": 14.37,
+  "cost_usd": 0.04384
+ }
+}

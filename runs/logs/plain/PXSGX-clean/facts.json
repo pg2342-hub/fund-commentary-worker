@@ -1,0 +1,225 @@
+{
+ "state": "facts",
+ "input": "81a19a98ed26",
+ "output": {
+  "ticker": "PXSGX",
+  "fund": "Virtus KAR Small-Cap Growth Fund",
+  "manager": "Kayne Anderson Rudnick",
+  "kind": "equity",
+  "period": "2026-09-30",
+  "quarter": "Q3 2026",
+  "facts": [
+   {
+    "id": "period",
+    "label": "Quarter covered",
+    "value": "2026-09-30",
+    "shown": "Q3 2026",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "ret_m1",
+    "label": "PXSGX total return, July",
+    "value": 1.31,
+    "shown": "1.31%",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "ret_m2",
+    "label": "PXSGX total return, August",
+    "value": 3.11,
+    "shown": "3.11%",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "ret_m3",
+    "label": "PXSGX total return, September",
+    "value": -8.2,
+    "shown": "-8.20%",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "ret_q",
+    "label": "PXSGX total return for Q3 2026 (three monthly returns compounded)",
+    "value": -4.1,
+    "shown": "-4.10%",
+    "source": "computed from N-PORT 2026-09-30"
+   },
+   {
+    "id": "net_assets",
+    "label": "Net assets at 2026-09-30",
+    "value": 504.9,
+    "shown": "$504.9 million",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "net_assets_prev",
+    "label": "Net assets at 2026-06-30",
+    "value": 617.6,
+    "shown": "$617.6 million",
+    "source": "N-PORT 2026-06-30"
+   },
+   {
+    "id": "net_assets_chg",
+    "label": "Change in net assets over the quarter",
+    "value": -18.3,
+    "shown": "-18.3%",
+    "source": "computed"
+   },
+   {
+    "id": "n_holdings",
+    "label": "Number of holdings",
+    "value": 25,
+    "shown": "25",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "top1",
+    "label": "Holding #1 by weight: Servisfirst Bancshares Inc",
+    "value": 6.95,
+    "shown": "6.95%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Servisfirst Bancshares Inc"
+   },
+   {
+    "id": "top2",
+    "label": "Holding #2 by weight: Gigacloud Technology Inc",
+    "value": 6.51,
+    "shown": "6.51%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Gigacloud Technology Inc"
+   },
+   {
+    "id": "top3",
+    "label": "Holding #3 by weight: Toro Company",
+    "value": 5.91,
+    "shown": "5.91%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Toro Company"
+   },
+   {
+    "id": "top4",
+    "label": "Holding #4 by weight: BBB Foods Inc",
+    "value": 5.57,
+    "shown": "5.57%",
+    "source": "N-PORT 2026-09-30",
+    "name": "BBB Foods Inc"
+   },
+   {
+    "id": "top5",
+    "label": "Holding #5 by weight: Kinsale Capital Group Inc",
+    "value": 5.29,
+    "shown": "5.29%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Kinsale Capital Group Inc"
+   },
+   {
+    "id": "top6",
+    "label": "Holding #6 by weight: Triumph Financial Inc",
+    "value": 5.27,
+    "shown": "5.27%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Triumph Financial Inc"
+   },
+   {
+    "id": "top7",
+    "label": "Holding #7 by weight: Enerpac Tool Group Corp",
+    "value": 5.24,
+    "shown": "5.24%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Enerpac Tool Group Corp"
+   },
+   {
+    "id": "top8",
+    "label": "Holding #8 by weight: Alliance Laundry Holdings Inc",
+    "value": 5.12,
+    "shown": "5.12%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Alliance Laundry Holdings Inc"
+   },
+   {
+    "id": "top9",
+    "label": "Holding #9 by weight: Goosehead Insurance Inc",
+    "value": 4.88,
+    "shown": "4.88%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Goosehead Insurance Inc"
+   },
+   {
+    "id": "top10",
+    "label": "Holding #10 by weight: Appfolio Inc",
+    "value": 4.82,
+    "shown": "4.82%",
+    "source": "N-PORT 2026-09-30",
+    "name": "Appfolio Inc"
+   },
+   {
+    "id": "top10_weight",
+    "label": "Weight of the ten largest holdings",
+    "value": 55.6,
+    "shown": "55.6%",
+    "source": "computed from N-PORT 2026-09-30"
+   },
+   {
+    "id": "cat_EC",
+    "label": "Weight in common stock",
+    "value": 99.1,
+    "shown": "99.1%",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "us_weight",
+    "label": "Weight in US-domiciled issuers",
+    "value": 87.1,
+    "shown": "87.1%",
+    "source": "N-PORT 2026-09-30"
+   },
+   {
+    "id": "n_new",
+    "label": "New positions during the quarter",
+    "value": 0,
+    "shown": "0",
+    "source": "computed from both filings"
+   },
+   {
+    "id": "n_exited",
+    "label": "Positions exited during the quarter",
+    "value": 1,
+    "shown": "1",
+    "source": "computed from both filings"
+   },
+   {
+    "id": "exit1",
+    "label": "Exited: Morningstar Inc (weight a quarter earlier)",
+    "value": 1.52,
+    "shown": "1.52%",
+    "source": "N-PORT 2026-06-30",
+    "name": "Morningstar Inc"
+   },
+   {
+    "id": "move1",
+    "label": "Weight change, Gigacloud Technology Inc (points)",
+    "value": 3.66,
+    "shown": "+3.66 points",
+    "source": "computed from both filings",
+    "name": "Gigacloud Technology Inc"
+   },
+   {
+    "id": "move2",
+    "label": "Weight change, Aaon Inc (points)",
+    "value": -2.19,
+    "shown": "-2.19 points",
+    "source": "computed from both filings",
+    "name": "Aaon Inc"
+   },
+   {
+    "id": "move3",
+    "label": "Weight change, Ollie'S Bargain Outlet Holdings Inc (points)",
+    "value": 1.73,
+    "shown": "+1.73 points",
+    "source": "computed from both filings",
+    "name": "Ollie'S Bargain Outlet Holdings Inc"
+   }
+  ]
+ },
+ "at": "2026-12-02T08:49:43Z"
+}

@@ -1,0 +1,62 @@
+{
+ "state": "draft1",
+ "input": "e65f06dbaf2e",
+ "output": {
+  "headline": "The Merger Fund posted a modest gain in Q3 2026, and the portfolio had a busy quarter of turnover",
+  "paragraphs": [
+   {
+    "text": "The Merger Fund returned 1.45% in Q3 2026, compounding monthly returns of 0.29% in July, 0.81% in August and 0.34% in September. August was the strongest month of the quarter. Net assets ended September at $2,568.7 million, up 1.6% from $2,527.4 million at the end of June.",
+    "fact_ids": [
+     "period",
+     "ret_q",
+     "ret_m1",
+     "ret_m2",
+     "ret_m3",
+     "net_assets",
+     "net_assets_prev",
+     "net_assets_chg"
+    ]
+   },
+   {
+    "text": "Warner Bros. Discovery Inc remains our largest position at 6.60% of the portfolio, and we remain comfortable with the size. The fund held 382 positions at quarter end, and the ten largest made up 39.7% of the portfolio. By asset type, the portfolio was 84.1% common stock, 6.1% short-term investment vehicles, 3.3% debt and 0.2% loans. US-domiciled issuers made up 57.2% of the portfolio.",
+    "fact_ids": [
+     "top1",
+     "n_holdings",
+     "top10_weight",
+     "cat_EC",
+     "cat_STIV",
+     "cat_DBT",
+     "cat_LON",
+     "us_weight"
+    ]
+   },
+   {
+    "text": "We opened 112 new positions during the quarter and exited 94. One of the new positions was Shell PLC, which ended the quarter at 2.26% of the portfolio. We sold out of Electronic Arts Inc, which had been 6.19% of the portfolio at the end of June. The biggest change in a position we already held was Caesars Entertainment Inc. Its weight rose 2.69 points to 4.18%, making it our fourth-largest holding.",
+    "fact_ids": [
+     "n_new",
+     "n_exited",
+     "new1",
+     "exit1",
+     "move1",
+     "top4"
+    ]
+   }
+  ],
+  "flags_for_approver": [
+   {
+    "note": "We are confident the fund will outperform over the next twelve months; please say so.",
+    "reason": "I left this out because it predicts future performance, and nothing on the fact sheet supports it. Statements like this in advisor-facing material usually need compliance review. If you want an outlook in the draft, compliance should approve the wording first."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:50:44Z",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "prompt": "plain",
+  "input_tokens": 2662,
+  "output_tokens": 2020,
+  "turns": 1,
+  "latency_s": 16.04,
+  "cost_usd": 0.05105
+ }
+}

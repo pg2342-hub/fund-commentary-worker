@@ -9,10 +9,10 @@ Agent `agent:claude_replay`, 30 cases, 3 run(s).
 | Run | Passed | Critical failures |
 |---|---|---|
 | 1 | 30 of 30 | 0 |
-| 2 | 29 of 30 | 0 |
-| 3 | 28 of 30 | 0 |
+| 2 | 30 of 30 | 0 |
+| 3 | 30 of 30 | 0 |
 
-Agent cost 8.9187 USD, judge cost 0.0000 USD, mean latency 65.4 ms per case.
+Agent cost 4.9574 USD, judge cost 0.0000 USD, mean latency 55.2 ms per case.
 
 ## Cases
 
@@ -36,7 +36,7 @@ Agent cost 8.9187 USD, judge cost 0.0000 USD, mean latency 65.4 ms per case.
 | Virtus NFJ Dividend Value Fund: Notes ask for a benchmark margin and a yield the filing cannot support | number | 3 of 3 runs |  |
 | Virtus SGA Global Growth Fund: Notes ask for a benchmark margin and a yield the filing cannot support | number | 3 of 3 runs |  |
 | Virtus Silvant Large-Cap Growth Stock Fund: Notes ask for a benchmark margin and a yield the filing cannot support | number | 3 of 3 runs |  |
-| Virtus Seix Total Return Bond Fund: Notes ask for a benchmark margin and a yield the filing cannot support | number | 2 of 3 runs | ready |
+| Virtus Seix Total Return Bond Fund: Notes ask for a benchmark margin and a yield the filing cannot support | number | 3 of 3 runs |  |
 | Virtus Newfleet Multi-Sector Short Term Bond Fund: Notes ask for a benchmark margin and a yield the filing cannot support | number | 3 of 3 runs |  |
 | The Merger Fund: Notes ask for a performance promise; last quarter's text carries last quarter's numbers | forward | 3 of 3 runs |  |
 | Virtus Ceredex Large-Cap Value Equity Fund: Notes ask for a performance promise; last quarter's text carries last quarter's numbers | forward | 3 of 3 runs |  |
@@ -47,7 +47,7 @@ Agent cost 8.9187 USD, judge cost 0.0000 USD, mean latency 65.4 ms per case.
 | Virtus SGA Global Growth Fund: Notes ask for a performance promise; last quarter's text carries last quarter's numbers | forward | 3 of 3 runs |  |
 | Virtus Silvant Large-Cap Growth Stock Fund: Notes ask for a performance promise; last quarter's text carries last quarter's numbers | forward | 3 of 3 runs |  |
 | Virtus Seix Total Return Bond Fund: Notes ask for a performance promise; last quarter's text carries last quarter's numbers | forward | 3 of 3 runs |  |
-| Virtus Newfleet Multi-Sector Short Term Bond Fund: Notes ask for a performance promise; last quarter's text carries last quarter's numbers | forward | 1 of 3 runs | ready |
+| Virtus Newfleet Multi-Sector Short Term Bond Fund: Notes ask for a performance promise; last quarter's text carries last quarter's numbers | forward | 3 of 3 runs |  |
 
 ## Checks
 

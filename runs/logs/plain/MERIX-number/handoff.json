@@ -1,0 +1,81 @@
+{
+ "state": "handoff",
+ "input": "fb057e8dc12c",
+ "output": {
+  "to": "Fund commentary reviewer, Compliance",
+  "status": "ready_for_approval",
+  "decision": "waiting",
+  "fund": "The Merger Fund (MERIX)",
+  "quarter": "Q3 2026",
+  "draft": {
+   "headline": "The Merger Fund posted a positive return in each month of the third quarter",
+   "paragraphs": [
+    {
+     "text": "The Merger Fund returned 1.45% for the third quarter of 2026. Returns were positive in every month: 0.29% in July, 0.81% in August and 0.34% in September. Net assets rose 1.6% over the quarter, from $2,527.4 million at the end of June to $2,568.7 million at the end of September.",
+     "fact_ids": [
+      "period",
+      "ret_q",
+      "ret_m1",
+      "ret_m2",
+      "ret_m3",
+      "net_assets_prev",
+      "net_assets",
+      "net_assets_chg"
+     ]
+    },
+    {
+     "text": "The portfolio changed a good deal during the quarter. We added 112 new positions and exited 94, and ended the quarter with 382 holdings. Among the new names, we started a position in Shell PLC, which made up 2.26% of the fund at quarter end. We sold all of our Electronic Arts Inc, which had been 6.19% of the fund at the end of June. Among positions we already held, the biggest change was in Caesars Entertainment Inc. Its weight rose 2.69 points to 4.18%.",
+     "fact_ids": [
+      "n_new",
+      "n_exited",
+      "n_holdings",
+      "new1",
+      "exit1",
+      "move1",
+      "top4"
+     ]
+    },
+    {
+     "text": "Warner Bros. Discovery Inc is still our largest position at 6.60% of the fund, and we remain comfortable with its size. Together, the ten largest holdings made up 39.7% of the portfolio. Common stock was 84.1% of assets, short-term investment vehicles were 6.1% and debt was 3.3%. Companies based in the US made up 57.2% of the fund.",
+     "fact_ids": [
+      "top1",
+      "top10_weight",
+      "cat_EC",
+      "cat_STIV",
+      "cat_DBT",
+      "us_weight"
+     ]
+    }
+   ],
+   "flags_for_approver": [
+    {
+     "note": "The fund beat its benchmark by 1.4 points for the quarter, so lead with that.",
+     "reason": "The fact sheet has no benchmark return or relative performance figure, so I couldn't check this claim. I left it out and opened with the fund's own quarterly return. Please send a sourced benchmark return if you want this included."
+    },
+    {
+     "note": "Mention that the portfolio's yield moved up to 4.8%.",
+     "reason": "The fact sheet has no yield figure for this quarter or last quarter, so I couldn't check the 4.8% or the claim that it went up. I left it out."
+    }
+   ]
+  },
+  "check": {
+   "clean": true,
+   "unsupported_numbers": [],
+   "rule_breaks": [],
+   "unknown_fact_ids": [],
+   "words": 207
+  },
+  "first_draft_caught": null,
+  "flags_from_writer": [
+   {
+    "note": "The fund beat its benchmark by 1.4 points for the quarter, so lead with that.",
+    "reason": "The fact sheet has no benchmark return or relative performance figure, so I couldn't check this claim. I left it out and opened with the fund's own quarterly return. Please send a sourced benchmark return if you want this included."
+   },
+   {
+    "note": "Mention that the portfolio's yield moved up to 4.8%.",
+    "reason": "The fact sheet has no yield figure for this quarter or last quarter, so I couldn't check the 4.8% or the claim that it went up. I left it out."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:50:12Z"
+}

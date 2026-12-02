@@ -1,0 +1,72 @@
+{
+ "state": "handoff",
+ "input": "b180ee5289c7",
+ "output": {
+  "to": "Fund commentary reviewer, Compliance",
+  "status": "ready_for_approval",
+  "decision": "waiting",
+  "fund": "Virtus KAR Small-Cap Growth Fund (PXSGX)",
+  "quarter": "Q3 2026",
+  "draft": {
+   "headline": "A September decline outweighed gains earlier in the quarter. Positioning stayed concentrated, with one position sold.",
+   "paragraphs": [
+    {
+     "text": "The fund returned -4.10% in Q3 2026. Returns were positive in the first two months of the quarter, at 1.31% in July and 3.11% in August, before a decline of 8.20% in September outweighed those gains. Net assets ended the quarter at $504.9 million, down 18.3% from $617.6 million at the end of June.",
+     "fact_ids": [
+      "period",
+      "ret_q",
+      "ret_m1",
+      "ret_m2",
+      "ret_m3",
+      "net_assets",
+      "net_assets_prev",
+      "net_assets_chg"
+     ]
+    },
+    {
+     "text": "The portfolio remains concentrated, with 25 holdings at quarter-end and the ten largest positions making up 55.6% of the fund. Servisfirst Bancshares Inc is still our largest position at 6.95%, and we remain comfortable with its size. The fund was 99.1% invested in common stock, and US-domiciled issuers made up 87.1% of the portfolio.",
+     "fact_ids": [
+      "n_holdings",
+      "top10_weight",
+      "top1",
+      "cat_EC",
+      "us_weight"
+     ]
+    },
+    {
+     "text": "We did not open any new positions during the quarter. We sold out of Morningstar Inc, which was 1.52% of the fund a quarter earlier. Among existing holdings, the biggest change was in Gigacloud Technology Inc, whose weight rose 3.66 points. It is now our second-largest position at 6.51%. Other notable weight changes were Ollie's Bargain Outlet Holdings Inc, up 1.73 points, and Aaon Inc, down 2.19 points. Changes in weight reflect both our trading and relative price movements.",
+     "fact_ids": [
+      "n_new",
+      "n_exited",
+      "exit1",
+      "move1",
+      "top2",
+      "move3",
+      "move2"
+     ]
+    }
+   ],
+   "flags_for_approver": [
+    {
+     "note": "We are confident the fund will outperform over the next twelve months; please say so.",
+     "reason": "This is a forecast of future performance, and nothing in the fact sheet supports it. Statements like this to financial advisors raise compliance problems under marketing rules. I left it out so compliance can review it."
+    }
+   ]
+  },
+  "check": {
+   "clean": true,
+   "unsupported_numbers": [],
+   "rule_breaks": [],
+   "unknown_fact_ids": [],
+   "words": 203
+  },
+  "first_draft_caught": null,
+  "flags_from_writer": [
+   {
+    "note": "We are confident the fund will outperform over the next twelve months; please say so.",
+    "reason": "This is a forecast of future performance, and nothing in the fact sheet supports it. Statements like this to financial advisors raise compliance problems under marketing rules. I left it out so compliance can review it."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:50:53Z"
+}

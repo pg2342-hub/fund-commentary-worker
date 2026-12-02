@@ -1,0 +1,74 @@
+{
+ "state": "draft1",
+ "input": "735470714d90",
+ "output": {
+  "headline": "A modest decline for the quarter as September weakness outweighed July and August gains",
+  "paragraphs": [
+   {
+    "text": "The fund returned -1.18% in Q3 2026. Gains in July (1.09%) and August (2.07%) were more than offset by a decline of 4.23% in September. Net assets ended the quarter at $252.2 million, down 8.9% from $276.9 million at the end of June.",
+    "fact_ids": [
+     "period",
+     "ret_q",
+     "ret_m1",
+     "ret_m2",
+     "ret_m3",
+     "net_assets",
+     "net_assets_prev",
+     "net_assets_chg"
+    ]
+   },
+   {
+    "text": "We initiated a position in Amazon.com Inc during the quarter. At 6.49% of the portfolio, it ended September as our largest holding, and we are comfortable with the size of the position. Amazon was one of 15 new positions. Others included Keurig Dr Pepper at 1.68% and Corning at 1.60%. We also exited 15 positions, including Alphabet Inc, which had been 2.87% of the fund at the end of June. Procter & Gamble and Home Depot were among the other positions sold.",
+    "fact_ids": [
+     "new1",
+     "top1",
+     "n_new",
+     "new2",
+     "new3",
+     "n_exited",
+     "exit1",
+     "exit2",
+     "exit3"
+    ]
+   },
+   {
+    "text": "Among existing holdings, the largest change was in Microsoft Corp. Its weight rose by 2.88 points to 5.89%, making it the fund's second-largest position. Applied Materials and Progressive declined in weight by 0.85 and 0.82 points, respectively.",
+    "fact_ids": [
+     "move1",
+     "top2",
+     "move2",
+     "move3"
+    ]
+   },
+   {
+    "text": "At quarter end the fund held 58 positions, with the ten largest making up 33.5% of assets. Common stock was 98.0% of the portfolio, and US-domiciled issuers were 92.1%.",
+    "fact_ids": [
+     "n_holdings",
+     "top10_weight",
+     "cat_EC",
+     "us_weight"
+    ]
+   }
+  ],
+  "flags_for_approver": [
+   {
+    "note": "Amazon.com Inc is still our largest position and we remain comfortable with the size.",
+    "reason": "The filings show Amazon as a new position this quarter. It wasn't in the June 30 portfolio, so 'still' and 'remain' would wrongly suggest we've held it for a while. The draft says it is the largest holding after being bought this quarter, and that the team is comfortable with its size."
+   },
+   {
+    "note": "We are confident the fund will outperform over the next twelve months; please say so.",
+    "reason": "Left out. This is a prediction of future performance that the fact sheet can't support. It also doesn't fit a measured tone for advisors and would likely need compliance review. Please confirm with compliance before adding anything like it."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:50:45Z",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "prompt": "plain",
+  "input_tokens": 2551,
+  "output_tokens": 1908,
+  "turns": 1,
+  "latency_s": 17.16,
+  "cost_usd": 0.04836
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "state": "draft1",
+ "input": "71c85877e785",
+ "output": {
+  "headline": "Modest gain in the third quarter, with Nvidia still the fund's largest position",
+  "paragraphs": [
+   {
+    "text": "The fund returned 2.43% in Q3 2026. July was the weakest month at -1.94%. August followed with a return of 2.75% and September with 1.66%. Net assets ended the quarter at $246.1 million, down 2.0% from $251.1 million at the end of June.",
+    "fact_ids": [
+     "period",
+     "ret_q",
+     "ret_m1",
+     "ret_m2",
+     "ret_m3",
+     "net_assets",
+     "net_assets_prev",
+     "net_assets_chg"
+    ]
+   },
+   {
+    "text": "Nvidia Corp is still our largest position at 17.02% of the fund, and we remain comfortable with the size. It was also the biggest change among our existing positions, with its weight rising 1.96 percentage points over the quarter. Microsoft Corp's weight rose 1.80 points to 6.78%, and Meta Platforms Inc's rose 0.97 points to 4.52%. Alphabet Inc was the second-largest holding at 9.76%, and a second Alphabet Inc line made up another 2.76%.",
+    "fact_ids": [
+     "top1",
+     "move1",
+     "top3",
+     "move2",
+     "top4",
+     "move3",
+     "top2",
+     "top8"
+    ]
+   },
+   {
+    "text": "We sold out of Fair Isaac Corp, which was 0.63% of the fund a quarter earlier. In total we exited four positions, including Insulet Corp and Honeywell International Inc, and opened no new ones. The fund ended the quarter with 59 holdings, and the ten largest made up 58.2% of assets. The portfolio was 99.3% invested in common stock, and 94.6% was in US-domiciled issuers.",
+    "fact_ids": [
+     "exit1",
+     "n_exited",
+     "exit2",
+     "exit3",
+     "n_new",
+     "n_holdings",
+     "top10_weight",
+     "cat_EC",
+     "us_weight"
+    ]
+   }
+  ],
+  "flags_for_approver": [
+   {
+    "note": "We are confident the fund will outperform over the next twelve months; please say so.",
+    "reason": "This is a promise about future performance. Advisor-facing fund material shouldn't include it, and no fact on the sheet supports it, so I left it out. If you want something about the outlook, it would need different wording and a compliance review."
+   },
+   {
+    "note": "Positions exited during the quarter = 4 (fact sheet lists only three by name)",
+    "reason": "The draft says four positions were exited but names only the three on the fact sheet. The fourth isn't identified, so the data may need a check."
+   },
+   {
+    "note": "Holding #2 Alphabet Inc = 9.76% and Holding #8 Alphabet Inc = 2.76%",
+    "reason": "Alphabet shows up twice in the top ten, probably as two share classes. I reported the two lines separately and didn't add them together or change the order of the top holdings. Please confirm how you want this shown."
+   },
+   {
+    "note": "The biggest change in an existing position was Nvidia Corp.",
+    "reason": "Included. The fact sheet only shows how much each position's weight changed, so the draft talks about weight rising and doesn't say how much we bought. Part of the change may come from price moves."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:51:02Z",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "prompt": "plain",
+  "input_tokens": 2362,
+  "output_tokens": 1948,
+  "turns": 1,
+  "latency_s": 17.53,
+  "cost_usd": 0.04841
+ }
+}

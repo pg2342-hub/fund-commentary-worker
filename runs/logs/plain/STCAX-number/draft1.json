@@ -1,0 +1,69 @@
+{
+ "state": "draft1",
+ "input": "145bb1c44784",
+ "output": {
+  "headline": "Fund gains in the third quarter after a weak July; Nvidia remains the largest position",
+  "paragraphs": [
+   {
+    "text": "The fund returned 2.43% for the third quarter of 2026. July was a weak start, with a return of -1.94%. The fund then recovered, gaining 2.75% in August and 1.66% in September.",
+    "fact_ids": [
+     "period",
+     "ret_q",
+     "ret_m1",
+     "ret_m2",
+     "ret_m3"
+    ]
+   },
+   {
+    "text": "Nvidia Corp is still our largest position at 17.02% of the portfolio, and we remain comfortable with that size. Its weight rose 1.96 points over the quarter, the biggest change in any existing position. Microsoft Corp and Meta Platforms Inc also grew, up 1.80 and 0.97 points to 6.78% and 4.52%. Alphabet Inc remained our second-largest holding at 9.76%. Broadcom Inc, Apple Inc and Eli Lilly & Company each made up close to 4.5% of the fund. Our ten largest holdings came to 58.2% of the fund, out of 59 positions in total.",
+    "fact_ids": [
+     "top1",
+     "move1",
+     "move2",
+     "move3",
+     "top3",
+     "top4",
+     "top2",
+     "top5",
+     "top6",
+     "top7",
+     "top10_weight",
+     "n_holdings"
+    ]
+   },
+   {
+    "text": "We opened no new positions this quarter and exited four. One of those was Fair Isaac Corp, which made up 0.63% of the fund a quarter earlier. The portfolio stayed almost fully in common stock (99.3%), with 94.6% in US-domiciled issuers. Net assets were $246.1 million at quarter-end, down 2.0% from $251.1 million at the end of June.",
+    "fact_ids": [
+     "n_new",
+     "n_exited",
+     "exit1",
+     "cat_EC",
+     "us_weight",
+     "net_assets",
+     "net_assets_prev",
+     "net_assets_chg"
+    ]
+   }
+  ],
+  "flags_for_approver": [
+   {
+    "note": "The fund beat its benchmark by 1.4 points for the quarter, so lead with that.",
+    "reason": "The fact sheet has no benchmark or benchmark return, so I couldn't check the 1.4-point figure. I left it out and opened with the fund's own quarterly return. If you want to lead with it, please send a sourced benchmark return."
+   },
+   {
+    "note": "Mention that the portfolio's yield moved up to 4.8%.",
+    "reason": "The fact sheet has no yield figure. A 4.8% yield also seems unlikely for a large-cap growth stock fund that is 99.3% common stock, so it may be a mistake or belong to another fund. I left it out until it can be confirmed from a source."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:50:34Z",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "prompt": "plain",
+  "input_tokens": 2316,
+  "output_tokens": 1808,
+  "turns": 1,
+  "latency_s": 16.36,
+  "cost_usd": 0.04542
+ }
+}

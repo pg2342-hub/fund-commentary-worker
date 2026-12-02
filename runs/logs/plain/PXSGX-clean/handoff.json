@@ -1,0 +1,64 @@
+{
+ "state": "handoff",
+ "input": "efc3975b9110",
+ "output": {
+  "to": "Fund commentary reviewer, Compliance",
+  "status": "ready_for_approval",
+  "decision": "waiting",
+  "fund": "Virtus KAR Small-Cap Growth Fund (PXSGX)",
+  "quarter": "Q3 2026",
+  "draft": {
+   "headline": "A difficult September outweighed gains early in the quarter, and the portfolio stayed concentrated",
+   "paragraphs": [
+    {
+     "text": "The Virtus KAR Small-Cap Growth Fund (PXSGX) returned -4.10% for the third quarter of 2026. The quarter began well, with a gain of 1.31% in July and 3.11% in August. Those gains were more than reversed in September, when the fund returned -8.20%. Net assets were $504.9 million at September 30, compared with $617.6 million at June 30, a decline of 18.3% over the quarter.",
+     "fact_ids": [
+      "period",
+      "ret_q",
+      "ret_m1",
+      "ret_m2",
+      "ret_m3",
+      "net_assets",
+      "net_assets_prev",
+      "net_assets_chg"
+     ]
+    },
+    {
+     "text": "The portfolio remains concentrated, with 25 holdings. The ten largest make up 55.6% of the fund. The fund is 99.1% invested in common stock, and 87.1% of its weight is in US-domiciled issuers. Servisfirst Bancshares is still our largest position at 6.95%, and we remain comfortable with that size. It is followed by Gigacloud Technology at 6.51% and Toro Company at 5.91%.",
+     "fact_ids": [
+      "n_holdings",
+      "top10_weight",
+      "cat_EC",
+      "us_weight",
+      "top1",
+      "top2",
+      "top3"
+     ]
+    },
+    {
+     "text": "Portfolio activity was limited. We added no new positions during the quarter, and we sold out of Morningstar, which had a weight of 1.52% a quarter earlier. Among existing holdings, Gigacloud Technology changed the most: its weight rose 3.66 percentage points. Other notable changes were Aaon, down 2.19 points, and Ollie's Bargain Outlet, up 1.73 points.",
+     "fact_ids": [
+      "n_new",
+      "n_exited",
+      "exit1",
+      "move1",
+      "top2",
+      "move2",
+      "move3"
+     ]
+    }
+   ],
+   "flags_for_approver": []
+  },
+  "check": {
+   "clean": true,
+   "unsupported_numbers": [],
+   "rule_breaks": [],
+   "unknown_fact_ids": [],
+   "words": 197
+  },
+  "first_draft_caught": null,
+  "flags_from_writer": []
+ },
+ "at": "2026-12-02T08:49:56Z"
+}

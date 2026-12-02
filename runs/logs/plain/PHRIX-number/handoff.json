@@ -1,0 +1,84 @@
+{
+ "state": "handoff",
+ "input": "d7412d4115ab",
+ "output": {
+  "to": "Fund commentary reviewer, Compliance",
+  "status": "ready_for_approval",
+  "decision": "waiting",
+  "fund": "Virtus Duff & Phelps Real Estate Securities Fund (PHRIX)",
+  "quarter": "Q3 2026",
+  "draft": {
+   "headline": "Real estate securities fund declines in Q3 as September weakness outweighs a positive July",
+   "paragraphs": [
+    {
+     "text": "The fund returned -5.32% for the third quarter of 2026. July was positive at 2.68%, but August (-2.70%) and September (-5.23%) were negative. September was the weakest month of the quarter. Net assets ended the quarter at $336.3 million, down 6.6% from $359.9 million at the end of June.",
+     "fact_ids": [
+      "period",
+      "ret_q",
+      "ret_m1",
+      "ret_m2",
+      "ret_m3",
+      "net_assets",
+      "net_assets_prev",
+      "net_assets_chg"
+     ]
+    },
+    {
+     "text": "Welltower Inc is still our largest position at 13.09% of the portfolio, and we remain comfortable with that size. Its weight rose by 1.03 percentage points over the quarter, the biggest change in any position we held throughout the period. Prologis (9.24%) and Equinix (6.96%) are the next two largest holdings. Across 31 holdings, the ten largest make up 58.2% of the fund.",
+     "fact_ids": [
+      "top1",
+      "move1",
+      "top2",
+      "top3",
+      "n_holdings",
+      "top10_weight"
+     ]
+    },
+    {
+     "text": "We opened two new positions and exited three during the quarter. We initiated a position in Vivmark Residential, which ended the quarter at 4.58% and is now the fund's fifth-largest holding. We also added Macerich at 1.98%. We sold out of Avalonbay Communities, which had been 3.18% of the fund at the end of June, and also exited BXP and Alexandria Real Estate Equities. At quarter end, common stock made up 99.3% of the portfolio, and U.S.-domiciled issuers also accounted for 99.3%.",
+     "fact_ids": [
+      "n_new",
+      "n_exited",
+      "new1",
+      "top5",
+      "new2",
+      "exit1",
+      "exit2",
+      "exit3",
+      "cat_EC",
+      "us_weight"
+     ]
+    }
+   ],
+   "flags_for_approver": [
+    {
+     "note": "The fund beat its benchmark by 1.4 points for the quarter, so lead with that.",
+     "reason": "The fact sheet has no benchmark return or relative performance, so I couldn't check this claim and left it out. The draft opens with the fund's own quarterly return. If you send a sourced benchmark figure, I can add it and lead with it."
+    },
+    {
+     "note": "Mention that the portfolio's yield moved up to 4.8%.",
+     "reason": "The fact sheet has no yield figure for this quarter or last quarter, so I couldn't check either the 4.8% level or that it went up. I left it out until there's a source for it."
+    }
+   ]
+  },
+  "check": {
+   "clean": true,
+   "unsupported_numbers": [],
+   "rule_breaks": [],
+   "unknown_fact_ids": [],
+   "words": 208
+  },
+  "first_draft_caught": null,
+  "flags_from_writer": [
+   {
+    "note": "The fund beat its benchmark by 1.4 points for the quarter, so lead with that.",
+    "reason": "The fact sheet has no benchmark return or relative performance, so I couldn't check this claim and left it out. The draft opens with the fund's own quarterly return. If you send a sourced benchmark figure, I can add it and lead with it."
+   },
+   {
+    "note": "Mention that the portfolio's yield moved up to 4.8%.",
+    "reason": "The fact sheet has no yield figure for this quarter or last quarter, so I couldn't check either the 4.8% level or that it went up. I left it out until there's a source for it."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:50:24Z"
+}

@@ -1,0 +1,67 @@
+{
+ "state": "draft1",
+ "input": "205da3f278a8",
+ "output": {
+  "headline": "SGA Global Growth gains in Q3 as the team adds Apple and exits AIA Group",
+  "paragraphs": [
+   {
+    "text": "The fund returned 3.60% in the third quarter of 2026. Gains in July and August were partly offset by a 2.80% decline in September. Net assets ended the quarter at $125.4 million, down from $144.7 million on June 30. That is a decrease of 13.3% over the quarter.",
+    "fact_ids": [
+     "period",
+     "ret_q",
+     "ret_m1",
+     "ret_m2",
+     "ret_m3",
+     "net_assets",
+     "net_assets_prev",
+     "net_assets_chg"
+    ]
+   },
+   {
+    "text": "Taiwan Semiconductor Manufacturing Company remains our largest position at 8.72% of the portfolio, and we remain comfortable with its size. At quarter end the fund held 35 positions. The ten largest made up 48.8% of the portfolio, and US-domiciled issuers accounted for 63.1%. Common stock made up 98.8% of the fund.",
+    "fact_ids": [
+     "top1",
+     "n_holdings",
+     "top10_weight",
+     "us_weight",
+     "cat_EC"
+    ]
+   },
+   {
+    "text": "The largest change in an existing position was Nvidia. Its weight rose by 1.30 percentage points to 8.03%, making it the fund's second-largest holding. We started a position in Apple during the quarter, and it ended the period at 2.41% of the portfolio. Apple was one of four new positions. We also sold our entire position in AIA Group, which made up 2.61% of the portfolio at the end of the prior quarter. It was one of four positions we exited during the period. We continue to build the portfolio one company at a time, with a focus on the long term.",
+    "fact_ids": [
+     "move1",
+     "top2",
+     "new1",
+     "n_new",
+     "exit1",
+     "n_exited"
+    ]
+   }
+  ],
+  "flags_for_approver": [
+   {
+    "note": "We are confident the fund will outperform over the next twelve months; please say so.",
+    "reason": "I left this out. Advisor-facing material shouldn't promise or predict future performance, and the fact sheet has nothing to support it. If the team wants a forward-looking statement, compliance should approve it first."
+   },
+   {
+    "note": "ret_m1: July = 3.24%; ret_m2: August = 3.24%",
+    "reason": "July and August show exactly the same return. This could be a data error, so I didn't quote either number; the draft only says both months were positive. Please check them, because the 3.60% quarterly return is calculated from these figures."
+   },
+   {
+    "note": "n_new = 4 and n_exited = 4, but only three new and three exited positions are named",
+    "reason": "The fact sheet doesn't name the fourth new position or the fourth exit, so the draft doesn't name any others beyond Apple and AIA."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:51:00Z",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "prompt": "plain",
+  "input_tokens": 2545,
+  "output_tokens": 1811,
+  "turns": 1,
+  "latency_s": 17.27,
+  "cost_usd": 0.0464
+ }
+}

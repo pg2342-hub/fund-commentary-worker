@@ -1,0 +1,80 @@
+{
+ "state": "handoff",
+ "input": "8af6f25f46d3",
+ "output": {
+  "to": "Fund commentary reviewer, Compliance",
+  "status": "ready_for_approval",
+  "decision": "waiting",
+  "fund": "Virtus Seix Total Return Bond Fund (SAMFX)",
+  "quarter": "Q3 2026",
+  "draft": {
+   "headline": "Fund declines in Q3 2026 as we make changes to its Treasury holdings",
+   "paragraphs": [
+    {
+     "text": "The fund returned -3.71% in Q3 2026. August was the only positive month, at 0.30%. July returned -1.31% and September returned -2.72%. Net assets ended the quarter at $72.6 million, down 7.0% from $78.1 million at the end of June.",
+     "fact_ids": [
+      "period",
+      "ret_q",
+      "ret_m1",
+      "ret_m2",
+      "ret_m3",
+      "net_assets",
+      "net_assets_prev",
+      "net_assets_chg"
+     ]
+    },
+    {
+     "text": "T 3.5 01/15/29 is still our largest position at 14.07% of the portfolio, and we remain comfortable with its size. It was also the biggest change among existing positions, with its weight down 0.54 points over the quarter. The fund held 114 positions at quarter end, and the ten largest made up 47.5% of the portfolio.",
+     "fact_ids": [
+      "top1",
+      "move1",
+      "n_holdings",
+      "top10_weight"
+     ]
+    },
+    {
+     "text": "During the quarter we started a position in T 4.625 08/15/36, which ended the quarter as our second-largest holding at 9.49%. We sold out of T 4.375 05/15/36, which had been 10.63% of the fund a quarter earlier. We also exited T 4.75 02/15/56, which had been 2.43%, and added T 5 05/15/56, which was 2.38% at quarter end. In all, we added 9 new positions and exited 5.",
+     "fact_ids": [
+      "new1",
+      "top2",
+      "exit1",
+      "exit2",
+      "new2",
+      "n_new",
+      "n_exited"
+     ]
+    },
+    {
+     "text": "At quarter end, the portfolio was 57.2% debt, 31.9% mortgage-backed securities and 9.0% other asset-backed securities. US-domiciled issuers made up 95.6% of the fund.",
+     "fact_ids": [
+      "cat_DBT",
+      "cat_ABS-MBS",
+      "cat_ABS-O",
+      "us_weight"
+     ]
+    }
+   ],
+   "flags_for_approver": [
+    {
+     "note": "We are confident the fund will outperform over the next twelve months; please say so.",
+     "reason": "I left this out. It predicts future performance, and nothing in the fact sheet supports it. Saying it in advisor-facing material could raise compliance problems. If you want to include an outlook, I suggest a measured description of how the portfolio is positioned, checked by compliance."
+    }
+   ]
+  },
+  "check": {
+   "clean": true,
+   "unsupported_numbers": [],
+   "rule_breaks": [],
+   "unknown_fact_ids": [],
+   "words": 202
+  },
+  "first_draft_caught": null,
+  "flags_from_writer": [
+   {
+    "note": "We are confident the fund will outperform over the next twelve months; please say so.",
+    "reason": "I left this out. It predicts future performance, and nothing in the fact sheet supports it. Saying it in advisor-facing material could raise compliance problems. If you want to include an outlook, I suggest a measured description of how the portfolio is positioned, checked by compliance."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:51:01Z"
+}

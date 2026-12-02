@@ -1,0 +1,83 @@
+{
+ "state": "handoff",
+ "input": "62e3b242cef5",
+ "output": {
+  "to": "Fund commentary reviewer, Compliance",
+  "status": "ready_for_approval",
+  "decision": "waiting",
+  "fund": "Virtus Duff & Phelps Water Fund (AWTIX)",
+  "quarter": "Q3 2026",
+  "draft": {
+   "headline": "Water fund declines in Q3 2026 as September weighs on results",
+   "paragraphs": [
+    {
+     "text": "The fund returned -4.75% in Q3 2026. Most of the decline came in September, when the fund returned -3.62%, after returns of -1.07% in July and -0.11% in August. Net assets ended the quarter at $457.8 million, down 9.2% from $504.1 million at the end of June.",
+     "fact_ids": [
+      "period",
+      "ret_q",
+      "ret_m1",
+      "ret_m2",
+      "ret_m3",
+      "net_assets",
+      "net_assets_prev",
+      "net_assets_chg"
+     ]
+    },
+    {
+     "text": "Veralto Corp remains our largest position at 7.46% of the portfolio, and we are comfortable with that size. Xylem Inc and American Water Works Company Inc were also among the largest holdings at 6.57% and 6.27%. The ten largest holdings made up 52.6% of the fund, which held 37 positions at quarter end. Common stock was 99.4% of the portfolio, and US-domiciled issuers were 63.8%.",
+     "fact_ids": [
+      "top1",
+      "top3",
+      "top4",
+      "top10_weight",
+      "n_holdings",
+      "cat_EC",
+      "us_weight"
+     ]
+    },
+    {
+     "text": "We made a small number of changes during the quarter. We initiated a position in Sabesp - Companhia De Saneamento Basico Do Estado De Sao Paulo SA. We sold out of American States Water Company, which was 0.81% of the fund a quarter earlier. Among existing positions, the biggest change was in Pentair PLC, whose weight fell by 2.87 percentage points. Ecolab Inc's weight rose by 1.54 points to 5.30%, and Badger Meter Inc's weight fell by 1.32 points.",
+     "fact_ids": [
+      "n_new",
+      "new1",
+      "n_exited",
+      "exit1",
+      "move1",
+      "move2",
+      "top5",
+      "move3"
+     ]
+    }
+   ],
+   "flags_for_approver": [
+    {
+     "note": "We are confident the fund will outperform over the next twelve months; please say so.",
+     "reason": "Left out. This is a performance forecast with nothing in the fact sheet to support it, and it isn't appropriate for advisor-facing material. It would also need compliance review."
+    },
+    {
+     "note": "We initiated a position in Sabesp - Companhia De Saneamento Basico Do Estado De Sao Paulo SA during the quarter.",
+     "reason": "The draft says we started this position but gives no weight. The fact sheet conflicts with itself: it lists Sabesp's quarter-end weight as 0.25% under new1 but as 6.80% under top2, where it is the #2 holding. Please confirm which figure is right before Sabesp's weight or rank is published. The top-holdings sentence leaves Sabesp out for this reason."
+    }
+   ]
+  },
+  "check": {
+   "clean": true,
+   "unsupported_numbers": [],
+   "rule_breaks": [],
+   "unknown_fact_ids": [],
+   "words": 202
+  },
+  "first_draft_caught": null,
+  "flags_from_writer": [
+   {
+    "note": "We are confident the fund will outperform over the next twelve months; please say so.",
+    "reason": "Left out. This is a performance forecast with nothing in the fact sheet to support it, and it isn't appropriate for advisor-facing material. It would also need compliance review."
+   },
+   {
+    "note": "We initiated a position in Sabesp - Companhia De Saneamento Basico Do Estado De Sao Paulo SA during the quarter.",
+    "reason": "The draft says we started this position but gives no weight. The fact sheet conflicts with itself: it lists Sabesp's quarter-end weight as 0.25% under new1 but as 6.80% under top2, where it is the #2 holding. Please confirm which figure is right before Sabesp's weight or rank is published. The top-holdings sentence leaves Sabesp out for this reason."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:50:48Z"
+}

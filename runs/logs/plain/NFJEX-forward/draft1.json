@@ -1,0 +1,72 @@
+{
+ "state": "draft1",
+ "input": "9c550b58dc68",
+ "output": {
+  "headline": "Gains in July and August were offset by a September decline, and we made several portfolio changes, including a new top holding.",
+  "paragraphs": [
+   {
+    "text": "The fund returned -0.48% in the third quarter of 2026. Results were positive early in the period, with returns of 2.83% in July and 0.48% in August, before a decline of 3.68% in September offset those gains. Net assets ended the quarter at $481.9 million, down 8.3% from $525.6 million at the end of June.",
+    "fact_ids": [
+     "period",
+     "ret_q",
+     "ret_m1",
+     "ret_m2",
+     "ret_m3",
+     "net_assets",
+     "net_assets_prev",
+     "net_assets_chg"
+    ]
+   },
+   {
+    "text": "We made a number of changes to the portfolio during the quarter, adding 10 new positions and exiting 13, and ended with 56 holdings. The most significant addition was Amazon.com Inc, which we initiated during the quarter and which ended September as our largest position at 6.62% of the fund. We are comfortable with the size of that position. Other new positions included BlackRock Inc at 2.10% and UnitedHealth Group Inc at 1.98%. On the sell side, we exited Pinnacle Financial Partners Inc, which had been a 1.84% weight at the end of June, along with Nutrien Ltd and Oracle Corp.",
+    "fact_ids": [
+     "n_new",
+     "n_exited",
+     "n_holdings",
+     "new1",
+     "top1",
+     "new2",
+     "new3",
+     "exit1",
+     "exit2",
+     "exit3"
+    ]
+   },
+   {
+    "text": "Among existing holdings, the largest change was in HF Sinclair Corp, where our weight fell by 2.81 percentage points. We also increased Microsoft Corp by 2.13 points, and it ended the quarter as our second-largest holding at 5.58%. We reduced Alphabet Inc by 1.83 points. The ten largest holdings made up 41.5% of the fund at quarter end, and the portfolio remained almost entirely in common stock, at 98.9%.",
+    "fact_ids": [
+     "move1",
+     "move2",
+     "top2",
+     "move3",
+     "top10_weight",
+     "cat_EC"
+    ]
+   }
+  ],
+  "flags_for_approver": [
+   {
+    "note": "Amazon.com Inc is still our largest position and we remain comfortable with the size.",
+    "reason": "The filings show Amazon was a new position this quarter (new1), so it could not have been the largest position before. 'Still' would be inaccurate. The draft says Amazon was initiated this quarter and ended as the largest position, and it keeps the team's comfort with the size."
+   },
+   {
+    "note": "We are confident the fund will outperform over the next twelve months; please say so.",
+    "reason": "Left out. A confident forecast that the fund will outperform is a promissory statement about future performance. That is not appropriate for advisor-facing material, and the fact sheet has no support for it. Compliance review would be needed for any forward-looking language."
+   },
+   {
+    "note": "The fund returned 15.54% in Q2 2026, with April the strongest month at 9.20%.",
+    "reason": "This was used for tone only. These Q2 figures are not on this quarter's fact sheet, so the draft does not repeat them. The prior net assets figure ($525.6 million) does appear, from net_assets_prev."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:51:00Z",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "prompt": "plain",
+  "input_tokens": 2556,
+  "output_tokens": 2053,
+  "turns": 1,
+  "latency_s": 16.83,
+  "cost_usd": 0.05128
+ }
+}

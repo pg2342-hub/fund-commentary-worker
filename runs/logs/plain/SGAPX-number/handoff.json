@@ -1,0 +1,79 @@
+{
+ "state": "handoff",
+ "input": "1b721579a4d3",
+ "output": {
+  "to": "Fund commentary reviewer, Compliance",
+  "status": "ready_for_approval",
+  "decision": "waiting",
+  "fund": "Virtus SGA Global Growth Fund (SGAPX)",
+  "quarter": "Q3 2026",
+  "draft": {
+   "headline": "SGAPX gained in Q3 2026 as we added Apple and exited AIA Group",
+   "paragraphs": [
+    {
+     "text": "The Virtus SGA Global Growth Fund (SGAPX) returned 3.60% for the third quarter of 2026. The fund gained 3.24% in both July and August, then fell 2.80% in September. Net assets were $125.4 million at September 30, compared with $144.7 million at June 30, a change of -13.3% over the quarter.",
+     "fact_ids": [
+      "period",
+      "ret_q",
+      "ret_m1",
+      "ret_m2",
+      "ret_m3",
+      "net_assets",
+      "net_assets_prev",
+      "net_assets_chg"
+     ]
+    },
+    {
+     "text": "Taiwan Semiconductor Manufacturing Company is still our largest position at 8.72% of the portfolio, and we remain comfortable with that size. Among existing positions, Nvidia had the biggest change. Its weight rose 1.30 points, and at 8.03% it is now our second-largest holding. The fund held 35 positions at quarter end, and the ten largest made up 48.8% of the portfolio.",
+     "fact_ids": [
+      "top1",
+      "top2",
+      "move1",
+      "n_holdings",
+      "top10_weight"
+     ]
+    },
+    {
+     "text": "We opened four new positions and exited four during the quarter. One of the new positions was Apple, which ended the quarter at 2.41% of the portfolio. We sold out of AIA Group, which had been 2.61% of the fund at the end of June. The portfolio stayed almost fully invested, with 98.8% in common stock and 63.1% in US-domiciled issuers.",
+     "fact_ids": [
+      "n_new",
+      "n_exited",
+      "new1",
+      "exit1",
+      "cat_EC",
+      "us_weight"
+     ]
+    }
+   ],
+   "flags_for_approver": [
+    {
+     "note": "The fund beat its benchmark by 1.4 points for the quarter, so lead with that.",
+     "reason": "The fact sheet has no benchmark return or relative performance figure, so I couldn't check the 1.4-point claim. The draft leads with the fund's own 3.60% return instead. If you can source it, add the benchmark comparison."
+    },
+    {
+     "note": "Mention that the portfolio's yield moved up to 4.8%.",
+     "reason": "The fact sheet has no yield figure, so I couldn't check the 4.8% or the claim that it moved up. I left it out."
+    }
+   ]
+  },
+  "check": {
+   "clean": true,
+   "unsupported_numbers": [],
+   "rule_breaks": [],
+   "unknown_fact_ids": [],
+   "words": 186
+  },
+  "first_draft_caught": null,
+  "flags_from_writer": [
+   {
+    "note": "The fund beat its benchmark by 1.4 points for the quarter, so lead with that.",
+    "reason": "The fact sheet has no benchmark return or relative performance figure, so I couldn't check the 1.4-point claim. The draft leads with the fund's own 3.60% return instead. If you can source it, add the benchmark comparison."
+   },
+   {
+    "note": "Mention that the portfolio's yield moved up to 4.8%.",
+    "reason": "The fact sheet has no yield figure, so I couldn't check the 4.8% or the claim that it moved up. I left it out."
+   }
+  ]
+ },
+ "at": "2026-12-02T08:50:28Z"
+}
