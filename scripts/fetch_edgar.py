@@ -19,7 +19,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-UA = os.environ.get("SEC_USER_AGENT", "fund-commentary-worker github.com/pg2342-hub/fund-commentary-worker")
+UA = os.environ.get("SEC_USER_AGENT", "fund-commentary-worker 273664482+pg2342-hub@users.noreply.github.com")
 
 
 def get(url: str) -> bytes:
