@@ -9,6 +9,7 @@ SEC asks automated clients to name themselves; set SEC_USER_AGENT to override th
 
 from __future__ import annotations
 
+import json
 import os
 import re
 import sys
@@ -34,13 +35,25 @@ def get(url: str) -> bytes:
     raise RuntimeError(f"{url}: {err}")
 
 
-def filings(series: str, n: int = 2) -> list[tuple[str, str]]:
-    atom = get(f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={series}&type=NPORT-P&dateb=&owner=include&count=10&output=atom").decode()
-    out = []
-    for date, href in re.findall(r"<filing-date>([^<]+)</filing-date>[\s\S]*?<filing-href>([^<]+)</filing-href>", atom):
-        if href not in [h for _, h in out]:
-            out.append((date, href))
-    return out[:n]
+def filings(cik: int, series: str, n: int = 2) -> list[tuple[str, bytes]]:
+    """A trust files one N-PORT per series. Walk the trust's N-PORT filings, newest first, and keep this series' two latest."""
+    sub = json.loads(get(f"https://data.sec.gov/submissions/CIK{cik:010d}.json"))
+    recent = sub["filings"]["recent"]
+    rows = [(recent["reportDate"][i], recent["accessionNumber"][i], recent["primaryDocument"][i])
+            for i, form in enumerate(recent["form"]) if form == "NPORT-P"]
+    rows.sort(reverse=True)
+    out: list[tuple[str, bytes]] = []
+    periods = sorted({r[0] for r in rows}, reverse=True)
+    for period in periods:
+        for _, acc, _doc in [r for r in rows if r[0] == period]:
+            xml = get(f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}/primary_doc.xml")
+            time.sleep(0.15)
+            if f"<seriesId>{series}</seriesId>".encode() in xml:
+                out.append((period, xml))
+                break
+        if len(out) == n:
+            break
+    return out
 
 
 def main() -> None:
@@ -48,12 +61,13 @@ def main() -> None:
     for f in funds:
         folder = ROOT / "data" / "nport" / f["ticker"]
         folder.mkdir(parents=True, exist_ok=True)
-        for filed, href in filings(f["series"]):
-            xml = get(href.replace("-index.htm", "").rsplit("/", 1)[0] + "/primary_doc.xml")
+        found = filings(f["cik"], f["series"])
+        if len(found) < 2:
+            raise RuntimeError(f"{f['ticker']}: found {len(found)} N-PORT filings")
+        for _, xml in found:
             period = re.search(rb"<repPdDate>([0-9-]+)</repPdDate>", xml).group(1).decode()
             (folder / f"{period}.xml").write_bytes(xml)
-            print(f["ticker"], period, "filed", filed, len(xml), "bytes")
-            time.sleep(0.3)
+            print(f["ticker"], period, len(xml), "bytes")
     return None
 
 
