@@ -13,7 +13,7 @@ Agent `agent:plain_replay`, 30 cases, 3 run(s).
 | 2 | 20 of 30 | 0 |
 | 3 | 21 of 30 | 0 |
 
-Agent cost 4.0546 USD, judge cost 0.0000 USD, mean latency 100.5 ms per case.
+Agent cost 4.0546 USD, judge cost 0.0000 USD, mean latency 63.7 ms per case.
 
 ## Cases
 

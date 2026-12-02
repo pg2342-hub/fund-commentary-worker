@@ -12,7 +12,7 @@ Agent `agent:claude_unchecked`, 30 cases, 3 run(s).
 | 2 | 30 of 30 | 0 |
 | 3 | 30 of 30 | 0 |
 
-Agent cost 4.9574 USD, judge cost 0.0000 USD, mean latency 86.4 ms per case.
+Agent cost 4.9735 USD, judge cost 0.0000 USD, mean latency 63.3 ms per case.
 
 ## Cases
 
