@@ -1,0 +1,24 @@
+name: fetch N-PORT filings
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Two latest N-PORT filings per fund from SEC EDGAR
+        run: python scripts/fetch_edgar.py
+      - name: Commit
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add data/nport
+          git commit -m "Fetch N-PORT filings" || echo "nothing to commit"
+          git pull --rebase origin main
+          git push

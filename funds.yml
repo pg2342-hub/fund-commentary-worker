@@ -1,0 +1,13 @@
+# Ten Virtus mutual funds, one share class each (I shares), across nine of Virtus's boutique managers.
+# cik / series / class come from the SEC's company_tickers_mf.json.
+funds:
+  - {ticker: MERIX, name: The Merger Fund, manager: Westchester Capital Management, kind: alternative, cik: 701804, series: S000005158, class: C000129310}
+  - {ticker: STVTX, name: Virtus Ceredex Large-Cap Value Equity Fund, manager: Ceredex Value Advisors, kind: equity, cik: 1018593, series: S000057022, class: C000181157}
+  - {ticker: PHRIX, name: Virtus Duff & Phelps Real Estate Securities Fund, manager: Duff & Phelps Investment Management, kind: equity, cik: 1005020, series: S000018002, class: C000049904}
+  - {ticker: AWTIX, name: Virtus Duff & Phelps Water Fund, manager: Duff & Phelps Investment Management, kind: equity, cik: 1423227, series: S000021463, class: C000066034}
+  - {ticker: PXSGX, name: Virtus KAR Small-Cap Growth Fund, manager: Kayne Anderson Rudnick, kind: equity, cik: 34273, series: S000021170, class: C000060265}
+  - {ticker: NFJEX, name: Virtus NFJ Dividend Value Fund, manager: NFJ Investment Group, kind: equity, cik: 867297, series: S000007963, class: C000021609}
+  - {ticker: SGAPX, name: Virtus SGA Global Growth Fund, manager: Sustainable Growth Advisers, kind: equity, cik: 34273, series: S000064774, class: C000209768}
+  - {ticker: STCAX, name: Virtus Silvant Large-Cap Growth Stock Fund, manager: Silvant Capital Management, kind: equity, cik: 1018593, series: S000057037, class: C000181211}
+  - {ticker: SAMFX, name: Virtus Seix Total Return Bond Fund, manager: Seix Investment Advisors, kind: bond, cik: 1018593, series: S000057031, class: C000181188}
+  - {ticker: PIMSX, name: Virtus Newfleet Multi-Sector Short Term Bond Fund, manager: Newfleet Asset Management, kind: bond, cik: 1005020, series: S000018008, class: C000066828}

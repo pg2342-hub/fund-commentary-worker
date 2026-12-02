@@ -1,0 +1,6 @@
+name: Fund commentary go-live gate
+cases: data/eval_cases.jsonl
+checks: checks:checks
+agent: agent:template_writer
+gate: gate.yml
+runs: 3
