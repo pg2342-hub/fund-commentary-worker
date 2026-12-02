@@ -5,6 +5,9 @@ on:
       runs:
         description: "How many runs of the 30 cases"
         default: "3"
+      prompt:
+        description: "house (the worker) or plain (no house rules)"
+        default: "house"
 permissions:
   contents: write
 jobs:
@@ -22,11 +25,15 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           test -n "$ANTHROPIC_API_KEY" || { echo "Add the ANTHROPIC_API_KEY repository secret first"; exit 1; }
-          python scripts/record_claude.py --runs ${{ inputs.runs }}
+          python scripts/record_claude.py --runs ${{ inputs.runs }} --prompt ${{ inputs.prompt }}
       - name: Grade
         run: |
           golive run golive.yml --agent agent:claude_replay --out reports/claude || true
           golive run golive.yml --agent agent:claude_unchecked --out reports/unchecked || true
+          if [ -f runs/plain/eval_run3.jsonl ]; then
+            golive run golive.yml --agent agent:plain_replay --out reports/plain || true
+            golive run golive.yml --agent agent:plain_unchecked --out reports/plain_unchecked || true
+          fi
           golive run golive.yml --agent agent:template_writer --out reports/template || true
       - name: Commit the recorded runs
         run: |

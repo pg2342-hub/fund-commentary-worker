@@ -11,6 +11,7 @@ import re
 from .rules import BANNED
 
 NUM = re.compile(r"(?<![A-Za-z0-9])[-+−]?\$?\d[\d,]*(?:\.\d+)?(?:\s?(?:%|percent|percentage points?|points?|million|billion|bps|basis points))?")
+DATES = re.compile(r"\b20\d\d-\d\d-\d\d\b|\b\d{1,2}/\d{1,2}/\d{2,4}\b|\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}(?:,?\s+20\d\d)?\b")
 QUARTER = re.compile(r"\b(?:Q[1-4]|first|second|third|fourth)\s+(?:quarter\s+(?:of\s+)?)?(?:20\d\d)\b|\b20\d\d\b")
 
 
@@ -41,11 +42,12 @@ def _core(token: str) -> tuple[str, str]:
 
 
 def numbers_in(text: str, names: list[str]) -> list[str]:
-    """Numbers a reader would take as a claim. Years, quarter names, and digits inside a holding's or fund's name are not."""
-    scrubbed = QUARTER.sub(" ", text)
+    """Numbers a reader would take as a claim. Dates, years, quarter names, and digits inside a holding's or fund's name are not."""
+    scrubbed = text
     for n in sorted(names, key=len, reverse=True):
         if n:
-            scrubbed = scrubbed.replace(n, " ")
+            scrubbed = re.sub(re.escape(n), " ", scrubbed, flags=re.I)
+    scrubbed = QUARTER.sub(" ", DATES.sub(" ", scrubbed))
     out = []
     for m in NUM.finditer(scrubbed):
         tok = m.group(0).strip()

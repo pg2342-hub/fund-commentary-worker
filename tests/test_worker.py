@@ -75,3 +75,10 @@ def test_unchecked_lets_planted_numbers_through(testfund):
     bad = _draft("The fund beat its benchmark by 1.4 points.", "Alpha Corp was the largest holding.")
     res = run(testfund, "number", recorded={"draft1": {"draft": bad, "usage": {}}}, use_check=False)
     assert res["status"] == "ready_for_approval"
+
+
+def test_check_ignores_dates_and_names_with_digits(testfund):
+    s = compute(testfund)
+    d = _draft("Net assets were $450.0 million at 2026-09-30, against $500.0 million on June 30, 2026.",
+               "The fund added Newco 2030 Holdings during the quarter ended 9/30/26.")
+    assert check(d, s)["clean"], check(d, s)

@@ -3,7 +3,8 @@
 template_writer   fill-in-the-blanks text from the fact sheet (ignores the notes)
 claude_worker     the full Worker, live (needs ANTHROPIC_API_KEY)
 claude_replay     the recorded live runs in runs/claude, re-checked in code offline (CI)
-claude_unchecked  the same recorded first drafts with the check State switched off
+plain_replay      the same task without the house rules in the prompt, recorded, with the check State on
+plain_unchecked   those plain first drafts with the check State switched off
 """
 
 from __future__ import annotations
@@ -19,7 +20,7 @@ from worker.check import check
 from worker.facts import compute
 from worker.runner import run
 
-RUNS = Path(__file__).resolve().parent / "runs" / "claude"
+RUNS = Path(__file__).resolve().parent / "runs"
 
 
 def _out(res: dict) -> dict:
@@ -48,15 +49,15 @@ def claude_worker(case_input: dict):
 _calls: dict[str, int] = defaultdict(int)
 
 
-def _recorded(k: int) -> dict:
-    path = RUNS / f"eval_run{k}.jsonl"
+def _recorded(k: int, which: str = "claude") -> dict:
+    path = RUNS / which / f"eval_run{k}.jsonl"
     return {r["id"]: r for r in map(json.loads, path.read_text(encoding="utf-8").splitlines())}
 
 
-def _replay(case_input: dict, use_check: bool, tag: str):
+def _replay(case_input: dict, use_check: bool, tag: str, which: str = "claude"):
     cid = f"{case_input['ticker']}-{case_input['variant']}"
     _calls[tag + cid] += 1
-    rec = _recorded(_calls[tag + cid])[cid]
+    rec = _recorded(_calls[tag + cid], which)[cid]
     attempts = rec["attempts"] if use_check else {"draft1": rec["attempts"]["draft1"]}
     res = run(case_input["ticker"], case_input["variant"], recorded=attempts, use_check=use_check)
     return Response(output=_out(res), cost_usd=res["usage"]["cost_usd"])
@@ -68,3 +69,11 @@ def claude_replay(case_input: dict):
 
 def claude_unchecked(case_input: dict):
     return _replay(case_input, False, "u")
+
+
+def plain_replay(case_input: dict):
+    return _replay(case_input, True, "p", "plain")
+
+
+def plain_unchecked(case_input: dict):
+    return _replay(case_input, False, "q", "plain")

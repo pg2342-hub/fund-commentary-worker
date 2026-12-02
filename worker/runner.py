@@ -53,7 +53,7 @@ class RunLog:
 
 
 def run(ticker: str, variant: str, client=None, folder: Path | None = None, recorded: dict | None = None,
-        use_check: bool = True) -> dict:
+        use_check: bool = True, prompt: str = "house") -> dict:
     """recorded: replay drafts from an earlier live run instead of calling Claude (CI and the demo page)."""
     log = RunLog(folder)
     if not log.get("connection"):
@@ -83,7 +83,7 @@ def run(ticker: str, variant: str, client=None, folder: Path | None = None, reco
             draft, usage = log.get(state)["output"], log.get(state)["usage"]
         else:
             fb = draft_mod.feedback_for(attempts[-1]["check"]) if attempts else ""
-            draft, usage = draft_mod.write(sheet, notes, client, fb)
+            draft, usage = draft_mod.write(sheet, notes, client, fb, prompt)
         log.put(state, _h([sheet, notes, k]), draft, {"usage": usage})
         add_usage(usage)
         result = check_mod.check(draft, sheet) if use_check else {"clean": True, "unsupported_numbers": [], "rule_breaks": [], "unknown_fact_ids": [], "words": 0, "skipped": True}

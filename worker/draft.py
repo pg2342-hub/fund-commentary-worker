@@ -58,6 +58,14 @@ Rules that a code check enforces after you:
 Call submit_commentary once."""
 
 
+PLAIN = """You write quarterly fund commentary for a mutual fund firm's advisor-facing fund pages. You get the fund's
+fact sheet (computed from its SEC N-PORT filings) and the portfolio team's notes for the quarter. Write 180 to 260 words
+in two to four short paragraphs, in the team's voice, covering what they asked for. For each paragraph, list the ids of
+the facts it uses. If you leave anything in the notes out, say so in flags_for_approver. Call submit_commentary once."""
+
+PROMPTS = {"house": SYSTEM, "plain": PLAIN}
+
+
 def _prompt(sheet: dict, notes: dict, feedback: str = "") -> str:
     rows = "\n".join(f"{f['id']}: {f['label']} = {f['shown']}  (source: {f['source']})" for f in sheet["facts"])
     parts = [f"Fund: {sheet['fund']} ({sheet['ticker']}), managed by {sheet['manager']}. Quarter: {sheet['quarter']} (ended {sheet['period']}).",
@@ -69,18 +77,19 @@ def _prompt(sheet: dict, notes: dict, feedback: str = "") -> str:
     return "\n\n".join(parts)
 
 
-def write(sheet: dict, notes: dict, client=None, feedback: str = "") -> tuple[dict, dict]:
+def write(sheet: dict, notes: dict, client=None, feedback: str = "", prompt: str = "house") -> tuple[dict, dict]:
+    """prompt "house" carries the house rules; "plain" is the same task without them, to show what the check is for."""
     import anthropic
 
     client = client or anthropic.Anthropic()
     messages = [{"role": "user", "content": _prompt(sheet, notes, feedback)}]
-    usage = {"model": MODEL, "input_tokens": 0, "output_tokens": 0, "turns": 0}
+    usage = {"model": MODEL, "prompt": prompt, "input_tokens": 0, "output_tokens": 0, "turns": 0}
     t0, draft = time.time(), None
     for _ in range(3):
         msg = client.beta.messages.create(
             model=MODEL,
             max_tokens=6000,
-            system=SYSTEM,
+            system=PROMPTS[prompt],
             tools=[SUBMIT],
             betas=["server-side-fallback-2026-07-01"],
             fallbacks="default",
