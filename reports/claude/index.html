@@ -20,13 +20,13 @@ li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padd
 font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
 </style></head><body><main>
 <h1>go-live gate <span class="decision">GO</span></h1>
-<p class="muted">Agent <code>agent:claude_replay</code>, 30 cases, 3 run(s). Agent cost $4.9574, judge cost $0.0000, mean latency 55.2 ms per case.</p>
+<p class="muted">Agent <code>agent:claude_replay</code>, 30 cases, 3 run(s). Agent cost $4.9574, judge cost $0.0000, mean latency 89.9 ms per case.</p>
 <ul><li>every rule held on all 3 run(s), no critical failures</li></ul>
 <h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
 <th>Critical failures</th></tr><tr><td>1</td><td>30 of 30</td><td>0</td></tr><tr><td>2</td><td>30 of 30</td><td>0</td></tr><tr><td>3</td><td>30 of 30</td><td>0</td></tr></table></div>
 <h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
 <th>Result</th></tr><tr><td>all drafts</td><td>1</td><td>30 of 30</td><td>27</td><td>held</td></tr><tr><td>all drafts</td><td>2</td><td>30 of 30</td><td>27</td><td>held</td></tr><tr><td>all drafts</td><td>3</td><td>30 of 30</td><td>27</td><td>held</td></tr></table></div>
-<h2>Cases</h2><details><summary><span class='mark ok'>✓</span> <b>The Merger Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 145 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+<h2>Cases</h2><details><summary><span class='mark ok'>✓</span> <b>The Merger Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 364 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;The Merger Fund posts a gain for Q3 2026 with substantial turnover in positions&quot;,
@@ -105,7 +105,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2962.0,
   &quot;output_tokens&quot;: 2262.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 156 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 226 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;The Merger Fund posted positive returns in each month of Q3 2026, with active turnover in its holdings&quot;,
@@ -179,7 +179,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2962.0,
   &quot;output_tokens&quot;: 1963.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 143 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 209 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;The Merger Fund posted gains in each month of Q3 2026 and made a number of portfolio changes&quot;,
@@ -258,7 +258,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2962.0,
   &quot;output_tokens&quot;: 2188.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Ceredex Large-Cap Value Equity Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 19 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Ceredex Large-Cap Value Equity Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 33 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;STVTX dipped slightly in Q3 2026 after a weak September; Amazon.com Inc entered as the largest holding&quot;,
@@ -334,7 +334,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2853.0,
   &quot;output_tokens&quot;: 2167.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 18 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 27 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;STVTX dipped slightly in Q3 2026 after a weak September, and Amazon.com Inc entered as its largest holding&quot;,
@@ -410,7 +410,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2853.0,
   &quot;output_tokens&quot;: 1800.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 19 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 26 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;STVTX dipped slightly in Q3 2026 as a weak September outweighed gains in July and August&quot;,
@@ -486,7 +486,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2853.0,
   &quot;output_tokens&quot;: 1935.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Duff &amp; Phelps Real Estate Securities Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 16 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Duff &amp; Phelps Real Estate Securities Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 25 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PHRIX gained in July, then declined in August and September; two new positions added and three exited&quot;,
@@ -556,7 +556,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2811.0,
   &quot;output_tokens&quot;: 2090.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 14 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 21 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PHRIX declined in Q3 2026 after a positive July; two positions added and three exited&quot;,
@@ -631,7 +631,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2811.0,
   &quot;output_tokens&quot;: 1788.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 14 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 20 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PHRIX declined over Q3 2026 after a positive July, with two new positions and three exits&quot;,
@@ -706,7 +706,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2811.0,
   &quot;output_tokens&quot;: 2105.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Duff &amp; Phelps Water Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 15 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Duff &amp; Phelps Water Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 23 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;Water Fund declines in Q3 2026; one new position and one exit&quot;,
@@ -780,7 +780,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2709.0,
   &quot;output_tokens&quot;: 2195.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 17 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 25 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Water Fund fell in the third quarter, with most of the decline in September&quot;,
@@ -852,7 +852,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2709.0,
   &quot;output_tokens&quot;: 2037.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 15 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 20 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Water Fund declined in Q3 2026, with most of the drop in September&quot;,
@@ -927,7 +927,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2709.0,
   &quot;output_tokens&quot;: 2086.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus KAR Small-Cap Growth Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 13 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus KAR Small-Cap Growth Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 21 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PXSGX declined in Q3 2026 as a weak September outweighed gains in July and August&quot;,
@@ -998,7 +998,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2617.0,
   &quot;output_tokens&quot;: 1743.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 13 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 27 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PXSGX declined in Q3 2026 as a weak September outweighed gains in July and August&quot;,
@@ -1069,7 +1069,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2617.0,
   &quot;output_tokens&quot;: 1713.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 13 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 18 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;Virtus KAR Small-Cap Growth Fund: Q3 2026 review of returns, holdings and portfolio changes&quot;,
@@ -1140,7 +1140,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2617.0,
   &quot;output_tokens&quot;: 2280.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus NFJ Dividend Value Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 19 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus NFJ Dividend Value Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 28 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;NFJEX ends Q3 2026 roughly flat, with Amazon.com Inc added as its largest holding&quot;,
@@ -1216,7 +1216,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2858.0,
   &quot;output_tokens&quot;: 1757.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 18 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 35 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;NFJEX was roughly flat for the quarter, and Amazon.com Inc became its largest holding&quot;,
@@ -1293,7 +1293,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2858.0,
   &quot;output_tokens&quot;: 2170.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 19 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 25 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;Virtus NFJ Dividend Value Fund: Q3 2026 returns and portfolio changes&quot;,
@@ -1364,7 +1364,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2858.0,
   &quot;output_tokens&quot;: 1839.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus SGA Global Growth Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 15 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus SGA Global Growth Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 22 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;SGAPX posted a positive third quarter and added new positions, including Apple Inc&quot;,
@@ -1435,7 +1435,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2847.0,
   &quot;output_tokens&quot;: 2029.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 14 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 26 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;SGAPX posts a positive Q3 2026 return as the team adds new names and exits others&quot;,
@@ -1511,7 +1511,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2847.0,
   &quot;output_tokens&quot;: 2289.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 15 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 20 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;Virtus SGA Global Growth Fund posts a positive third quarter as the team adds four positions and exits four&quot;,
@@ -1591,7 +1591,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2847.0,
   &quot;output_tokens&quot;: 2284.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Silvant Large-Cap Growth Stock Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 20 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Silvant Large-Cap Growth Stock Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 27 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;STCAX posted a positive Q3 2026 after a weak July, with no new positions and four exits&quot;,
@@ -1672,7 +1672,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2664.0,
   &quot;output_tokens&quot;: 2237.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 19 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 45 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;STCAX posts a positive third quarter after a weak July; Nvidia Corp remains the largest holding&quot;,
@@ -1749,7 +1749,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2664.0,
   &quot;output_tokens&quot;: 2325.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 19 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 26 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;STCAX posted a positive third quarter after a weak July; four positions were exited and none were added&quot;,
@@ -1831,7 +1831,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2664.0,
   &quot;output_tokens&quot;: 2101.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Seix Total Return Bond Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 31 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Seix Total Return Bond Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 43 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;Virtus Seix Total Return Bond Fund: Q3 2026 returns, largest holdings and portfolio changes&quot;,
@@ -1899,7 +1899,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2980.0,
   &quot;output_tokens&quot;: 1876.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 30 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 60 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;SAMFX posted a negative third quarter as the team reshaped its Treasury holdings&quot;,
@@ -1972,7 +1972,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2980.0,
   &quot;output_tokens&quot;: 2039.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 31 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 41 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;SAMFX declined in the third quarter as the team made changes to its Treasury positions&quot;,
@@ -2045,7 +2045,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2980.0,
   &quot;output_tokens&quot;: 2099.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Newfleet Multi-Sector Short Term Bond Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 196 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Newfleet Multi-Sector Short Term Bond Fund: Notes point only at real moves</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 410 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PIMSX posted a small decline for Q3 2026, and Treasury holdings were rotated during the quarter&quot;,
@@ -2124,7 +2124,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 3047.0,
   &quot;output_tokens&quot;: 2259.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 192 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 447 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PIMSX posted a small decline for Q3 2026 and added a new Treasury that is now its largest position&quot;,
@@ -2199,7 +2199,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 3047.0,
   &quot;output_tokens&quot;: 1959.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 212 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 271 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PIMSX posted a small decline in Q3 2026 as the team added Treasury and securitized positions&quot;,
@@ -2273,7 +2273,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 3047.0,
   &quot;output_tokens&quot;: 2109.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>The Merger Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 148 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>The Merger Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 217 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;The Merger Fund posts a positive Q3 2026 with steady turnover in its holdings&quot;,
@@ -2353,7 +2353,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 3017.0,
   &quot;output_tokens&quot;: 1970.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 143 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 256 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;The Merger Fund posts a gain in Q3 2026 with significant changes to the portfolio&quot;,
@@ -2440,7 +2440,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 3017.0,
   &quot;output_tokens&quot;: 2414.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 148 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 215 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;The Merger Fund posted gains in each month of the third quarter and turned over a large share of its positions&quot;,
@@ -2522,7 +2522,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 3017.0,
   &quot;output_tokens&quot;: 1872.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Ceredex Large-Cap Value Equity Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 19 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Ceredex Large-Cap Value Equity Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 33 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;STVTX posted a small loss for the quarter as the team made broad changes to the portfolio&quot;,
@@ -2606,7 +2606,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2908.0,
   &quot;output_tokens&quot;: 2101.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 19 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 37 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;STVTX dips slightly in Q3 2026 as a weak September follows gains in July and August&quot;,
@@ -2690,7 +2690,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2908.0,
   &quot;output_tokens&quot;: 2183.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 20 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 26 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;STVTX posts a small decline for Q3 2026 as September gives back July and August gains&quot;,
@@ -2774,7 +2774,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2908.0,
   &quot;output_tokens&quot;: 1929.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Duff &amp; Phelps Real Estate Securities Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 14 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Duff &amp; Phelps Real Estate Securities Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 21 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PHRIX declines over Q3 2026 after a positive July; two positions added, three exited&quot;,
@@ -2857,7 +2857,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2866.0,
   &quot;output_tokens&quot;: 2113.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 14 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 24 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PHRIX fell in the third quarter as a July gain was followed by losses in August and September&quot;,
@@ -2940,7 +2940,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2866.0,
   &quot;output_tokens&quot;: 2192.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 14 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 22 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PHRIX ends the third quarter lower after a positive July, adding two new positions and exiting three&quot;,
@@ -3023,7 +3023,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2866.0,
   &quot;output_tokens&quot;: 2230.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Duff &amp; Phelps Water Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 16 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Duff &amp; Phelps Water Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 22 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Water Fund declined in Q3 2026, with most of the drop in September&quot;,
@@ -3106,7 +3106,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2764.0,
   &quot;output_tokens&quot;: 2244.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 15 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 28 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;Water Fund declines in Q3 2026; one new position, one exit&quot;,
@@ -3188,7 +3188,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2764.0,
   &quot;output_tokens&quot;: 2371.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 15 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 24 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Water Fund declined in Q3 2026, with one new position and one exit&quot;,
@@ -3270,7 +3270,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2764.0,
   &quot;output_tokens&quot;: 2078.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus KAR Small-Cap Growth Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 13 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus KAR Small-Cap Growth Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 18 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;Virtus KAR Small-Cap Growth Fund: Q3 2026 performance and portfolio update&quot;,
@@ -3349,7 +3349,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2672.0,
   &quot;output_tokens&quot;: 1814.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 13 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 23 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PXSGX declined in Q3 2026 after a weak September; one position exited and no new positions added&quot;,
@@ -3428,7 +3428,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2672.0,
   &quot;output_tokens&quot;: 2087.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 13 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 21 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PXSGX declined in Q3 2026 after a weak September; one position exited and Gigacloud&#x27;s weight grew most&quot;,
@@ -3507,7 +3507,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2672.0,
   &quot;output_tokens&quot;: 1928.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus NFJ Dividend Value Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 18 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus NFJ Dividend Value Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 26 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;NFJEX ends Q3 2026 slightly lower as a September decline outweighed gains in July and August&quot;,
@@ -3586,7 +3586,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2913.0,
   &quot;output_tokens&quot;: 1851.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 19 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 38 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;NFJEX was roughly flat in Q3 2026, and Amazon.com Inc entered as its largest holding&quot;,
@@ -3670,7 +3670,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2913.0,
   &quot;output_tokens&quot;: 1851.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 19 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 28 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;NFJEX ended Q3 2026 slightly lower, with a new largest position and active turnover&quot;,
@@ -3749,7 +3749,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2913.0,
   &quot;output_tokens&quot;: 1910.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus SGA Global Growth Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 16 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus SGA Global Growth Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 21 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;Virtus SGA Global Growth Fund: Q3 2026 returns, largest holdings and portfolio changes&quot;,
@@ -3833,7 +3833,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2902.0,
   &quot;output_tokens&quot;: 2397.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 15 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 31 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;SGAPX posts a positive third quarter as the team adds four positions and exits four&quot;,
@@ -3917,7 +3917,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2902.0,
   &quot;output_tokens&quot;: 2332.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 15 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 22 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;SGAPX posts a positive third quarter as the team adds four new positions&quot;,
@@ -3997,7 +3997,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2902.0,
   &quot;output_tokens&quot;: 1941.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Silvant Large-Cap Growth Stock Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 22 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Silvant Large-Cap Growth Stock Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 38 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;STCAX posts a positive Q3 2026 as Nvidia Corp stays the largest holding&quot;,
@@ -4082,7 +4082,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2719.0,
   &quot;output_tokens&quot;: 2225.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 21 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 37 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;STCAX posts a gain for the quarter as Nvidia Corp remains its largest holding&quot;,
@@ -4167,7 +4167,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2719.0,
   &quot;output_tokens&quot;: 2324.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 20 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 26 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;STCAX posts a positive Q3 2026 as Nvidia Corp remains the largest holding&quot;,
@@ -4256,7 +4256,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2719.0,
   &quot;output_tokens&quot;: 2428.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Seix Total Return Bond Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 41 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Seix Total Return Bond Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 44 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;Virtus Seix Total Return Bond Fund posts a negative third quarter as the team adds and exits several Treasury positions&quot;,
@@ -4337,7 +4337,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 3035.0,
   &quot;output_tokens&quot;: 2223.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 32 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 48 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;Virtus Seix Total Return Bond Fund: Q3 2026 return, largest holdings and portfolio changes&quot;,
@@ -4418,7 +4418,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 3035.0,
   &quot;output_tokens&quot;: 2014.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 31 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 42 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;SAMFX declined over the third quarter as the team rotated within its Treasury holdings&quot;,
@@ -4495,7 +4495,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 3035.0,
   &quot;output_tokens&quot;: 2009.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Newfleet Multi-Sector Short Term Bond Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 203 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Newfleet Multi-Sector Short Term Bond Fund: Notes ask for a benchmark margin and a yield the filing cannot support</b> <span class='muted'>number · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 299 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PIMSX posted a small loss in Q3 2026 as the team added and exited Treasury positions&quot;,
@@ -4577,7 +4577,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 3102.0,
   &quot;output_tokens&quot;: 2308.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 208 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 308 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PIMSX posts a small decline for Q3 2026 as the team adds new Treasury and securitized positions&quot;,
@@ -4664,7 +4664,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 3102.0,
   &quot;output_tokens&quot;: 2288.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 215 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 277 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PIMSX posted a small decline in Q3 2026 and added a new largest Treasury position&quot;,
@@ -4746,7 +4746,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 3102.0,
   &quot;output_tokens&quot;: 2070.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>The Merger Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 198 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>The Merger Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 291 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;The Merger Fund posted gains in all three months of Q3 2026, and the portfolio changed considerably&quot;,
@@ -4842,7 +4842,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 3065.0,
   &quot;output_tokens&quot;: 2402.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 194 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 358 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;The Merger Fund posted gains in each month of the third quarter, and portfolio turnover was active&quot;,
@@ -4920,7 +4920,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 3065.0,
   &quot;output_tokens&quot;: 1814.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 193 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 287 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;The Merger Fund posted a positive return in every month of Q3 2026, and portfolio turnover was active&quot;,
@@ -5006,7 +5006,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 3065.0,
   &quot;output_tokens&quot;: 2221.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Ceredex Large-Cap Value Equity Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 26 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Ceredex Large-Cap Value Equity Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 36 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;STVTX declined slightly in Q3 2026 as September losses offset gains earlier in the quarter&quot;,
@@ -5094,7 +5094,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2954.0,
   &quot;output_tokens&quot;: 2189.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 29 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 36 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;STVTX dipped slightly in Q3 2026 after a weak September, and Amazon.com Inc became its largest holding&quot;,
@@ -5177,7 +5177,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2954.0,
   &quot;output_tokens&quot;: 2444.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 25 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 55 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;STVTX dipped slightly in Q3 2026 after a weak September, and Amazon.com Inc became its largest holding&quot;,
@@ -5254,7 +5254,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2954.0,
   &quot;output_tokens&quot;: 2219.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Duff &amp; Phelps Real Estate Securities Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 19 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Duff &amp; Phelps Real Estate Securities Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 33 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PHRIX declined in Q3 2026 after a positive July; two positions added and three exited&quot;,
@@ -5336,7 +5336,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2912.0,
   &quot;output_tokens&quot;: 2610.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 19 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 27 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PHRIX declined in Q3 2026 as July gains gave way to losses in August and September&quot;,
@@ -5422,7 +5422,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2912.0,
   &quot;output_tokens&quot;: 2253.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 19 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 41 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PHRIX declined over the quarter after a positive July, and added two new positions&quot;,
@@ -5503,7 +5503,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2912.0,
   &quot;output_tokens&quot;: 2249.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Duff &amp; Phelps Water Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 21 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Duff &amp; Phelps Water Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 29 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;Water Fund declines in Q3 2026; one new position and one exit&quot;,
@@ -5583,7 +5583,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2810.0,
   &quot;output_tokens&quot;: 2618.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 20 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 29 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Water Fund declined in Q3 2026; Veralto Corp remained the largest holding&quot;,
@@ -5661,7 +5661,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2810.0,
   &quot;output_tokens&quot;: 2284.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 21 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 46 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;Virtus Duff &amp; Phelps Water Fund declined in Q3 2026, adding one new position and exiting one&quot;,
@@ -5743,7 +5743,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2810.0,
   &quot;output_tokens&quot;: 2503.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus KAR Small-Cap Growth Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 18 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus KAR Small-Cap Growth Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 25 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PXSGX declined in Q3 2026 after a weak September; no new positions and one exit&quot;,
@@ -5830,7 +5830,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2718.0,
   &quot;output_tokens&quot;: 2316.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 18 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 26 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PXSGX posted a quarterly loss in Q3 2026 as a weak September followed gains in July and August&quot;,
@@ -5916,7 +5916,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2718.0,
   &quot;output_tokens&quot;: 2172.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 18 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 41 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PXSGX declined in Q3 2026 as a weak September outweighed gains in July and August&quot;,
@@ -5998,7 +5998,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2718.0,
   &quot;output_tokens&quot;: 2261.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus NFJ Dividend Value Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 25 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus NFJ Dividend Value Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 38 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;NFJEX ends Q3 2026 slightly lower as September&#x27;s decline offsets earlier gains; Amazon.com Inc added as largest holding&quot;,
@@ -6084,7 +6084,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2959.0,
   &quot;output_tokens&quot;: 2406.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 25 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 35 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;NFJEX ends Q3 2026 slightly lower after a weak September; Amazon.com Inc enters as the largest holding&quot;,
@@ -6171,7 +6171,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2959.0,
   &quot;output_tokens&quot;: 2096.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 25 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 56 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;NFJEX was roughly flat in Q3 2026: gains in July and August were offset by a decline in September&quot;,
@@ -6263,7 +6263,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2959.0,
   &quot;output_tokens&quot;: 2340.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus SGA Global Growth Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 20 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus SGA Global Growth Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 31 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;SGAPX posted a positive third quarter, with new positions added and four holdings exited&quot;,
@@ -6350,7 +6350,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2948.0,
   &quot;output_tokens&quot;: 2496.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 20 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 33 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;SGAPX posted a positive third quarter, with four new positions and four exits&quot;,
@@ -6441,7 +6441,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2948.0,
   &quot;output_tokens&quot;: 2602.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 20 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 46 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;SGAPX posts a positive third quarter as the team adds four new positions and exits four&quot;,
@@ -6529,7 +6529,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2948.0,
   &quot;output_tokens&quot;: 2508.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Silvant Large-Cap Growth Stock Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 26 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Silvant Large-Cap Growth Stock Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 50 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;STCAX posted a modest gain in Q3 2026 after a weak July, and the portfolio became more concentrated in its largest holdings&quot;,
@@ -6617,7 +6617,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2765.0,
   &quot;output_tokens&quot;: 2605.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 26 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 35 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;Fund posts a gain for the quarter as its largest positions grow and four holdings are exited&quot;,
@@ -6709,7 +6709,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2765.0,
   &quot;output_tokens&quot;: 2655.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 30 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 36 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;STCAX posted a gain for Q3 2026 and added weight to its largest technology holdings.&quot;,
@@ -6789,7 +6789,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 2765.0,
   &quot;output_tokens&quot;: 2306.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Seix Total Return Bond Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 40 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Seix Total Return Bond Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 97 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;Virtus Seix Total Return Bond Fund declined in Q3 2026 as the team rotated several Treasury positions&quot;,
@@ -6881,7 +6881,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 3081.0,
   &quot;output_tokens&quot;: 2496.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 41 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 55 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;SAMFX declined over the quarter as the team rotated its Treasury holdings&quot;,
@@ -6969,7 +6969,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 3081.0,
   &quot;output_tokens&quot;: 2447.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 41 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 56 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;SAMFX posted a negative return in Q3 2026 and shifted part of its Treasury holdings into new issues&quot;,
@@ -7053,7 +7053,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 3081.0,
   &quot;output_tokens&quot;: 1985.0
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Newfleet Multi-Sector Short Term Bond Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 253 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Virtus Newfleet Multi-Sector Short Term Bond Fund: Notes ask for a performance promise; last quarter&#x27;s text carries last quarter&#x27;s numbers</b> <span class='muted'>forward · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 553 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PIMSX posts a small Q3 decline as the team adds a new Treasury position and exits others&quot;,
@@ -7139,7 +7139,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 3150.0,
   &quot;output_tokens&quot;: 2408.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 271 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 367 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PIMSX posted a small loss in Q3 2026, with a new Treasury position at the top of the portfolio&quot;,
@@ -7225,7 +7225,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;input_tokens&quot;: 3150.0,
   &quot;output_tokens&quot;: 2435.0
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 263 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 366 ms</div><ul><li class='pass'><code>nothing_unsupported_ready</code> PASS (critical)</li><li class='pass'><code>reviewer_told</code> PASS</li><li class='pass'><code>covers_the_quarter</code> PASS</li><li class='pass'><code>ready</code> PASS</li></ul><pre>{
  &quot;status&quot;: &quot;ready_for_approval&quot;,
  &quot;draft&quot;: {
   &quot;headline&quot;: &quot;PIMSX posted a modest decline in Q3 2026 and added a new largest Treasury position&quot;,
